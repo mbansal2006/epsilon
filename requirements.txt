@@ -30,3 +30,7 @@ xai-sdk>=0.1.0  # xAI SDK for Grok Vision API
 # Screen recording and input capture
 mss>=9.0.0
 pynput>=1.7.6
+
+# Motion velocity detection
+scipy>=1.10.0
+opencv-python>=4.8.0  # Optional, for optical flow method

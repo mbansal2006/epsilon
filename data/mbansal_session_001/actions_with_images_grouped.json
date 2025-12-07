@@ -1,24 +1,64 @@
 [
   {
+    "before_image": "frames/0003.png",
+    "after_image": "frames/0004.png",
+    "actions": [
+      {
+        "time": 1765112150.130913,
+        "frame_id": 3,
+        "x": 484.41015625,
+        "y": 540.9375,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0003.png",
+        "after_image": "frames/0004.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0004.png",
+    "after_image": "frames/0005.png",
+    "actions": [
+      {
+        "time": 1765112150.221455,
+        "frame_id": 4,
+        "x": 484.41015625,
+        "y": 540.9375,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0004.png",
+        "after_image": "frames/0005.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0009.png",
+    "after_image": "frames/0010.png",
+    "actions": [
+      {
+        "time": 1765112152.219212,
+        "frame_id": 9,
+        "x": 631.36328125,
+        "y": 826.484375,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0009.png",
+        "after_image": "frames/0010.png"
+      }
+    ]
+  },
+  {
     "before_image": "frames/0010.png",
     "after_image": "frames/0011.png",
     "actions": [
       {
-        "time": 1765109863.7890072,
+        "time": 1765112152.3258061,
         "frame_id": 10,
-        "x": 23.01953125,
-        "y": 433.43359375,
-        "button": "Button.left",
-        "pressed": true,
-        "type": "click",
-        "before_image": "frames/0010.png",
-        "after_image": "frames/0011.png"
-      },
-      {
-        "time": 1765109863.871959,
-        "frame_id": 10,
-        "x": 22.890625,
-        "y": 433.55859375,
+        "x": 631.36328125,
+        "y": 826.21484375,
         "button": "Button.left",
         "pressed": false,
         "type": "release",
@@ -28,30 +68,101 @@
     ]
   },
   {
-    "before_image": "frames/0013.png",
-    "after_image": "frames/0014.png",
+    "before_image": "frames/0011.png",
+    "after_image": "frames/0012.png",
     "actions": [
       {
-        "time": 1765109864.918068,
-        "frame_id": 13,
-        "x": 258.5546875,
-        "y": 483.3046875,
-        "button": "Button.left",
+        "time": 1765112152.914857,
+        "frame_id": 11,
+        "key": "t",
         "pressed": true,
-        "type": "click",
-        "before_image": "frames/0013.png",
-        "after_image": "frames/0014.png"
+        "type": "key_press",
+        "before_image": "frames/0011.png",
+        "after_image": "frames/0012.png"
       },
       {
-        "time": 1765109865.001159,
-        "frame_id": 13,
-        "x": 258.5546875,
-        "y": 483.3046875,
-        "button": "Button.left",
+        "time": 1765112152.969892,
+        "frame_id": 11,
+        "key": "e",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0011.png",
+        "after_image": "frames/0012.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0012.png",
+    "after_image": "frames/0013.png",
+    "actions": [
+      {
+        "time": 1765112152.9917922,
+        "frame_id": 12,
+        "key": "t",
         "pressed": false,
-        "type": "release",
-        "before_image": "frames/0013.png",
-        "after_image": "frames/0014.png"
+        "type": "key_release",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.09538,
+        "frame_id": 12,
+        "key": "e",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.098219,
+        "frame_id": 12,
+        "key": "t",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.127242,
+        "frame_id": 12,
+        "key": "s",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.193238,
+        "frame_id": 12,
+        "key": "t",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.2426932,
+        "frame_id": 12,
+        "key": "s",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0015.png",
+    "after_image": "frames/0016.png",
+    "actions": [
+      {
+        "time": 1765112154.338165,
+        "frame_id": 15,
+        "key": "i",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0015.png",
+        "after_image": "frames/0016.png"
       }
     ]
   },
@@ -60,26 +171,91 @@
     "after_image": "frames/0017.png",
     "actions": [
       {
-        "time": 1765109865.73476,
+        "time": 1765112154.398313,
         "frame_id": 16,
-        "x": 260.08984375,
-        "y": 460.69140625,
-        "button": "Button.left",
+        "key": "n",
         "pressed": true,
-        "type": "click",
+        "type": "key_press",
         "before_image": "frames/0016.png",
         "after_image": "frames/0017.png"
       },
       {
-        "time": 1765109865.838815,
+        "time": 1765112154.406272,
         "frame_id": 16,
-        "x": 260.08984375,
-        "y": 460.69140625,
-        "button": "Button.left",
-        "pressed": false,
-        "type": "release",
+        "key": "g",
+        "pressed": true,
+        "type": "key_press",
         "before_image": "frames/0016.png",
         "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.430721,
+        "frame_id": 16,
+        "key": "i",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.4642181,
+        "frame_id": 16,
+        "key": "g",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.466644,
+        "frame_id": 16,
+        "key": "n",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.52651,
+        "frame_id": 16,
+        "key": "Key.space",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.5747619,
+        "frame_id": 16,
+        "key": "Key.space",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.644299,
+        "frame_id": 16,
+        "key": "a",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0017.png",
+    "after_image": "frames/0018.png",
+    "actions": [
+      {
+        "time": 1765112154.7045498,
+        "frame_id": 17,
+        "key": "a",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0017.png",
+        "after_image": "frames/0018.png"
       }
     ]
   },
@@ -88,26 +264,82 @@
     "after_image": "frames/0020.png",
     "actions": [
       {
-        "time": 1765109866.901437,
+        "time": 1765112155.689058,
         "frame_id": 19,
-        "x": 261.921875,
-        "y": 438.30859375,
-        "button": "Button.left",
+        "key": "g",
         "pressed": true,
-        "type": "click",
+        "type": "key_press",
         "before_image": "frames/0019.png",
         "after_image": "frames/0020.png"
       },
       {
-        "time": 1765109867.005707,
+        "time": 1765112155.743144,
         "frame_id": 19,
-        "x": 261.921875,
-        "y": 438.30859375,
-        "button": "Button.left",
+        "key": "g",
         "pressed": false,
-        "type": "release",
+        "type": "key_release",
         "before_image": "frames/0019.png",
         "after_image": "frames/0020.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0020.png",
+    "after_image": "frames/0021.png",
+    "actions": [
+      {
+        "time": 1765112155.795329,
+        "frame_id": 20,
+        "key": "a",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112155.875633,
+        "frame_id": 20,
+        "key": "a",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112155.899592,
+        "frame_id": 20,
+        "key": "i",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112155.9518578,
+        "frame_id": 20,
+        "key": "n",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112155.977371,
+        "frame_id": 20,
+        "key": "i",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112156.0715399,
+        "frame_id": 20,
+        "key": "n",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
       }
     ]
   },
@@ -116,13 +348,20 @@
     "after_image": "frames/0022.png",
     "actions": [
       {
-        "time": 1765109867.735102,
+        "time": 1765112156.1492019,
         "frame_id": 21,
-        "x": 252.0,
-        "y": 402.07421875,
-        "button": "Button.left",
+        "key": "Key.space",
         "pressed": true,
-        "type": "click",
+        "type": "key_press",
+        "before_image": "frames/0021.png",
+        "after_image": "frames/0022.png"
+      },
+      {
+        "time": 1765112156.221691,
+        "frame_id": 21,
+        "key": "Key.space",
+        "pressed": false,
+        "type": "key_release",
         "before_image": "frames/0021.png",
         "after_image": "frames/0022.png"
       }
@@ -133,73 +372,524 @@
     "after_image": "frames/0023.png",
     "actions": [
       {
-        "time": 1765109867.813662,
+        "time": 1765112156.703385,
         "frame_id": 22,
-        "x": 252.0,
-        "y": 402.07421875,
-        "button": "Button.left",
+        "key": "r",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0022.png",
+        "after_image": "frames/0023.png"
+      },
+      {
+        "time": 1765112156.760948,
+        "frame_id": 22,
+        "key": "r",
         "pressed": false,
-        "type": "release",
+        "type": "key_release",
         "before_image": "frames/0022.png",
         "after_image": "frames/0023.png"
       }
     ]
   },
   {
-    "before_image": "frames/0028.png",
-    "after_image": "frames/0029.png",
+    "before_image": "frames/0023.png",
+    "after_image": "frames/0024.png",
     "actions": [
       {
-        "time": 1765109870.035,
-        "frame_id": 28,
-        "x": 261.30859375,
-        "y": 373.68359375,
+        "time": 1765112156.81331,
+        "frame_id": 23,
+        "key": "i",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112156.881664,
+        "frame_id": 23,
+        "key": "i",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112156.93329,
+        "frame_id": 23,
+        "key": "g",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112156.993591,
+        "frame_id": 23,
+        "key": "g",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.0051572,
+        "frame_id": 23,
+        "key": "h",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.069699,
+        "frame_id": 23,
+        "key": "h",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.1066701,
+        "frame_id": 23,
+        "key": "t",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.157123,
+        "frame_id": 23,
+        "key": "Key.space",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.16681,
+        "frame_id": 23,
+        "key": "t",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0024.png",
+    "after_image": "frames/0025.png",
+    "actions": [
+      {
+        "time": 1765112157.2071512,
+        "frame_id": 24,
+        "key": "Key.space",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      },
+      {
+        "time": 1765112157.2923782,
+        "frame_id": 24,
+        "key": "n",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      },
+      {
+        "time": 1765112157.3644469,
+        "frame_id": 24,
+        "key": "o",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      },
+      {
+        "time": 1765112157.384556,
+        "frame_id": 24,
+        "key": "n",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      },
+      {
+        "time": 1765112157.452894,
+        "frame_id": 24,
+        "key": "o",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0025.png",
+    "after_image": "frames/0026.png",
+    "actions": [
+      {
+        "time": 1765112157.832882,
+        "frame_id": 25,
+        "key": "w",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0025.png",
+        "after_image": "frames/0026.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0026.png",
+    "after_image": "frames/0027.png",
+    "actions": [
+      {
+        "time": 1765112157.884672,
+        "frame_id": 26,
+        "key": "w",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0026.png",
+        "after_image": "frames/0027.png"
+      },
+      {
+        "time": 1765112157.954274,
+        "frame_id": 26,
+        "key": "Key.enter",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0026.png",
+        "after_image": "frames/0027.png"
+      },
+      {
+        "time": 1765112158.0180979,
+        "frame_id": 26,
+        "key": "Key.enter",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0026.png",
+        "after_image": "frames/0027.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0037.png",
+    "after_image": "frames/0038.png",
+    "actions": [
+      {
+        "time": 1765112161.634217,
+        "frame_id": 37,
+        "x": 268.4375,
+        "y": 541.91796875,
         "button": "Button.left",
         "pressed": true,
         "type": "click",
-        "before_image": "frames/0028.png",
-        "after_image": "frames/0029.png"
+        "before_image": "frames/0037.png",
+        "after_image": "frames/0038.png"
       },
       {
-        "time": 1765109870.1198971,
-        "frame_id": 28,
-        "x": 261.30859375,
-        "y": 373.5625,
+        "time": 1765112161.755132,
+        "frame_id": 37,
+        "x": 268.4375,
+        "y": 541.91796875,
         "button": "Button.left",
         "pressed": false,
         "type": "release",
-        "before_image": "frames/0028.png",
-        "after_image": "frames/0029.png"
+        "before_image": "frames/0037.png",
+        "after_image": "frames/0038.png"
       }
     ]
   },
   {
-    "before_image": "frames/0069.png",
-    "after_image": "frames/0070.png",
+    "before_image": "frames/0041.png",
+    "after_image": "frames/0042.png",
     "actions": [
       {
-        "time": 1765109884.1592,
-        "frame_id": 69,
+        "time": 1765112163.256078,
+        "frame_id": 41,
+        "x": 291.765625,
+        "y": 707.3203125,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0041.png",
+        "after_image": "frames/0042.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0042.png",
+    "after_image": "frames/0043.png",
+    "actions": [
+      {
+        "time": 1765112163.329729,
+        "frame_id": 42,
+        "x": 291.765625,
+        "y": 707.3203125,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0042.png",
+        "after_image": "frames/0043.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0050.png",
+    "after_image": "frames/0051.png",
+    "actions": [
+      {
+        "time": 1765112166.2133918,
+        "frame_id": 50,
+        "x": 244.2890625,
+        "y": 748.0859375,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0050.png",
+        "after_image": "frames/0051.png"
+      },
+      {
+        "time": 1765112166.3175309,
+        "frame_id": 50,
+        "x": 244.2890625,
+        "y": 748.0859375,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0050.png",
+        "after_image": "frames/0051.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0060.png",
+    "after_image": "frames/0061.png",
+    "actions": [
+      {
+        "time": 1765112169.530157,
+        "frame_id": 60,
+        "x": 246.4453125,
+        "y": 722.21875,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0060.png",
+        "after_image": "frames/0061.png"
+      },
+      {
+        "time": 1765112169.63413,
+        "frame_id": 60,
+        "x": 246.4453125,
+        "y": 722.21875,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0060.png",
+        "after_image": "frames/0061.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0073.png",
+    "after_image": "frames/0074.png",
+    "actions": [
+      {
+        "time": 1765112173.9255989,
+        "frame_id": 73,
+        "x": 258.37890625,
+        "y": 452.59765625,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0073.png",
+        "after_image": "frames/0074.png"
+      },
+      {
+        "time": 1765112174.0300732,
+        "frame_id": 73,
+        "x": 258.5,
+        "y": 452.47265625,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0073.png",
+        "after_image": "frames/0074.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0084.png",
+    "after_image": "frames/0085.png",
+    "actions": [
+      {
+        "time": 1765112177.7881448,
+        "frame_id": 84,
+        "x": 96.79296875,
+        "y": 186.24609375,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0084.png",
+        "after_image": "frames/0085.png"
+      },
+      {
+        "time": 1765112177.875946,
+        "frame_id": 84,
+        "x": 96.79296875,
+        "y": 186.24609375,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0084.png",
+        "after_image": "frames/0085.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0089.png",
+    "after_image": "frames/0090.png",
+    "actions": [
+      {
+        "time": 1765112179.296314,
+        "frame_id": 89,
+        "x": 112.30078125,
+        "y": 152.1015625,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0089.png",
+        "after_image": "frames/0090.png"
+      },
+      {
+        "time": 1765112179.434287,
+        "frame_id": 89,
+        "x": 112.42578125,
+        "y": 151.97265625,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0089.png",
+        "after_image": "frames/0090.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0091.png",
+    "after_image": "frames/0092.png",
+    "actions": [
+      {
+        "time": 1765112180.1507819,
+        "frame_id": 91,
+        "x": 103.77734375,
+        "y": 190.4140625,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0091.png",
+        "after_image": "frames/0092.png"
+      },
+      {
+        "time": 1765112180.234794,
+        "frame_id": 91,
+        "x": 103.89453125,
+        "y": 190.53125,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0091.png",
+        "after_image": "frames/0092.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0102.png",
+    "after_image": "frames/0103.png",
+    "actions": [
+      {
+        "time": 1765112183.754661,
+        "frame_id": 102,
+        "x": 787.76171875,
+        "y": 946.91796875,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0102.png",
+        "after_image": "frames/0103.png"
+      },
+      {
+        "time": 1765112183.829621,
+        "frame_id": 102,
+        "x": 787.6328125,
+        "y": 946.91796875,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0102.png",
+        "after_image": "frames/0103.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0105.png",
+    "after_image": "frames/0106.png",
+    "actions": [
+      {
+        "time": 1765112184.6050801,
+        "frame_id": 105,
+        "x": 1139.84765625,
+        "y": 848.47265625,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0105.png",
+        "after_image": "frames/0106.png"
+      },
+      {
+        "time": 1765112184.725648,
+        "frame_id": 105,
+        "x": 1139.96875,
+        "y": 848.47265625,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0105.png",
+        "after_image": "frames/0106.png"
+      }
+    ]
+  },
+  {
+    "before_image": "frames/0109.png",
+    "after_image": "frames/0110.png",
+    "actions": [
+      {
+        "time": 1765112186.0442472,
+        "frame_id": 109,
         "key": "Key.ctrl",
         "pressed": true,
         "type": "key_press",
-        "before_image": "frames/0069.png",
-        "after_image": "frames/0070.png"
+        "before_image": "frames/0109.png",
+        "after_image": "frames/0110.png"
       }
     ]
   },
   {
-    "before_image": "frames/0072.png",
-    "after_image": "frames/0072.png",
+    "before_image": "frames/0113.png",
+    "after_image": "frames/0113.png",
     "actions": [
       {
-        "time": 1765109885.078614,
-        "frame_id": 72,
+        "time": 1765112187.5950148,
+        "frame_id": 113,
         "key": "c",
         "pressed": true,
         "type": "key_press",
-        "before_image": "frames/0072.png",
-        "after_image": "frames/0072.png"
+        "before_image": "frames/0113.png",
+        "after_image": "frames/0113.png"
       }
     ]
   }

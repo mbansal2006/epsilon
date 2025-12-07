@@ -28,6 +28,7 @@ if os.path.exists(env_file):
 from auto_labeling.align_frames_actions import process_all_sessions, align_frames_with_actions
 from frame_description_generator import generate_frame_descriptions
 from trajectory_grouper import group_into_trajectories, load_aligned_pairs, save_trajectories
+from user_description_manager import update_user_descriptions_from_trajectories
 
 
 # Note: Action semanticization removed - we focus on frame descriptions instead
@@ -223,7 +224,8 @@ def process_session_pipeline(
     skip_semanticization: bool = False,
     skip_grouping: bool = False,
     skip_task_descriptions: bool = False,
-    skip_existing: bool = False
+    skip_existing: bool = False,
+    skip_user_descriptions: bool = False
 ):
     """
     Run the complete pipeline:
@@ -340,6 +342,37 @@ def process_session_pipeline(
     else:
         aggregate_user_tasks(trajectories_with_tasks_file, user_tasks_file, data_dir)
     
+    # Step 6: Update user descriptions and generate embeddings
+    user_descriptions_file = os.path.join(output_dir, "user_descriptions.json")
+    if not skip_user_descriptions:
+        print("\n" + "="*60)
+        print("STEP 6: Updating user descriptions and generating embeddings")
+        print("="*60)
+        if not os.path.exists(trajectories_with_tasks_file):
+            print(f"Warning: Trajectories with tasks file not found: {trajectories_with_tasks_file}")
+            print("Skipping user description updates (no trajectories available)")
+        else:
+            # Get OpenAI API key for embeddings
+            openai_api_key = os.getenv("OPENAI_API_KEY")
+            if not openai_api_key:
+                print("Warning: OPENAI_API_KEY not found. Skipping user description updates.")
+                print("Set OPENAI_API_KEY environment variable to enable user description embeddings.")
+            else:
+                try:
+                    update_user_descriptions_from_trajectories(
+                        trajectories_with_tasks_file,
+                        output_dir,
+                        openai_api_key,
+                        embedding_model="text-embedding-3-large"
+                    )
+                    print(f"\nUser descriptions saved to: {user_descriptions_file}")
+                except Exception as e:
+                    print(f"Error updating user descriptions: {e}")
+                    import traceback
+                    traceback.print_exc()
+    else:
+        print("\nSkipping user description updates")
+    
     print("\n" + "="*60)
     print("PIPELINE COMPLETE!")
     print("="*60)
@@ -349,6 +382,7 @@ def process_session_pipeline(
     print(f"  - Trajectories: {trajectories_file}")
     print(f"  - Trajectories with tasks: {trajectories_with_tasks_file}")
     print(f"  - User tasks summary: {user_tasks_file}")
+    print(f"  - User descriptions: {user_descriptions_file}")
 
 
 if __name__ == "__main__":
@@ -362,6 +396,7 @@ if __name__ == "__main__":
     parser.add_argument("--skip_semanticization", action="store_true", help="Skip frame description generation")
     parser.add_argument("--skip_grouping", action="store_true", help="Skip trajectory grouping")
     parser.add_argument("--skip_task_descriptions", action="store_true", help="Skip task description generation")
+    parser.add_argument("--skip_user_descriptions", action="store_true", help="Skip user description updates and embeddings")
     parser.add_argument("--skip_existing", action="store_true", help="Skip sessions that are already aligned")
     
     args = parser.parse_args()
@@ -376,5 +411,6 @@ if __name__ == "__main__":
         skip_semanticization=args.skip_semanticization,
         skip_grouping=args.skip_grouping,
         skip_task_descriptions=args.skip_task_descriptions,
+        skip_user_descriptions=args.skip_user_descriptions,
         skip_existing=args.skip_existing
     )

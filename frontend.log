@@ -1,0 +1,16 @@
+
+> expert-matcher-frontend@1.0.0 dev
+> next dev -p 3002
+
+  ▲ Next.js 14.2.33
+  - Local:        http://localhost:3002
+
+ ✓ Starting...
+ ✓ Ready in 903ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1855ms (1779 modules)
+ GET / 200 in 2019ms
+ ✓ Compiled in 133ms (857 modules)
+(node:13334) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+[?25h

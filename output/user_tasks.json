@@ -1,22 +1,4262 @@
 {
   "users": {
-    "mbansal": {
-      "user_id": "mbansal",
-      "num_tasks": 1,
-      "total_duration_seconds": 6.24599289894104,
-      "total_duration_hours": 0.0017349980274836223,
+    "alex_chen": {
+      "user_id": "alex_chen",
+      "num_tasks": 45,
+      "total_duration_seconds": 8306.702232489062,
+      "total_duration_hours": 2.3074172868025173,
       "tasks": [
         {
-          "trajectory_id": "traj_000000",
-          "task_description": "User session with 73 frames",
-          "duration": 6.24599289894104,
-          "num_actions": 73,
-          "start_time": 1765109863.7890072,
-          "end_time": 1765109870.035
+          "trajectory_id": "traj_alex_chen_000000",
+          "task_description": "Task 1 for alex_chen",
+          "duration": 222.4214101945359,
+          "num_actions": 15,
+          "start_time": 1700000000,
+          "end_time": 1700000222.42141
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000001",
+          "task_description": "Task 2 for alex_chen",
+          "duration": 192.71246322619504,
+          "num_actions": 14,
+          "start_time": 1700003600,
+          "end_time": 1700003792.7124631
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000002",
+          "task_description": "Task 3 for alex_chen",
+          "duration": 232.5949388514531,
+          "num_actions": 12,
+          "start_time": 1700007200,
+          "end_time": 1700007432.5949388
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000003",
+          "task_description": "Task 4 for alex_chen",
+          "duration": 183.21215843760646,
+          "num_actions": 26,
+          "start_time": 1700010800,
+          "end_time": 1700010983.2121584
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000004",
+          "task_description": "Task 5 for alex_chen",
+          "duration": 180.53880412424022,
+          "num_actions": 21,
+          "start_time": 1700014400,
+          "end_time": 1700014580.538804
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000005",
+          "task_description": "Task 6 for alex_chen",
+          "duration": 174.01648266362974,
+          "num_actions": 26,
+          "start_time": 1700018000,
+          "end_time": 1700018174.0164826
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000006",
+          "task_description": "Task 7 for alex_chen",
+          "duration": 185.45201799751882,
+          "num_actions": 29,
+          "start_time": 1700021600,
+          "end_time": 1700021785.452018
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000007",
+          "task_description": "Task 8 for alex_chen",
+          "duration": 180.1915112247341,
+          "num_actions": 29,
+          "start_time": 1700025200,
+          "end_time": 1700025380.1915112
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000008",
+          "task_description": "Task 9 for alex_chen",
+          "duration": 181.6622046835334,
+          "num_actions": 16,
+          "start_time": 1700028800,
+          "end_time": 1700028981.6622047
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000009",
+          "task_description": "Task 10 for alex_chen",
+          "duration": 141.34950559939819,
+          "num_actions": 18,
+          "start_time": 1700032400,
+          "end_time": 1700032541.3495057
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000010",
+          "task_description": "Task 11 for alex_chen",
+          "duration": 140.48585682855554,
+          "num_actions": 18,
+          "start_time": 1700036000,
+          "end_time": 1700036140.4858568
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000011",
+          "task_description": "Task 12 for alex_chen",
+          "duration": 150.04645802339465,
+          "num_actions": 28,
+          "start_time": 1700039600,
+          "end_time": 1700039750.046458
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000012",
+          "task_description": "Task 13 for alex_chen",
+          "duration": 150.86051212084274,
+          "num_actions": 23,
+          "start_time": 1700043200,
+          "end_time": 1700043350.860512
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000013",
+          "task_description": "Task 14 for alex_chen",
+          "duration": 174.92610261727674,
+          "num_actions": 11,
+          "start_time": 1700046800,
+          "end_time": 1700046974.9261026
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000014",
+          "task_description": "Task 15 for alex_chen",
+          "duration": 206.00419773698923,
+          "num_actions": 26,
+          "start_time": 1700050400,
+          "end_time": 1700050606.0041978
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000015",
+          "task_description": "Task 16 for alex_chen",
+          "duration": 130.01260291553916,
+          "num_actions": 28,
+          "start_time": 1700054000,
+          "end_time": 1700054130.0126028
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000016",
+          "task_description": "Task 17 for alex_chen",
+          "duration": 195.4553524964621,
+          "num_actions": 17,
+          "start_time": 1700057600,
+          "end_time": 1700057795.4553525
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000017",
+          "task_description": "Task 18 for alex_chen",
+          "duration": 133.74675331070284,
+          "num_actions": 25,
+          "start_time": 1700061200,
+          "end_time": 1700061333.7467532
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000018",
+          "task_description": "Task 19 for alex_chen",
+          "duration": 197.1276905823248,
+          "num_actions": 20,
+          "start_time": 1700064800,
+          "end_time": 1700064997.1276906
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000019",
+          "task_description": "Task 20 for alex_chen",
+          "duration": 181.23376313653068,
+          "num_actions": 15,
+          "start_time": 1700068400,
+          "end_time": 1700068581.2337632
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000020",
+          "task_description": "Task 21 for alex_chen",
+          "duration": 142.9905611530881,
+          "num_actions": 12,
+          "start_time": 1700072000,
+          "end_time": 1700072142.9905612
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000021",
+          "task_description": "Task 22 for alex_chen",
+          "duration": 231.19342623728656,
+          "num_actions": 19,
+          "start_time": 1700075600,
+          "end_time": 1700075831.1934261
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000022",
+          "task_description": "Task 23 for alex_chen",
+          "duration": 213.23934146940704,
+          "num_actions": 18,
+          "start_time": 1700079200,
+          "end_time": 1700079413.2393415
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000023",
+          "task_description": "Task 24 for alex_chen",
+          "duration": 196.20267693213728,
+          "num_actions": 24,
+          "start_time": 1700082800,
+          "end_time": 1700082996.202677
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000024",
+          "task_description": "Task 25 for alex_chen",
+          "duration": 179.12462956557818,
+          "num_actions": 29,
+          "start_time": 1700086400,
+          "end_time": 1700086579.1246295
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000025",
+          "task_description": "Task 26 for alex_chen",
+          "duration": 182.75277189248374,
+          "num_actions": 21,
+          "start_time": 1700090000,
+          "end_time": 1700090182.7527719
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000026",
+          "task_description": "Task 27 for alex_chen",
+          "duration": 190.85968090105607,
+          "num_actions": 26,
+          "start_time": 1700093600,
+          "end_time": 1700093790.859681
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000027",
+          "task_description": "Task 28 for alex_chen",
+          "duration": 126.14762221816697,
+          "num_actions": 22,
+          "start_time": 1700097200,
+          "end_time": 1700097326.147622
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000028",
+          "task_description": "Task 29 for alex_chen",
+          "duration": 182.08537998416355,
+          "num_actions": 25,
+          "start_time": 1700100800,
+          "end_time": 1700100982.08538
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000029",
+          "task_description": "Task 30 for alex_chen",
+          "duration": 177.29433125405185,
+          "num_actions": 23,
+          "start_time": 1700104400,
+          "end_time": 1700104577.2943313
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000030",
+          "task_description": "Task 31 for alex_chen",
+          "duration": 222.55371402815487,
+          "num_actions": 14,
+          "start_time": 1700108000,
+          "end_time": 1700108222.553714
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000031",
+          "task_description": "Task 32 for alex_chen",
+          "duration": 166.01079208685798,
+          "num_actions": 23,
+          "start_time": 1700111600,
+          "end_time": 1700111766.010792
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000032",
+          "task_description": "Task 33 for alex_chen",
+          "duration": 186.80990003747024,
+          "num_actions": 22,
+          "start_time": 1700115200,
+          "end_time": 1700115386.8099
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000033",
+          "task_description": "Task 34 for alex_chen",
+          "duration": 158.64878008274388,
+          "num_actions": 19,
+          "start_time": 1700118800,
+          "end_time": 1700118958.64878
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000034",
+          "task_description": "Task 35 for alex_chen",
+          "duration": 210.9209453162135,
+          "num_actions": 16,
+          "start_time": 1700122400,
+          "end_time": 1700122610.9209454
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000035",
+          "task_description": "Task 36 for alex_chen",
+          "duration": 199.0956205897375,
+          "num_actions": 27,
+          "start_time": 1700126000,
+          "end_time": 1700126199.0956206
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000036",
+          "task_description": "Task 37 for alex_chen",
+          "duration": 228.54451880168747,
+          "num_actions": 28,
+          "start_time": 1700129600,
+          "end_time": 1700129828.5445187
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000037",
+          "task_description": "Task 38 for alex_chen",
+          "duration": 226.92627951184693,
+          "num_actions": 20,
+          "start_time": 1700133200,
+          "end_time": 1700133426.9262795
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000038",
+          "task_description": "Task 39 for alex_chen",
+          "duration": 192.0095718710927,
+          "num_actions": 23,
+          "start_time": 1700136800,
+          "end_time": 1700136992.0095718
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000039",
+          "task_description": "Task 40 for alex_chen",
+          "duration": 145.4684043359966,
+          "num_actions": 23,
+          "start_time": 1700140400,
+          "end_time": 1700140545.4684043
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000040",
+          "task_description": "Task 41 for alex_chen",
+          "duration": 225.8169107583828,
+          "num_actions": 27,
+          "start_time": 1700144000,
+          "end_time": 1700144225.8169107
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000041",
+          "task_description": "Task 42 for alex_chen",
+          "duration": 215.9164497968937,
+          "num_actions": 24,
+          "start_time": 1700147600,
+          "end_time": 1700147815.9164498
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000042",
+          "task_description": "Task 43 for alex_chen",
+          "duration": 186.77522972199293,
+          "num_actions": 14,
+          "start_time": 1700151200,
+          "end_time": 1700151386.7752297
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000043",
+          "task_description": "Task 44 for alex_chen",
+          "duration": 172.20658857019188,
+          "num_actions": 26,
+          "start_time": 1700154800,
+          "end_time": 1700154972.2065885
+        },
+        {
+          "trajectory_id": "traj_alex_chen_000044",
+          "task_description": "Task 45 for alex_chen",
+          "duration": 213.0573186009171,
+          "num_actions": 28,
+          "start_time": 1700158400,
+          "end_time": 1700158613.0573187
+        }
+      ]
+    },
+    "sarah_johnson": {
+      "user_id": "sarah_johnson",
+      "num_tasks": 67,
+      "total_duration_seconds": 7838.770512999694,
+      "total_duration_hours": 2.177436253611026,
+      "tasks": [
+        {
+          "trajectory_id": "traj_sarah_johnson_000000",
+          "task_description": "Task 1 for sarah_johnson",
+          "duration": 154.53337143627732,
+          "num_actions": 24,
+          "start_time": 1700000000,
+          "end_time": 1700000154.5333714
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000001",
+          "task_description": "Task 2 for sarah_johnson",
+          "duration": 124.00063608226003,
+          "num_actions": 21,
+          "start_time": 1700003600,
+          "end_time": 1700003724.000636
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000002",
+          "task_description": "Task 3 for sarah_johnson",
+          "duration": 102.69246979111408,
+          "num_actions": 28,
+          "start_time": 1700007200,
+          "end_time": 1700007302.6924698
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000003",
+          "task_description": "Task 4 for sarah_johnson",
+          "duration": 89.05217136689362,
+          "num_actions": 24,
+          "start_time": 1700010800,
+          "end_time": 1700010889.0521715
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000004",
+          "task_description": "Task 5 for sarah_johnson",
+          "duration": 87.41519576021788,
+          "num_actions": 20,
+          "start_time": 1700014400,
+          "end_time": 1700014487.4151957
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000005",
+          "task_description": "Task 6 for sarah_johnson",
+          "duration": 132.2183285825654,
+          "num_actions": 27,
+          "start_time": 1700018000,
+          "end_time": 1700018132.2183285
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000006",
+          "task_description": "Task 7 for sarah_johnson",
+          "duration": 115.72917614701888,
+          "num_actions": 10,
+          "start_time": 1700021600,
+          "end_time": 1700021715.729176
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000007",
+          "task_description": "Task 8 for sarah_johnson",
+          "duration": 127.168850032244,
+          "num_actions": 13,
+          "start_time": 1700025200,
+          "end_time": 1700025327.16885
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000008",
+          "task_description": "Task 9 for sarah_johnson",
+          "duration": 96.05183150127547,
+          "num_actions": 19,
+          "start_time": 1700028800,
+          "end_time": 1700028896.0518315
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000009",
+          "task_description": "Task 10 for sarah_johnson",
+          "duration": 146.2885451034898,
+          "num_actions": 27,
+          "start_time": 1700032400,
+          "end_time": 1700032546.2885451
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000010",
+          "task_description": "Task 11 for sarah_johnson",
+          "duration": 142.41584821633273,
+          "num_actions": 16,
+          "start_time": 1700036000,
+          "end_time": 1700036142.4158483
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000011",
+          "task_description": "Task 12 for sarah_johnson",
+          "duration": 124.61846472007883,
+          "num_actions": 24,
+          "start_time": 1700039600,
+          "end_time": 1700039724.6184647
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000012",
+          "task_description": "Task 13 for sarah_johnson",
+          "duration": 87.40166339538993,
+          "num_actions": 16,
+          "start_time": 1700043200,
+          "end_time": 1700043287.4016633
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000013",
+          "task_description": "Task 14 for sarah_johnson",
+          "duration": 135.4452991429588,
+          "num_actions": 16,
+          "start_time": 1700046800,
+          "end_time": 1700046935.4452991
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000014",
+          "task_description": "Task 15 for sarah_johnson",
+          "duration": 88.45737042342192,
+          "num_actions": 19,
+          "start_time": 1700050400,
+          "end_time": 1700050488.4573705
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000015",
+          "task_description": "Task 16 for sarah_johnson",
+          "duration": 147.88950438165392,
+          "num_actions": 28,
+          "start_time": 1700054000,
+          "end_time": 1700054147.8895044
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000016",
+          "task_description": "Task 17 for sarah_johnson",
+          "duration": 102.06551352922483,
+          "num_actions": 26,
+          "start_time": 1700057600,
+          "end_time": 1700057702.0655136
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000017",
+          "task_description": "Task 18 for sarah_johnson",
+          "duration": 87.87941144656928,
+          "num_actions": 17,
+          "start_time": 1700061200,
+          "end_time": 1700061287.8794115
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000018",
+          "task_description": "Task 19 for sarah_johnson",
+          "duration": 140.37598391131988,
+          "num_actions": 11,
+          "start_time": 1700064800,
+          "end_time": 1700064940.375984
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000019",
+          "task_description": "Task 20 for sarah_johnson",
+          "duration": 137.50707165170067,
+          "num_actions": 15,
+          "start_time": 1700068400,
+          "end_time": 1700068537.5070717
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000020",
+          "task_description": "Task 21 for sarah_johnson",
+          "duration": 128.55806656911088,
+          "num_actions": 28,
+          "start_time": 1700072000,
+          "end_time": 1700072128.5580666
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000021",
+          "task_description": "Task 22 for sarah_johnson",
+          "duration": 120.80228954878335,
+          "num_actions": 16,
+          "start_time": 1700075600,
+          "end_time": 1700075720.8022895
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000022",
+          "task_description": "Task 23 for sarah_johnson",
+          "duration": 111.13804836513043,
+          "num_actions": 13,
+          "start_time": 1700079200,
+          "end_time": 1700079311.1380484
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000023",
+          "task_description": "Task 24 for sarah_johnson",
+          "duration": 89.74563072572195,
+          "num_actions": 24,
+          "start_time": 1700082800,
+          "end_time": 1700082889.7456307
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000024",
+          "task_description": "Task 25 for sarah_johnson",
+          "duration": 142.44304520275605,
+          "num_actions": 29,
+          "start_time": 1700086400,
+          "end_time": 1700086542.4430451
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000025",
+          "task_description": "Task 26 for sarah_johnson",
+          "duration": 109.23111358289265,
+          "num_actions": 29,
+          "start_time": 1700090000,
+          "end_time": 1700090109.2311137
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000026",
+          "task_description": "Task 27 for sarah_johnson",
+          "duration": 133.2548157558028,
+          "num_actions": 13,
+          "start_time": 1700093600,
+          "end_time": 1700093733.2548158
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000027",
+          "task_description": "Task 28 for sarah_johnson",
+          "duration": 96.80511775782779,
+          "num_actions": 17,
+          "start_time": 1700097200,
+          "end_time": 1700097296.8051178
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000028",
+          "task_description": "Task 29 for sarah_johnson",
+          "duration": 148.09792303868045,
+          "num_actions": 17,
+          "start_time": 1700100800,
+          "end_time": 1700100948.097923
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000029",
+          "task_description": "Task 30 for sarah_johnson",
+          "duration": 111.44885651287834,
+          "num_actions": 17,
+          "start_time": 1700104400,
+          "end_time": 1700104511.4488566
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000030",
+          "task_description": "Task 31 for sarah_johnson",
+          "duration": 113.80384099110822,
+          "num_actions": 29,
+          "start_time": 1700108000,
+          "end_time": 1700108113.8038409
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000031",
+          "task_description": "Task 32 for sarah_johnson",
+          "duration": 88.93496020832536,
+          "num_actions": 28,
+          "start_time": 1700111600,
+          "end_time": 1700111688.9349601
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000032",
+          "task_description": "Task 33 for sarah_johnson",
+          "duration": 120.9817325438138,
+          "num_actions": 19,
+          "start_time": 1700115200,
+          "end_time": 1700115320.9817326
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000033",
+          "task_description": "Task 34 for sarah_johnson",
+          "duration": 146.0694735875417,
+          "num_actions": 17,
+          "start_time": 1700118800,
+          "end_time": 1700118946.0694735
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000034",
+          "task_description": "Task 35 for sarah_johnson",
+          "duration": 90.00664989968197,
+          "num_actions": 14,
+          "start_time": 1700122400,
+          "end_time": 1700122490.00665
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000035",
+          "task_description": "Task 36 for sarah_johnson",
+          "duration": 118.6612373520005,
+          "num_actions": 10,
+          "start_time": 1700126000,
+          "end_time": 1700126118.6612372
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000036",
+          "task_description": "Task 37 for sarah_johnson",
+          "duration": 146.6655175106555,
+          "num_actions": 20,
+          "start_time": 1700129600,
+          "end_time": 1700129746.6655176
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000037",
+          "task_description": "Task 38 for sarah_johnson",
+          "duration": 122.5211290722878,
+          "num_actions": 21,
+          "start_time": 1700133200,
+          "end_time": 1700133322.5211291
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000038",
+          "task_description": "Task 39 for sarah_johnson",
+          "duration": 129.4086281346245,
+          "num_actions": 10,
+          "start_time": 1700136800,
+          "end_time": 1700136929.4086282
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000039",
+          "task_description": "Task 40 for sarah_johnson",
+          "duration": 145.10896255869343,
+          "num_actions": 24,
+          "start_time": 1700140400,
+          "end_time": 1700140545.1089625
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000040",
+          "task_description": "Task 41 for sarah_johnson",
+          "duration": 137.70869464214672,
+          "num_actions": 11,
+          "start_time": 1700144000,
+          "end_time": 1700144137.7086947
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000041",
+          "task_description": "Task 42 for sarah_johnson",
+          "duration": 118.61376378350309,
+          "num_actions": 16,
+          "start_time": 1700147600,
+          "end_time": 1700147718.6137638
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000042",
+          "task_description": "Task 43 for sarah_johnson",
+          "duration": 130.45572138937086,
+          "num_actions": 25,
+          "start_time": 1700151200,
+          "end_time": 1700151330.4557214
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000043",
+          "task_description": "Task 44 for sarah_johnson",
+          "duration": 106.7331147438606,
+          "num_actions": 28,
+          "start_time": 1700154800,
+          "end_time": 1700154906.7331147
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000044",
+          "task_description": "Task 45 for sarah_johnson",
+          "duration": 102.81030005014082,
+          "num_actions": 15,
+          "start_time": 1700158400,
+          "end_time": 1700158502.8103
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000045",
+          "task_description": "Task 46 for sarah_johnson",
+          "duration": 87.37402614974606,
+          "num_actions": 13,
+          "start_time": 1700162000,
+          "end_time": 1700162087.374026
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000046",
+          "task_description": "Task 47 for sarah_johnson",
+          "duration": 109.13273534375946,
+          "num_actions": 19,
+          "start_time": 1700165600,
+          "end_time": 1700165709.1327353
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000047",
+          "task_description": "Task 48 for sarah_johnson",
+          "duration": 104.13008219158287,
+          "num_actions": 22,
+          "start_time": 1700169200,
+          "end_time": 1700169304.1300821
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000048",
+          "task_description": "Task 49 for sarah_johnson",
+          "duration": 123.51545203379214,
+          "num_actions": 19,
+          "start_time": 1700172800,
+          "end_time": 1700172923.5154521
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000049",
+          "task_description": "Task 50 for sarah_johnson",
+          "duration": 119.98399919396077,
+          "num_actions": 16,
+          "start_time": 1700176400,
+          "end_time": 1700176519.9839993
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000050",
+          "task_description": "Task 51 for sarah_johnson",
+          "duration": 113.75135158679822,
+          "num_actions": 13,
+          "start_time": 1700180000,
+          "end_time": 1700180113.7513516
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000051",
+          "task_description": "Task 52 for sarah_johnson",
+          "duration": 84.0813638511108,
+          "num_actions": 11,
+          "start_time": 1700183600,
+          "end_time": 1700183684.081364
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000052",
+          "task_description": "Task 53 for sarah_johnson",
+          "duration": 100.3431197856263,
+          "num_actions": 27,
+          "start_time": 1700187200,
+          "end_time": 1700187300.3431199
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000053",
+          "task_description": "Task 54 for sarah_johnson",
+          "duration": 105.14182815583233,
+          "num_actions": 22,
+          "start_time": 1700190800,
+          "end_time": 1700190905.141828
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000054",
+          "task_description": "Task 55 for sarah_johnson",
+          "duration": 97.98336790533547,
+          "num_actions": 17,
+          "start_time": 1700194400,
+          "end_time": 1700194497.983368
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000055",
+          "task_description": "Task 56 for sarah_johnson",
+          "duration": 122.44884413792236,
+          "num_actions": 21,
+          "start_time": 1700198000,
+          "end_time": 1700198122.4488442
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000056",
+          "task_description": "Task 57 for sarah_johnson",
+          "duration": 88.81655412026606,
+          "num_actions": 23,
+          "start_time": 1700201600,
+          "end_time": 1700201688.816554
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000057",
+          "task_description": "Task 58 for sarah_johnson",
+          "duration": 86.28591199074509,
+          "num_actions": 13,
+          "start_time": 1700205200,
+          "end_time": 1700205286.285912
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000058",
+          "task_description": "Task 59 for sarah_johnson",
+          "duration": 110.51611165141829,
+          "num_actions": 10,
+          "start_time": 1700208800,
+          "end_time": 1700208910.5161116
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000059",
+          "task_description": "Task 60 for sarah_johnson",
+          "duration": 128.48619135724334,
+          "num_actions": 12,
+          "start_time": 1700212400,
+          "end_time": 1700212528.4861913
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000060",
+          "task_description": "Task 61 for sarah_johnson",
+          "duration": 126.36109498774121,
+          "num_actions": 11,
+          "start_time": 1700216000,
+          "end_time": 1700216126.361095
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000061",
+          "task_description": "Task 62 for sarah_johnson",
+          "duration": 143.61869760538772,
+          "num_actions": 18,
+          "start_time": 1700219600,
+          "end_time": 1700219743.6186976
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000062",
+          "task_description": "Task 63 for sarah_johnson",
+          "duration": 143.6755589277413,
+          "num_actions": 19,
+          "start_time": 1700223200,
+          "end_time": 1700223343.675559
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000063",
+          "task_description": "Task 64 for sarah_johnson",
+          "duration": 123.78939587338459,
+          "num_actions": 11,
+          "start_time": 1700226800,
+          "end_time": 1700226923.7893958
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000064",
+          "task_description": "Task 65 for sarah_johnson",
+          "duration": 135.41487146140372,
+          "num_actions": 28,
+          "start_time": 1700230400,
+          "end_time": 1700230535.4148715
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000065",
+          "task_description": "Task 66 for sarah_johnson",
+          "duration": 100.61841727979703,
+          "num_actions": 18,
+          "start_time": 1700234000,
+          "end_time": 1700234100.6184173
+        },
+        {
+          "trajectory_id": "traj_sarah_johnson_000066",
+          "task_description": "Task 67 for sarah_johnson",
+          "duration": 104.08619725975203,
+          "num_actions": 21,
+          "start_time": 1700237600,
+          "end_time": 1700237704.0861974
+        }
+      ]
+    },
+    "michael_rodriguez": {
+      "user_id": "michael_rodriguez",
+      "num_tasks": 52,
+      "total_duration_seconds": 12844.588938328328,
+      "total_duration_hours": 3.567941371757869,
+      "tasks": [
+        {
+          "trajectory_id": "traj_michael_rodriguez_000000",
+          "task_description": "Task 1 for michael_rodriguez",
+          "duration": 230.3530800595152,
+          "num_actions": 28,
+          "start_time": 1700000000,
+          "end_time": 1700000230.35308
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000001",
+          "task_description": "Task 2 for michael_rodriguez",
+          "duration": 243.65571422617964,
+          "num_actions": 22,
+          "start_time": 1700003600,
+          "end_time": 1700003843.6557143
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000002",
+          "task_description": "Task 3 for michael_rodriguez",
+          "duration": 232.75234059391755,
+          "num_actions": 27,
+          "start_time": 1700007200,
+          "end_time": 1700007432.7523406
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000003",
+          "task_description": "Task 4 for michael_rodriguez",
+          "duration": 181.89801099797077,
+          "num_actions": 19,
+          "start_time": 1700010800,
+          "end_time": 1700010981.898011
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000004",
+          "task_description": "Task 5 for michael_rodriguez",
+          "duration": 231.97925976966704,
+          "num_actions": 29,
+          "start_time": 1700014400,
+          "end_time": 1700014631.9792597
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000005",
+          "task_description": "Task 6 for michael_rodriguez",
+          "duration": 284.6638872969727,
+          "num_actions": 13,
+          "start_time": 1700018000,
+          "end_time": 1700018284.6638873
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000006",
+          "task_description": "Task 7 for michael_rodriguez",
+          "duration": 249.67838052651763,
+          "num_actions": 27,
+          "start_time": 1700021600,
+          "end_time": 1700021849.6783805
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000007",
+          "task_description": "Task 8 for michael_rodriguez",
+          "duration": 311.46810148061934,
+          "num_actions": 24,
+          "start_time": 1700025200,
+          "end_time": 1700025511.4681015
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000008",
+          "task_description": "Task 9 for michael_rodriguez",
+          "duration": 220.23965936582206,
+          "num_actions": 15,
+          "start_time": 1700028800,
+          "end_time": 1700029020.2396593
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000009",
+          "task_description": "Task 10 for michael_rodriguez",
+          "duration": 210.9840435150359,
+          "num_actions": 25,
+          "start_time": 1700032400,
+          "end_time": 1700032610.9840436
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000010",
+          "task_description": "Task 11 for michael_rodriguez",
+          "duration": 176.36952026715156,
+          "num_actions": 29,
+          "start_time": 1700036000,
+          "end_time": 1700036176.3695202
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000011",
+          "task_description": "Task 12 for michael_rodriguez",
+          "duration": 199.0176316485004,
+          "num_actions": 14,
+          "start_time": 1700039600,
+          "end_time": 1700039799.0176315
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000012",
+          "task_description": "Task 13 for michael_rodriguez",
+          "duration": 199.80736610515825,
+          "num_actions": 22,
+          "start_time": 1700043200,
+          "end_time": 1700043399.8073661
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000013",
+          "task_description": "Task 14 for michael_rodriguez",
+          "duration": 262.88282434380073,
+          "num_actions": 21,
+          "start_time": 1700046800,
+          "end_time": 1700047062.8828244
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000014",
+          "task_description": "Task 15 for michael_rodriguez",
+          "duration": 217.38463988453447,
+          "num_actions": 14,
+          "start_time": 1700050400,
+          "end_time": 1700050617.38464
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000015",
+          "task_description": "Task 16 for michael_rodriguez",
+          "duration": 282.52341290163827,
+          "num_actions": 29,
+          "start_time": 1700054000,
+          "end_time": 1700054282.523413
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000016",
+          "task_description": "Task 17 for michael_rodriguez",
+          "duration": 234.52757305903035,
+          "num_actions": 13,
+          "start_time": 1700057600,
+          "end_time": 1700057834.527573
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000017",
+          "task_description": "Task 18 for michael_rodriguez",
+          "duration": 261.5787319846088,
+          "num_actions": 10,
+          "start_time": 1700061200,
+          "end_time": 1700061461.578732
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000018",
+          "task_description": "Task 19 for michael_rodriguez",
+          "duration": 211.91348671106883,
+          "num_actions": 13,
+          "start_time": 1700064800,
+          "end_time": 1700065011.9134867
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000019",
+          "task_description": "Task 20 for michael_rodriguez",
+          "duration": 300.92760447219086,
+          "num_actions": 23,
+          "start_time": 1700068400,
+          "end_time": 1700068700.9276044
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000020",
+          "task_description": "Task 21 for michael_rodriguez",
+          "duration": 252.2719762733605,
+          "num_actions": 19,
+          "start_time": 1700072000,
+          "end_time": 1700072252.2719762
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000021",
+          "task_description": "Task 22 for michael_rodriguez",
+          "duration": 293.50579037409983,
+          "num_actions": 27,
+          "start_time": 1700075600,
+          "end_time": 1700075893.5057905
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000022",
+          "task_description": "Task 23 for michael_rodriguez",
+          "duration": 239.91878794506027,
+          "num_actions": 14,
+          "start_time": 1700079200,
+          "end_time": 1700079439.918788
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000023",
+          "task_description": "Task 24 for michael_rodriguez",
+          "duration": 300.6472230947712,
+          "num_actions": 21,
+          "start_time": 1700082800,
+          "end_time": 1700083100.647223
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000024",
+          "task_description": "Task 25 for michael_rodriguez",
+          "duration": 280.4671480550582,
+          "num_actions": 18,
+          "start_time": 1700086400,
+          "end_time": 1700086680.467148
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000025",
+          "task_description": "Task 26 for michael_rodriguez",
+          "duration": 226.2744461226445,
+          "num_actions": 12,
+          "start_time": 1700090000,
+          "end_time": 1700090226.274446
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000026",
+          "task_description": "Task 27 for michael_rodriguez",
+          "duration": 175.06888900589075,
+          "num_actions": 28,
+          "start_time": 1700093600,
+          "end_time": 1700093775.068889
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000027",
+          "task_description": "Task 28 for michael_rodriguez",
+          "duration": 246.48727132683155,
+          "num_actions": 18,
+          "start_time": 1700097200,
+          "end_time": 1700097446.4872713
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000028",
+          "task_description": "Task 29 for michael_rodriguez",
+          "duration": 262.3480762094778,
+          "num_actions": 14,
+          "start_time": 1700100800,
+          "end_time": 1700101062.348076
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000029",
+          "task_description": "Task 30 for michael_rodriguez",
+          "duration": 308.451142517408,
+          "num_actions": 27,
+          "start_time": 1700104400,
+          "end_time": 1700104708.4511425
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000030",
+          "task_description": "Task 31 for michael_rodriguez",
+          "duration": 303.7151851444702,
+          "num_actions": 24,
+          "start_time": 1700108000,
+          "end_time": 1700108303.7151852
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000031",
+          "task_description": "Task 32 for michael_rodriguez",
+          "duration": 181.20855112267924,
+          "num_actions": 15,
+          "start_time": 1700111600,
+          "end_time": 1700111781.2085512
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000032",
+          "task_description": "Task 33 for michael_rodriguez",
+          "duration": 298.23630482689776,
+          "num_actions": 27,
+          "start_time": 1700115200,
+          "end_time": 1700115498.2363048
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000033",
+          "task_description": "Task 34 for michael_rodriguez",
+          "duration": 290.66413133891416,
+          "num_actions": 11,
+          "start_time": 1700118800,
+          "end_time": 1700119090.6641314
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000034",
+          "task_description": "Task 35 for michael_rodriguez",
+          "duration": 192.2063469470714,
+          "num_actions": 23,
+          "start_time": 1700122400,
+          "end_time": 1700122592.206347
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000035",
+          "task_description": "Task 36 for michael_rodriguez",
+          "duration": 228.48837590242002,
+          "num_actions": 27,
+          "start_time": 1700126000,
+          "end_time": 1700126228.488376
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000036",
+          "task_description": "Task 37 for michael_rodriguez",
+          "duration": 282.4453176637615,
+          "num_actions": 25,
+          "start_time": 1700129600,
+          "end_time": 1700129882.4453177
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000037",
+          "task_description": "Task 38 for michael_rodriguez",
+          "duration": 219.69376722547378,
+          "num_actions": 14,
+          "start_time": 1700133200,
+          "end_time": 1700133419.6937673
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000038",
+          "task_description": "Task 39 for michael_rodriguez",
+          "duration": 254.29709922017798,
+          "num_actions": 29,
+          "start_time": 1700136800,
+          "end_time": 1700137054.297099
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000039",
+          "task_description": "Task 40 for michael_rodriguez",
+          "duration": 229.57804312738176,
+          "num_actions": 14,
+          "start_time": 1700140400,
+          "end_time": 1700140629.5780432
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000040",
+          "task_description": "Task 41 for michael_rodriguez",
+          "duration": 287.94231639553186,
+          "num_actions": 22,
+          "start_time": 1700144000,
+          "end_time": 1700144287.9423163
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000041",
+          "task_description": "Task 42 for michael_rodriguez",
+          "duration": 212.86458964251753,
+          "num_actions": 13,
+          "start_time": 1700147600,
+          "end_time": 1700147812.8645897
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000042",
+          "task_description": "Task 43 for michael_rodriguez",
+          "duration": 232.98654617529058,
+          "num_actions": 20,
+          "start_time": 1700151200,
+          "end_time": 1700151432.9865463
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000043",
+          "task_description": "Task 44 for michael_rodriguez",
+          "duration": 262.663667770449,
+          "num_actions": 26,
+          "start_time": 1700154800,
+          "end_time": 1700155062.6636677
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000044",
+          "task_description": "Task 45 for michael_rodriguez",
+          "duration": 310.81698267996853,
+          "num_actions": 17,
+          "start_time": 1700158400,
+          "end_time": 1700158710.8169827
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000045",
+          "task_description": "Task 46 for michael_rodriguez",
+          "duration": 188.93524834602238,
+          "num_actions": 20,
+          "start_time": 1700162000,
+          "end_time": 1700162188.9352484
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000046",
+          "task_description": "Task 47 for michael_rodriguez",
+          "duration": 301.34199348738906,
+          "num_actions": 25,
+          "start_time": 1700165600,
+          "end_time": 1700165901.3419936
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000047",
+          "task_description": "Task 48 for michael_rodriguez",
+          "duration": 259.93576310045387,
+          "num_actions": 22,
+          "start_time": 1700169200,
+          "end_time": 1700169459.9357631
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000048",
+          "task_description": "Task 49 for michael_rodriguez",
+          "duration": 229.39569858362276,
+          "num_actions": 28,
+          "start_time": 1700172800,
+          "end_time": 1700173029.3956985
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000049",
+          "task_description": "Task 50 for michael_rodriguez",
+          "duration": 204.7205678097078,
+          "num_actions": 20,
+          "start_time": 1700176400,
+          "end_time": 1700176604.7205677
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000050",
+          "task_description": "Task 51 for michael_rodriguez",
+          "duration": 262.28623652017353,
+          "num_actions": 20,
+          "start_time": 1700180000,
+          "end_time": 1700180262.2862365
+        },
+        {
+          "trajectory_id": "traj_michael_rodriguez_000051",
+          "task_description": "Task 52 for michael_rodriguez",
+          "duration": 280.12018516345034,
+          "num_actions": 17,
+          "start_time": 1700183600,
+          "end_time": 1700183880.1201851
+        }
+      ]
+    },
+    "emily_wang": {
+      "user_id": "emily_wang",
+      "num_tasks": 38,
+      "total_duration_seconds": 5676.4654172414375,
+      "total_duration_hours": 1.5767959492337327,
+      "tasks": [
+        {
+          "trajectory_id": "traj_emily_wang_000000",
+          "task_description": "Task 1 for emily_wang",
+          "duration": 156.9573020871338,
+          "num_actions": 28,
+          "start_time": 1700000000,
+          "end_time": 1700000156.957302
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000001",
+          "task_description": "Task 2 for emily_wang",
+          "duration": 164.28561168752532,
+          "num_actions": 27,
+          "start_time": 1700003600,
+          "end_time": 1700003764.2856116
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000002",
+          "task_description": "Task 3 for emily_wang",
+          "duration": 184.96457549435289,
+          "num_actions": 23,
+          "start_time": 1700007200,
+          "end_time": 1700007384.9645755
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000003",
+          "task_description": "Task 4 for emily_wang",
+          "duration": 191.87585865745376,
+          "num_actions": 12,
+          "start_time": 1700010800,
+          "end_time": 1700010991.8758585
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000004",
+          "task_description": "Task 5 for emily_wang",
+          "duration": 162.64168627304497,
+          "num_actions": 21,
+          "start_time": 1700014400,
+          "end_time": 1700014562.6416862
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000005",
+          "task_description": "Task 6 for emily_wang",
+          "duration": 192.56014677674727,
+          "num_actions": 29,
+          "start_time": 1700018000,
+          "end_time": 1700018192.5601468
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000006",
+          "task_description": "Task 7 for emily_wang",
+          "duration": 107.90473500795586,
+          "num_actions": 16,
+          "start_time": 1700021600,
+          "end_time": 1700021707.904735
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000007",
+          "task_description": "Task 8 for emily_wang",
+          "duration": 119.54948981472064,
+          "num_actions": 14,
+          "start_time": 1700025200,
+          "end_time": 1700025319.5494897
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000008",
+          "task_description": "Task 9 for emily_wang",
+          "duration": 144.6575755923858,
+          "num_actions": 10,
+          "start_time": 1700028800,
+          "end_time": 1700028944.6575756
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000009",
+          "task_description": "Task 10 for emily_wang",
+          "duration": 184.30944126510843,
+          "num_actions": 13,
+          "start_time": 1700032400,
+          "end_time": 1700032584.3094413
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000010",
+          "task_description": "Task 11 for emily_wang",
+          "duration": 149.386125786015,
+          "num_actions": 29,
+          "start_time": 1700036000,
+          "end_time": 1700036149.3861258
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000011",
+          "task_description": "Task 12 for emily_wang",
+          "duration": 107.58938553768526,
+          "num_actions": 11,
+          "start_time": 1700039600,
+          "end_time": 1700039707.5893855
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000012",
+          "task_description": "Task 13 for emily_wang",
+          "duration": 112.03049575095024,
+          "num_actions": 23,
+          "start_time": 1700043200,
+          "end_time": 1700043312.0304956
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000013",
+          "task_description": "Task 14 for emily_wang",
+          "duration": 121.53015610407121,
+          "num_actions": 10,
+          "start_time": 1700046800,
+          "end_time": 1700046921.5301561
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000014",
+          "task_description": "Task 15 for emily_wang",
+          "duration": 112.31707688265645,
+          "num_actions": 29,
+          "start_time": 1700050400,
+          "end_time": 1700050512.317077
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000015",
+          "task_description": "Task 16 for emily_wang",
+          "duration": 174.24661843256365,
+          "num_actions": 21,
+          "start_time": 1700054000,
+          "end_time": 1700054174.2466185
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000016",
+          "task_description": "Task 17 for emily_wang",
+          "duration": 125.23035053092852,
+          "num_actions": 14,
+          "start_time": 1700057600,
+          "end_time": 1700057725.2303505
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000017",
+          "task_description": "Task 18 for emily_wang",
+          "duration": 173.68567252316038,
+          "num_actions": 23,
+          "start_time": 1700061200,
+          "end_time": 1700061373.6856725
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000018",
+          "task_description": "Task 19 for emily_wang",
+          "duration": 112.23798753281791,
+          "num_actions": 20,
+          "start_time": 1700064800,
+          "end_time": 1700064912.2379875
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000019",
+          "task_description": "Task 20 for emily_wang",
+          "duration": 163.40723704168298,
+          "num_actions": 17,
+          "start_time": 1700068400,
+          "end_time": 1700068563.407237
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000020",
+          "task_description": "Task 21 for emily_wang",
+          "duration": 165.74625542278096,
+          "num_actions": 19,
+          "start_time": 1700072000,
+          "end_time": 1700072165.7462554
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000021",
+          "task_description": "Task 22 for emily_wang",
+          "duration": 134.22566993498143,
+          "num_actions": 15,
+          "start_time": 1700075600,
+          "end_time": 1700075734.2256699
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000022",
+          "task_description": "Task 23 for emily_wang",
+          "duration": 174.55351727230726,
+          "num_actions": 27,
+          "start_time": 1700079200,
+          "end_time": 1700079374.5535173
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000023",
+          "task_description": "Task 24 for emily_wang",
+          "duration": 128.63561385242878,
+          "num_actions": 12,
+          "start_time": 1700082800,
+          "end_time": 1700082928.635614
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000024",
+          "task_description": "Task 25 for emily_wang",
+          "duration": 127.44119012976034,
+          "num_actions": 17,
+          "start_time": 1700086400,
+          "end_time": 1700086527.4411902
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000025",
+          "task_description": "Task 26 for emily_wang",
+          "duration": 128.44478361760363,
+          "num_actions": 26,
+          "start_time": 1700090000,
+          "end_time": 1700090128.4447837
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000026",
+          "task_description": "Task 27 for emily_wang",
+          "duration": 157.04613882230692,
+          "num_actions": 14,
+          "start_time": 1700093600,
+          "end_time": 1700093757.0461388
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000027",
+          "task_description": "Task 28 for emily_wang",
+          "duration": 114.66166184598394,
+          "num_actions": 21,
+          "start_time": 1700097200,
+          "end_time": 1700097314.6616619
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000028",
+          "task_description": "Task 29 for emily_wang",
+          "duration": 172.8631891612152,
+          "num_actions": 19,
+          "start_time": 1700100800,
+          "end_time": 1700100972.8631892
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000029",
+          "task_description": "Task 30 for emily_wang",
+          "duration": 153.0514936904833,
+          "num_actions": 27,
+          "start_time": 1700104400,
+          "end_time": 1700104553.0514936
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000030",
+          "task_description": "Task 31 for emily_wang",
+          "duration": 160.05196613617775,
+          "num_actions": 25,
+          "start_time": 1700108000,
+          "end_time": 1700108160.0519662
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000031",
+          "task_description": "Task 32 for emily_wang",
+          "duration": 173.21347338929502,
+          "num_actions": 10,
+          "start_time": 1700111600,
+          "end_time": 1700111773.2134733
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000032",
+          "task_description": "Task 33 for emily_wang",
+          "duration": 119.0090193327355,
+          "num_actions": 13,
+          "start_time": 1700115200,
+          "end_time": 1700115319.0090194
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000033",
+          "task_description": "Task 34 for emily_wang",
+          "duration": 139.34769032629185,
+          "num_actions": 17,
+          "start_time": 1700118800,
+          "end_time": 1700118939.3476903
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000034",
+          "task_description": "Task 35 for emily_wang",
+          "duration": 170.8382145088793,
+          "num_actions": 14,
+          "start_time": 1700122400,
+          "end_time": 1700122570.8382144
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000035",
+          "task_description": "Task 36 for emily_wang",
+          "duration": 143.8313488421714,
+          "num_actions": 15,
+          "start_time": 1700126000,
+          "end_time": 1700126143.831349
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000036",
+          "task_description": "Task 37 for emily_wang",
+          "duration": 187.69057569892124,
+          "num_actions": 11,
+          "start_time": 1700129600,
+          "end_time": 1700129787.6905756
+        },
+        {
+          "trajectory_id": "traj_emily_wang_000037",
+          "task_description": "Task 38 for emily_wang",
+          "duration": 164.44608647815352,
+          "num_actions": 17,
+          "start_time": 1700133200,
+          "end_time": 1700133364.4460864
+        }
+      ]
+    },
+    "david_kim": {
+      "user_id": "david_kim",
+      "num_tasks": 58,
+      "total_duration_seconds": 7902.293526521235,
+      "total_duration_hours": 2.1950815351447877,
+      "tasks": [
+        {
+          "trajectory_id": "traj_david_kim_000000",
+          "task_description": "Task 1 for david_kim",
+          "duration": 126.13869965708831,
+          "num_actions": 20,
+          "start_time": 1700000000,
+          "end_time": 1700000126.1386998
+        },
+        {
+          "trajectory_id": "traj_david_kim_000001",
+          "task_description": "Task 2 for david_kim",
+          "duration": 141.10490330292137,
+          "num_actions": 26,
+          "start_time": 1700003600,
+          "end_time": 1700003741.1049032
+        },
+        {
+          "trajectory_id": "traj_david_kim_000002",
+          "task_description": "Task 3 for david_kim",
+          "duration": 123.48230054147902,
+          "num_actions": 18,
+          "start_time": 1700007200,
+          "end_time": 1700007323.4823005
+        },
+        {
+          "trajectory_id": "traj_david_kim_000003",
+          "task_description": "Task 4 for david_kim",
+          "duration": 173.9906926666442,
+          "num_actions": 28,
+          "start_time": 1700010800,
+          "end_time": 1700010973.9906926
+        },
+        {
+          "trajectory_id": "traj_david_kim_000004",
+          "task_description": "Task 5 for david_kim",
+          "duration": 114.0039685446813,
+          "num_actions": 19,
+          "start_time": 1700014400,
+          "end_time": 1700014514.0039685
+        },
+        {
+          "trajectory_id": "traj_david_kim_000005",
+          "task_description": "Task 6 for david_kim",
+          "duration": 169.49873511560656,
+          "num_actions": 13,
+          "start_time": 1700018000,
+          "end_time": 1700018169.4987352
+        },
+        {
+          "trajectory_id": "traj_david_kim_000006",
+          "task_description": "Task 7 for david_kim",
+          "duration": 160.25151713622967,
+          "num_actions": 12,
+          "start_time": 1700021600,
+          "end_time": 1700021760.251517
+        },
+        {
+          "trajectory_id": "traj_david_kim_000007",
+          "task_description": "Task 8 for david_kim",
+          "duration": 157.7257710854528,
+          "num_actions": 16,
+          "start_time": 1700025200,
+          "end_time": 1700025357.7257712
+        },
+        {
+          "trajectory_id": "traj_david_kim_000008",
+          "task_description": "Task 9 for david_kim",
+          "duration": 113.75139344345591,
+          "num_actions": 22,
+          "start_time": 1700028800,
+          "end_time": 1700028913.7513936
+        },
+        {
+          "trajectory_id": "traj_david_kim_000009",
+          "task_description": "Task 10 for david_kim",
+          "duration": 167.03898689998655,
+          "num_actions": 12,
+          "start_time": 1700032400,
+          "end_time": 1700032567.038987
+        },
+        {
+          "trajectory_id": "traj_david_kim_000010",
+          "task_description": "Task 11 for david_kim",
+          "duration": 120.47230611163252,
+          "num_actions": 22,
+          "start_time": 1700036000,
+          "end_time": 1700036120.472306
+        },
+        {
+          "trajectory_id": "traj_david_kim_000011",
+          "task_description": "Task 12 for david_kim",
+          "duration": 172.71783586534124,
+          "num_actions": 27,
+          "start_time": 1700039600,
+          "end_time": 1700039772.717836
+        },
+        {
+          "trajectory_id": "traj_david_kim_000012",
+          "task_description": "Task 13 for david_kim",
+          "duration": 141.71007350378048,
+          "num_actions": 17,
+          "start_time": 1700043200,
+          "end_time": 1700043341.7100735
+        },
+        {
+          "trajectory_id": "traj_david_kim_000013",
+          "task_description": "Task 14 for david_kim",
+          "duration": 167.3502347587695,
+          "num_actions": 27,
+          "start_time": 1700046800,
+          "end_time": 1700046967.3502347
+        },
+        {
+          "trajectory_id": "traj_david_kim_000014",
+          "task_description": "Task 15 for david_kim",
+          "duration": 154.98090680862362,
+          "num_actions": 22,
+          "start_time": 1700050400,
+          "end_time": 1700050554.9809067
+        },
+        {
+          "trajectory_id": "traj_david_kim_000015",
+          "task_description": "Task 16 for david_kim",
+          "duration": 107.47670213528772,
+          "num_actions": 16,
+          "start_time": 1700054000,
+          "end_time": 1700054107.4767022
+        },
+        {
+          "trajectory_id": "traj_david_kim_000016",
+          "task_description": "Task 17 for david_kim",
+          "duration": 107.67618886690273,
+          "num_actions": 13,
+          "start_time": 1700057600,
+          "end_time": 1700057707.676189
+        },
+        {
+          "trajectory_id": "traj_david_kim_000017",
+          "task_description": "Task 18 for david_kim",
+          "duration": 140.92100856444975,
+          "num_actions": 25,
+          "start_time": 1700061200,
+          "end_time": 1700061340.9210086
+        },
+        {
+          "trajectory_id": "traj_david_kim_000018",
+          "task_description": "Task 19 for david_kim",
+          "duration": 121.96140721828773,
+          "num_actions": 12,
+          "start_time": 1700064800,
+          "end_time": 1700064921.9614072
+        },
+        {
+          "trajectory_id": "traj_david_kim_000019",
+          "task_description": "Task 20 for david_kim",
+          "duration": 126.11869630629802,
+          "num_actions": 11,
+          "start_time": 1700068400,
+          "end_time": 1700068526.1186962
+        },
+        {
+          "trajectory_id": "traj_david_kim_000020",
+          "task_description": "Task 21 for david_kim",
+          "duration": 150.18832081618686,
+          "num_actions": 27,
+          "start_time": 1700072000,
+          "end_time": 1700072150.1883209
+        },
+        {
+          "trajectory_id": "traj_david_kim_000021",
+          "task_description": "Task 22 for david_kim",
+          "duration": 94.83997938549639,
+          "num_actions": 11,
+          "start_time": 1700075600,
+          "end_time": 1700075694.8399794
+        },
+        {
+          "trajectory_id": "traj_david_kim_000022",
+          "task_description": "Task 23 for david_kim",
+          "duration": 163.06491191530935,
+          "num_actions": 11,
+          "start_time": 1700079200,
+          "end_time": 1700079363.0649118
+        },
+        {
+          "trajectory_id": "traj_david_kim_000023",
+          "task_description": "Task 24 for david_kim",
+          "duration": 169.658015031546,
+          "num_actions": 25,
+          "start_time": 1700082800,
+          "end_time": 1700082969.658015
+        },
+        {
+          "trajectory_id": "traj_david_kim_000024",
+          "task_description": "Task 25 for david_kim",
+          "duration": 133.3813621961648,
+          "num_actions": 21,
+          "start_time": 1700086400,
+          "end_time": 1700086533.3813622
+        },
+        {
+          "trajectory_id": "traj_david_kim_000025",
+          "task_description": "Task 26 for david_kim",
+          "duration": 135.92897199429098,
+          "num_actions": 15,
+          "start_time": 1700090000,
+          "end_time": 1700090135.928972
+        },
+        {
+          "trajectory_id": "traj_david_kim_000026",
+          "task_description": "Task 27 for david_kim",
+          "duration": 110.38823750324251,
+          "num_actions": 10,
+          "start_time": 1700093600,
+          "end_time": 1700093710.3882375
+        },
+        {
+          "trajectory_id": "traj_david_kim_000027",
+          "task_description": "Task 28 for david_kim",
+          "duration": 124.17219430878012,
+          "num_actions": 27,
+          "start_time": 1700097200,
+          "end_time": 1700097324.1721942
+        },
+        {
+          "trajectory_id": "traj_david_kim_000028",
+          "task_description": "Task 29 for david_kim",
+          "duration": 167.64969645187836,
+          "num_actions": 29,
+          "start_time": 1700100800,
+          "end_time": 1700100967.6496964
+        },
+        {
+          "trajectory_id": "traj_david_kim_000029",
+          "task_description": "Task 30 for david_kim",
+          "duration": 116.26022360673261,
+          "num_actions": 12,
+          "start_time": 1700104400,
+          "end_time": 1700104516.2602236
+        },
+        {
+          "trajectory_id": "traj_david_kim_000030",
+          "task_description": "Task 31 for david_kim",
+          "duration": 139.1936734727572,
+          "num_actions": 11,
+          "start_time": 1700108000,
+          "end_time": 1700108139.1936734
+        },
+        {
+          "trajectory_id": "traj_david_kim_000031",
+          "task_description": "Task 32 for david_kim",
+          "duration": 122.09130197755658,
+          "num_actions": 18,
+          "start_time": 1700111600,
+          "end_time": 1700111722.091302
+        },
+        {
+          "trajectory_id": "traj_david_kim_000032",
+          "task_description": "Task 33 for david_kim",
+          "duration": 107.9303353318953,
+          "num_actions": 13,
+          "start_time": 1700115200,
+          "end_time": 1700115307.9303353
+        },
+        {
+          "trajectory_id": "traj_david_kim_000033",
+          "task_description": "Task 34 for david_kim",
+          "duration": 109.75088325948539,
+          "num_actions": 23,
+          "start_time": 1700118800,
+          "end_time": 1700118909.7508833
+        },
+        {
+          "trajectory_id": "traj_david_kim_000034",
+          "task_description": "Task 35 for david_kim",
+          "duration": 119.43925321107635,
+          "num_actions": 23,
+          "start_time": 1700122400,
+          "end_time": 1700122519.4392533
+        },
+        {
+          "trajectory_id": "traj_david_kim_000035",
+          "task_description": "Task 36 for david_kim",
+          "duration": 172.0000189892348,
+          "num_actions": 21,
+          "start_time": 1700126000,
+          "end_time": 1700126172.000019
+        },
+        {
+          "trajectory_id": "traj_david_kim_000036",
+          "task_description": "Task 37 for david_kim",
+          "duration": 149.47322912827684,
+          "num_actions": 17,
+          "start_time": 1700129600,
+          "end_time": 1700129749.4732292
+        },
+        {
+          "trajectory_id": "traj_david_kim_000037",
+          "task_description": "Task 38 for david_kim",
+          "duration": 122.94234625159581,
+          "num_actions": 25,
+          "start_time": 1700133200,
+          "end_time": 1700133322.9423463
+        },
+        {
+          "trajectory_id": "traj_david_kim_000038",
+          "task_description": "Task 39 for david_kim",
+          "duration": 153.74120604478114,
+          "num_actions": 17,
+          "start_time": 1700136800,
+          "end_time": 1700136953.741206
+        },
+        {
+          "trajectory_id": "traj_david_kim_000039",
+          "task_description": "Task 40 for david_kim",
+          "duration": 174.75525889206233,
+          "num_actions": 27,
+          "start_time": 1700140400,
+          "end_time": 1700140574.7552588
+        },
+        {
+          "trajectory_id": "traj_david_kim_000040",
+          "task_description": "Task 41 for david_kim",
+          "duration": 143.03816840961827,
+          "num_actions": 12,
+          "start_time": 1700144000,
+          "end_time": 1700144143.0381684
+        },
+        {
+          "trajectory_id": "traj_david_kim_000041",
+          "task_description": "Task 42 for david_kim",
+          "duration": 118.05039683765776,
+          "num_actions": 25,
+          "start_time": 1700147600,
+          "end_time": 1700147718.050397
+        },
+        {
+          "trajectory_id": "traj_david_kim_000042",
+          "task_description": "Task 43 for david_kim",
+          "duration": 112.72237242094232,
+          "num_actions": 18,
+          "start_time": 1700151200,
+          "end_time": 1700151312.7223725
+        },
+        {
+          "trajectory_id": "traj_david_kim_000043",
+          "task_description": "Task 44 for david_kim",
+          "duration": 126.87035317269431,
+          "num_actions": 13,
+          "start_time": 1700154800,
+          "end_time": 1700154926.8703532
+        },
+        {
+          "trajectory_id": "traj_david_kim_000044",
+          "task_description": "Task 45 for david_kim",
+          "duration": 137.31856219140852,
+          "num_actions": 18,
+          "start_time": 1700158400,
+          "end_time": 1700158537.3185623
+        },
+        {
+          "trajectory_id": "traj_david_kim_000045",
+          "task_description": "Task 46 for david_kim",
+          "duration": 101.18423147907605,
+          "num_actions": 29,
+          "start_time": 1700162000,
+          "end_time": 1700162101.1842315
+        },
+        {
+          "trajectory_id": "traj_david_kim_000046",
+          "task_description": "Task 47 for david_kim",
+          "duration": 115.46721880473852,
+          "num_actions": 28,
+          "start_time": 1700165600,
+          "end_time": 1700165715.4672189
+        },
+        {
+          "trajectory_id": "traj_david_kim_000047",
+          "task_description": "Task 48 for david_kim",
+          "duration": 135.2453301565693,
+          "num_actions": 23,
+          "start_time": 1700169200,
+          "end_time": 1700169335.24533
+        },
+        {
+          "trajectory_id": "traj_david_kim_000048",
+          "task_description": "Task 49 for david_kim",
+          "duration": 117.09212468290022,
+          "num_actions": 18,
+          "start_time": 1700172800,
+          "end_time": 1700172917.0921247
+        },
+        {
+          "trajectory_id": "traj_david_kim_000049",
+          "task_description": "Task 50 for david_kim",
+          "duration": 123.81322269734136,
+          "num_actions": 21,
+          "start_time": 1700176400,
+          "end_time": 1700176523.8132226
+        },
+        {
+          "trajectory_id": "traj_david_kim_000050",
+          "task_description": "Task 51 for david_kim",
+          "duration": 96.92944357327765,
+          "num_actions": 25,
+          "start_time": 1700180000,
+          "end_time": 1700180096.9294436
+        },
+        {
+          "trajectory_id": "traj_david_kim_000051",
+          "task_description": "Task 52 for david_kim",
+          "duration": 167.22335574974935,
+          "num_actions": 10,
+          "start_time": 1700183600,
+          "end_time": 1700183767.2233558
+        },
+        {
+          "trajectory_id": "traj_david_kim_000052",
+          "task_description": "Task 53 for david_kim",
+          "duration": 173.305291169717,
+          "num_actions": 19,
+          "start_time": 1700187200,
+          "end_time": 1700187373.3052912
+        },
+        {
+          "trajectory_id": "traj_david_kim_000053",
+          "task_description": "Task 54 for david_kim",
+          "duration": 137.69008644126632,
+          "num_actions": 14,
+          "start_time": 1700190800,
+          "end_time": 1700190937.6900864
+        },
+        {
+          "trajectory_id": "traj_david_kim_000054",
+          "task_description": "Task 55 for david_kim",
+          "duration": 158.9758660193024,
+          "num_actions": 12,
+          "start_time": 1700194400,
+          "end_time": 1700194558.975866
+        },
+        {
+          "trajectory_id": "traj_david_kim_000055",
+          "task_description": "Task 56 for david_kim",
+          "duration": 171.91513212251863,
+          "num_actions": 22,
+          "start_time": 1700198000,
+          "end_time": 1700198171.915132
+        },
+        {
+          "trajectory_id": "traj_david_kim_000056",
+          "task_description": "Task 57 for david_kim",
+          "duration": 116.4410195050664,
+          "num_actions": 22,
+          "start_time": 1700201600,
+          "end_time": 1700201716.4410195
+        },
+        {
+          "trajectory_id": "traj_david_kim_000057",
+          "task_description": "Task 58 for david_kim",
+          "duration": 103.78960278612236,
+          "num_actions": 24,
+          "start_time": 1700205200,
+          "end_time": 1700205303.7896028
+        }
+      ]
+    },
+    "jessica_martinez": {
+      "user_id": "jessica_martinez",
+      "num_tasks": 42,
+      "total_duration_seconds": 6867.977390888637,
+      "total_duration_hours": 1.9077714974690658,
+      "tasks": [
+        {
+          "trajectory_id": "traj_jessica_martinez_000000",
+          "task_description": "Task 1 for jessica_martinez",
+          "duration": 192.20698818980597,
+          "num_actions": 12,
+          "start_time": 1700000000,
+          "end_time": 1700000192.206988
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000001",
+          "task_description": "Task 2 for jessica_martinez",
+          "duration": 168.24077060960346,
+          "num_actions": 21,
+          "start_time": 1700003600,
+          "end_time": 1700003768.2407706
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000002",
+          "task_description": "Task 3 for jessica_martinez",
+          "duration": 214.36051221356382,
+          "num_actions": 18,
+          "start_time": 1700007200,
+          "end_time": 1700007414.3605123
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000003",
+          "task_description": "Task 4 for jessica_martinez",
+          "duration": 168.31185978492155,
+          "num_actions": 26,
+          "start_time": 1700010800,
+          "end_time": 1700010968.3118598
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000004",
+          "task_description": "Task 5 for jessica_martinez",
+          "duration": 186.3084831187849,
+          "num_actions": 29,
+          "start_time": 1700014400,
+          "end_time": 1700014586.3084831
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000005",
+          "task_description": "Task 6 for jessica_martinez",
+          "duration": 194.110883010485,
+          "num_actions": 11,
+          "start_time": 1700018000,
+          "end_time": 1700018194.110883
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000006",
+          "task_description": "Task 7 for jessica_martinez",
+          "duration": 141.08640718221392,
+          "num_actions": 15,
+          "start_time": 1700021600,
+          "end_time": 1700021741.0864072
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000007",
+          "task_description": "Task 8 for jessica_martinez",
+          "duration": 152.6893843046452,
+          "num_actions": 17,
+          "start_time": 1700025200,
+          "end_time": 1700025352.6893842
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000008",
+          "task_description": "Task 9 for jessica_martinez",
+          "duration": 170.18890334977945,
+          "num_actions": 23,
+          "start_time": 1700028800,
+          "end_time": 1700028970.1889033
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000009",
+          "task_description": "Task 10 for jessica_martinez",
+          "duration": 145.47658259294215,
+          "num_actions": 26,
+          "start_time": 1700032400,
+          "end_time": 1700032545.4765825
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000010",
+          "task_description": "Task 11 for jessica_martinez",
+          "duration": 194.31770567883262,
+          "num_actions": 17,
+          "start_time": 1700036000,
+          "end_time": 1700036194.3177056
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000011",
+          "task_description": "Task 12 for jessica_martinez",
+          "duration": 173.92513835319187,
+          "num_actions": 16,
+          "start_time": 1700039600,
+          "end_time": 1700039773.9251382
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000012",
+          "task_description": "Task 13 for jessica_martinez",
+          "duration": 123.68510991848953,
+          "num_actions": 20,
+          "start_time": 1700043200,
+          "end_time": 1700043323.6851099
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000013",
+          "task_description": "Task 14 for jessica_martinez",
+          "duration": 162.26102850300526,
+          "num_actions": 24,
+          "start_time": 1700046800,
+          "end_time": 1700046962.2610285
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000014",
+          "task_description": "Task 15 for jessica_martinez",
+          "duration": 203.18125514038806,
+          "num_actions": 17,
+          "start_time": 1700050400,
+          "end_time": 1700050603.181255
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000015",
+          "task_description": "Task 16 for jessica_martinez",
+          "duration": 156.0867401600815,
+          "num_actions": 16,
+          "start_time": 1700054000,
+          "end_time": 1700054156.0867403
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000016",
+          "task_description": "Task 17 for jessica_martinez",
+          "duration": 185.52087240997935,
+          "num_actions": 28,
+          "start_time": 1700057600,
+          "end_time": 1700057785.5208724
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000017",
+          "task_description": "Task 18 for jessica_martinez",
+          "duration": 120.83979522335471,
+          "num_actions": 15,
+          "start_time": 1700061200,
+          "end_time": 1700061320.839795
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000018",
+          "task_description": "Task 19 for jessica_martinez",
+          "duration": 181.79613524643523,
+          "num_actions": 14,
+          "start_time": 1700064800,
+          "end_time": 1700064981.7961352
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000019",
+          "task_description": "Task 20 for jessica_martinez",
+          "duration": 146.2882189903323,
+          "num_actions": 26,
+          "start_time": 1700068400,
+          "end_time": 1700068546.288219
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000020",
+          "task_description": "Task 21 for jessica_martinez",
+          "duration": 157.9105092510811,
+          "num_actions": 21,
+          "start_time": 1700072000,
+          "end_time": 1700072157.9105093
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000021",
+          "task_description": "Task 22 for jessica_martinez",
+          "duration": 129.8268586055049,
+          "num_actions": 24,
+          "start_time": 1700075600,
+          "end_time": 1700075729.8268585
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000022",
+          "task_description": "Task 23 for jessica_martinez",
+          "duration": 196.00757105733146,
+          "num_actions": 14,
+          "start_time": 1700079200,
+          "end_time": 1700079396.007571
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000023",
+          "task_description": "Task 24 for jessica_martinez",
+          "duration": 171.9909919340826,
+          "num_actions": 20,
+          "start_time": 1700082800,
+          "end_time": 1700082971.9909918
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000024",
+          "task_description": "Task 25 for jessica_martinez",
+          "duration": 137.7607219382006,
+          "num_actions": 14,
+          "start_time": 1700086400,
+          "end_time": 1700086537.760722
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000025",
+          "task_description": "Task 26 for jessica_martinez",
+          "duration": 123.41213994866918,
+          "num_actions": 27,
+          "start_time": 1700090000,
+          "end_time": 1700090123.41214
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000026",
+          "task_description": "Task 27 for jessica_martinez",
+          "duration": 158.82454379914859,
+          "num_actions": 23,
+          "start_time": 1700093600,
+          "end_time": 1700093758.8245437
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000027",
+          "task_description": "Task 28 for jessica_martinez",
+          "duration": 168.9648963427937,
+          "num_actions": 24,
+          "start_time": 1700097200,
+          "end_time": 1700097368.9648964
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000028",
+          "task_description": "Task 29 for jessica_martinez",
+          "duration": 188.88380145767536,
+          "num_actions": 11,
+          "start_time": 1700100800,
+          "end_time": 1700100988.8838015
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000029",
+          "task_description": "Task 30 for jessica_martinez",
+          "duration": 162.7560509410663,
+          "num_actions": 26,
+          "start_time": 1700104400,
+          "end_time": 1700104562.7560508
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000030",
+          "task_description": "Task 31 for jessica_martinez",
+          "duration": 142.03003367228587,
+          "num_actions": 15,
+          "start_time": 1700108000,
+          "end_time": 1700108142.0300336
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000031",
+          "task_description": "Task 32 for jessica_martinez",
+          "duration": 187.90006332548683,
+          "num_actions": 24,
+          "start_time": 1700111600,
+          "end_time": 1700111787.9000633
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000032",
+          "task_description": "Task 33 for jessica_martinez",
+          "duration": 189.3574381560761,
+          "num_actions": 16,
+          "start_time": 1700115200,
+          "end_time": 1700115389.357438
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000033",
+          "task_description": "Task 34 for jessica_martinez",
+          "duration": 123.06868223428552,
+          "num_actions": 14,
+          "start_time": 1700118800,
+          "end_time": 1700118923.0686822
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000034",
+          "task_description": "Task 35 for jessica_martinez",
+          "duration": 174.89581201916425,
+          "num_actions": 18,
+          "start_time": 1700122400,
+          "end_time": 1700122574.895812
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000035",
+          "task_description": "Task 36 for jessica_martinez",
+          "duration": 117.54204202516854,
+          "num_actions": 21,
+          "start_time": 1700126000,
+          "end_time": 1700126117.542042
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000036",
+          "task_description": "Task 37 for jessica_martinez",
+          "duration": 207.1967895824818,
+          "num_actions": 24,
+          "start_time": 1700129600,
+          "end_time": 1700129807.1967895
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000037",
+          "task_description": "Task 38 for jessica_martinez",
+          "duration": 140.6139894176234,
+          "num_actions": 26,
+          "start_time": 1700133200,
+          "end_time": 1700133340.6139894
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000038",
+          "task_description": "Task 39 for jessica_martinez",
+          "duration": 161.136326475261,
+          "num_actions": 10,
+          "start_time": 1700136800,
+          "end_time": 1700136961.1363266
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000039",
+          "task_description": "Task 40 for jessica_martinez",
+          "duration": 147.2902207493471,
+          "num_actions": 16,
+          "start_time": 1700140400,
+          "end_time": 1700140547.2902207
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000040",
+          "task_description": "Task 41 for jessica_martinez",
+          "duration": 124.63427373875173,
+          "num_actions": 23,
+          "start_time": 1700144000,
+          "end_time": 1700144124.6342738
+        },
+        {
+          "trajectory_id": "traj_jessica_martinez_000041",
+          "task_description": "Task 42 for jessica_martinez",
+          "duration": 175.09086023631534,
+          "num_actions": 18,
+          "start_time": 1700147600,
+          "end_time": 1700147775.0908601
+        }
+      ]
+    },
+    "robert_taylor": {
+      "user_id": "robert_taylor",
+      "num_tasks": 75,
+      "total_duration_seconds": 8242.696374859008,
+      "total_duration_hours": 2.28963788190528,
+      "tasks": [
+        {
+          "trajectory_id": "traj_robert_taylor_000000",
+          "task_description": "Task 1 for robert_taylor",
+          "duration": 108.79489779422234,
+          "num_actions": 15,
+          "start_time": 1700000000,
+          "end_time": 1700000108.7948978
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000001",
+          "task_description": "Task 2 for robert_taylor",
+          "duration": 104.84196896187393,
+          "num_actions": 10,
+          "start_time": 1700003600,
+          "end_time": 1700003704.841969
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000002",
+          "task_description": "Task 3 for robert_taylor",
+          "duration": 88.75062142776251,
+          "num_actions": 15,
+          "start_time": 1700007200,
+          "end_time": 1700007288.7506213
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000003",
+          "task_description": "Task 4 for robert_taylor",
+          "duration": 82.71141692965811,
+          "num_actions": 18,
+          "start_time": 1700010800,
+          "end_time": 1700010882.711417
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000004",
+          "task_description": "Task 5 for robert_taylor",
+          "duration": 112.25570618649203,
+          "num_actions": 20,
+          "start_time": 1700014400,
+          "end_time": 1700014512.255706
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000005",
+          "task_description": "Task 6 for robert_taylor",
+          "duration": 87.88182900910861,
+          "num_actions": 28,
+          "start_time": 1700018000,
+          "end_time": 1700018087.881829
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000006",
+          "task_description": "Task 7 for robert_taylor",
+          "duration": 89.88979817291964,
+          "num_actions": 25,
+          "start_time": 1700021600,
+          "end_time": 1700021689.8897982
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000007",
+          "task_description": "Task 8 for robert_taylor",
+          "duration": 111.47719646662095,
+          "num_actions": 17,
+          "start_time": 1700025200,
+          "end_time": 1700025311.4771965
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000008",
+          "task_description": "Task 9 for robert_taylor",
+          "duration": 107.05023893987085,
+          "num_actions": 22,
+          "start_time": 1700028800,
+          "end_time": 1700028907.0502388
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000009",
+          "task_description": "Task 10 for robert_taylor",
+          "duration": 107.14159372247187,
+          "num_actions": 20,
+          "start_time": 1700032400,
+          "end_time": 1700032507.1415937
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000010",
+          "task_description": "Task 11 for robert_taylor",
+          "duration": 104.89322819164826,
+          "num_actions": 15,
+          "start_time": 1700036000,
+          "end_time": 1700036104.8932283
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000011",
+          "task_description": "Task 12 for robert_taylor",
+          "duration": 139.80276925456124,
+          "num_actions": 15,
+          "start_time": 1700039600,
+          "end_time": 1700039739.8027692
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000012",
+          "task_description": "Task 13 for robert_taylor",
+          "duration": 100.66873652207808,
+          "num_actions": 20,
+          "start_time": 1700043200,
+          "end_time": 1700043300.6687365
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000013",
+          "task_description": "Task 14 for robert_taylor",
+          "duration": 139.51449540266228,
+          "num_actions": 17,
+          "start_time": 1700046800,
+          "end_time": 1700046939.5144954
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000014",
+          "task_description": "Task 15 for robert_taylor",
+          "duration": 101.5117507579941,
+          "num_actions": 10,
+          "start_time": 1700050400,
+          "end_time": 1700050501.5117507
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000015",
+          "task_description": "Task 16 for robert_taylor",
+          "duration": 138.5287507405505,
+          "num_actions": 24,
+          "start_time": 1700054000,
+          "end_time": 1700054138.5287507
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000016",
+          "task_description": "Task 17 for robert_taylor",
+          "duration": 90.28648724313048,
+          "num_actions": 25,
+          "start_time": 1700057600,
+          "end_time": 1700057690.2864873
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000017",
+          "task_description": "Task 18 for robert_taylor",
+          "duration": 91.765387068726,
+          "num_actions": 26,
+          "start_time": 1700061200,
+          "end_time": 1700061291.765387
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000018",
+          "task_description": "Task 19 for robert_taylor",
+          "duration": 132.55346103616776,
+          "num_actions": 23,
+          "start_time": 1700064800,
+          "end_time": 1700064932.553461
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000019",
+          "task_description": "Task 20 for robert_taylor",
+          "duration": 125.4849284667734,
+          "num_actions": 16,
+          "start_time": 1700068400,
+          "end_time": 1700068525.4849284
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000020",
+          "task_description": "Task 21 for robert_taylor",
+          "duration": 115.72092139937978,
+          "num_actions": 11,
+          "start_time": 1700072000,
+          "end_time": 1700072115.7209215
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000021",
+          "task_description": "Task 22 for robert_taylor",
+          "duration": 91.82189229063353,
+          "num_actions": 29,
+          "start_time": 1700075600,
+          "end_time": 1700075691.8218923
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000022",
+          "task_description": "Task 23 for robert_taylor",
+          "duration": 118.645260864566,
+          "num_actions": 17,
+          "start_time": 1700079200,
+          "end_time": 1700079318.6452608
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000023",
+          "task_description": "Task 24 for robert_taylor",
+          "duration": 128.84876891501474,
+          "num_actions": 11,
+          "start_time": 1700082800,
+          "end_time": 1700082928.848769
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000024",
+          "task_description": "Task 25 for robert_taylor",
+          "duration": 92.3106306370596,
+          "num_actions": 20,
+          "start_time": 1700086400,
+          "end_time": 1700086492.3106306
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000025",
+          "task_description": "Task 26 for robert_taylor",
+          "duration": 105.64276321264282,
+          "num_actions": 13,
+          "start_time": 1700090000,
+          "end_time": 1700090105.6427631
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000026",
+          "task_description": "Task 27 for robert_taylor",
+          "duration": 119.73106817202996,
+          "num_actions": 19,
+          "start_time": 1700093600,
+          "end_time": 1700093719.7310681
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000027",
+          "task_description": "Task 28 for robert_taylor",
+          "duration": 129.66192575386842,
+          "num_actions": 27,
+          "start_time": 1700097200,
+          "end_time": 1700097329.6619258
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000028",
+          "task_description": "Task 29 for robert_taylor",
+          "duration": 121.50516061053754,
+          "num_actions": 18,
+          "start_time": 1700100800,
+          "end_time": 1700100921.5051606
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000029",
+          "task_description": "Task 30 for robert_taylor",
+          "duration": 111.08644932295938,
+          "num_actions": 18,
+          "start_time": 1700104400,
+          "end_time": 1700104511.0864494
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000030",
+          "task_description": "Task 31 for robert_taylor",
+          "duration": 94.44410386881668,
+          "num_actions": 23,
+          "start_time": 1700108000,
+          "end_time": 1700108094.444104
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000031",
+          "task_description": "Task 32 for robert_taylor",
+          "duration": 121.44735759165997,
+          "num_actions": 28,
+          "start_time": 1700111600,
+          "end_time": 1700111721.4473577
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000032",
+          "task_description": "Task 33 for robert_taylor",
+          "duration": 88.36980620831592,
+          "num_actions": 10,
+          "start_time": 1700115200,
+          "end_time": 1700115288.3698063
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000033",
+          "task_description": "Task 34 for robert_taylor",
+          "duration": 87.697876991998,
+          "num_actions": 23,
+          "start_time": 1700118800,
+          "end_time": 1700118887.697877
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000034",
+          "task_description": "Task 35 for robert_taylor",
+          "duration": 126.32112408082882,
+          "num_actions": 26,
+          "start_time": 1700122400,
+          "end_time": 1700122526.321124
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000035",
+          "task_description": "Task 36 for robert_taylor",
+          "duration": 97.26101575045024,
+          "num_actions": 21,
+          "start_time": 1700126000,
+          "end_time": 1700126097.2610157
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000036",
+          "task_description": "Task 37 for robert_taylor",
+          "duration": 137.89878710035782,
+          "num_actions": 26,
+          "start_time": 1700129600,
+          "end_time": 1700129737.898787
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000037",
+          "task_description": "Task 38 for robert_taylor",
+          "duration": 112.38847502770484,
+          "num_actions": 21,
+          "start_time": 1700133200,
+          "end_time": 1700133312.388475
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000038",
+          "task_description": "Task 39 for robert_taylor",
+          "duration": 100.29389015833584,
+          "num_actions": 10,
+          "start_time": 1700136800,
+          "end_time": 1700136900.2938902
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000039",
+          "task_description": "Task 40 for robert_taylor",
+          "duration": 105.86016255494489,
+          "num_actions": 28,
+          "start_time": 1700140400,
+          "end_time": 1700140505.8601625
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000040",
+          "task_description": "Task 41 for robert_taylor",
+          "duration": 120.79588074257923,
+          "num_actions": 25,
+          "start_time": 1700144000,
+          "end_time": 1700144120.7958808
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000041",
+          "task_description": "Task 42 for robert_taylor",
+          "duration": 93.43866413477109,
+          "num_actions": 29,
+          "start_time": 1700147600,
+          "end_time": 1700147693.4386642
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000042",
+          "task_description": "Task 43 for robert_taylor",
+          "duration": 107.78022455139897,
+          "num_actions": 23,
+          "start_time": 1700151200,
+          "end_time": 1700151307.7802246
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000043",
+          "task_description": "Task 44 for robert_taylor",
+          "duration": 92.17772248360252,
+          "num_actions": 21,
+          "start_time": 1700154800,
+          "end_time": 1700154892.1777225
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000044",
+          "task_description": "Task 45 for robert_taylor",
+          "duration": 128.63845731726096,
+          "num_actions": 29,
+          "start_time": 1700158400,
+          "end_time": 1700158528.6384573
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000045",
+          "task_description": "Task 46 for robert_taylor",
+          "duration": 129.89396924345152,
+          "num_actions": 13,
+          "start_time": 1700162000,
+          "end_time": 1700162129.8939693
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000046",
+          "task_description": "Task 47 for robert_taylor",
+          "duration": 136.79136146655455,
+          "num_actions": 12,
+          "start_time": 1700165600,
+          "end_time": 1700165736.7913616
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000047",
+          "task_description": "Task 48 for robert_taylor",
+          "duration": 83.26160380738705,
+          "num_actions": 27,
+          "start_time": 1700169200,
+          "end_time": 1700169283.2616038
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000048",
+          "task_description": "Task 49 for robert_taylor",
+          "duration": 120.89147101667524,
+          "num_actions": 20,
+          "start_time": 1700172800,
+          "end_time": 1700172920.891471
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000049",
+          "task_description": "Task 50 for robert_taylor",
+          "duration": 98.82369079804545,
+          "num_actions": 25,
+          "start_time": 1700176400,
+          "end_time": 1700176498.823691
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000050",
+          "task_description": "Task 51 for robert_taylor",
+          "duration": 84.28471883230701,
+          "num_actions": 13,
+          "start_time": 1700180000,
+          "end_time": 1700180084.2847188
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000051",
+          "task_description": "Task 52 for robert_taylor",
+          "duration": 79.66246772418499,
+          "num_actions": 13,
+          "start_time": 1700183600,
+          "end_time": 1700183679.6624677
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000052",
+          "task_description": "Task 53 for robert_taylor",
+          "duration": 136.9705848343794,
+          "num_actions": 16,
+          "start_time": 1700187200,
+          "end_time": 1700187336.9705849
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000053",
+          "task_description": "Task 54 for robert_taylor",
+          "duration": 100.244304047477,
+          "num_actions": 16,
+          "start_time": 1700190800,
+          "end_time": 1700190900.244304
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000054",
+          "task_description": "Task 55 for robert_taylor",
+          "duration": 77.32279251392296,
+          "num_actions": 26,
+          "start_time": 1700194400,
+          "end_time": 1700194477.3227925
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000055",
+          "task_description": "Task 56 for robert_taylor",
+          "duration": 124.17582645788107,
+          "num_actions": 20,
+          "start_time": 1700198000,
+          "end_time": 1700198124.1758265
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000056",
+          "task_description": "Task 57 for robert_taylor",
+          "duration": 89.34445345610828,
+          "num_actions": 27,
+          "start_time": 1700201600,
+          "end_time": 1700201689.3444536
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000057",
+          "task_description": "Task 58 for robert_taylor",
+          "duration": 136.24020472444118,
+          "num_actions": 19,
+          "start_time": 1700205200,
+          "end_time": 1700205336.2402048
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000058",
+          "task_description": "Task 59 for robert_taylor",
+          "duration": 141.47340886107136,
+          "num_actions": 16,
+          "start_time": 1700208800,
+          "end_time": 1700208941.473409
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000059",
+          "task_description": "Task 60 for robert_taylor",
+          "duration": 140.82750994532523,
+          "num_actions": 17,
+          "start_time": 1700212400,
+          "end_time": 1700212540.8275099
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000060",
+          "task_description": "Task 61 for robert_taylor",
+          "duration": 140.01692618638666,
+          "num_actions": 23,
+          "start_time": 1700216000,
+          "end_time": 1700216140.0169263
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000061",
+          "task_description": "Task 62 for robert_taylor",
+          "duration": 134.54416723056482,
+          "num_actions": 12,
+          "start_time": 1700219600,
+          "end_time": 1700219734.5441673
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000062",
+          "task_description": "Task 63 for robert_taylor",
+          "duration": 141.9213754481143,
+          "num_actions": 18,
+          "start_time": 1700223200,
+          "end_time": 1700223341.9213755
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000063",
+          "task_description": "Task 64 for robert_taylor",
+          "duration": 108.48975081017308,
+          "num_actions": 13,
+          "start_time": 1700226800,
+          "end_time": 1700226908.4897509
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000064",
+          "task_description": "Task 65 for robert_taylor",
+          "duration": 96.47887823527171,
+          "num_actions": 21,
+          "start_time": 1700230400,
+          "end_time": 1700230496.4788783
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000065",
+          "task_description": "Task 66 for robert_taylor",
+          "duration": 81.47676276797125,
+          "num_actions": 15,
+          "start_time": 1700234000,
+          "end_time": 1700234081.4767628
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000066",
+          "task_description": "Task 67 for robert_taylor",
+          "duration": 134.01347801003655,
+          "num_actions": 29,
+          "start_time": 1700237600,
+          "end_time": 1700237734.013478
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000067",
+          "task_description": "Task 68 for robert_taylor",
+          "duration": 105.86063054525354,
+          "num_actions": 13,
+          "start_time": 1700241200,
+          "end_time": 1700241305.8606305
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000068",
+          "task_description": "Task 69 for robert_taylor",
+          "duration": 94.80767917044034,
+          "num_actions": 28,
+          "start_time": 1700244800,
+          "end_time": 1700244894.8076792
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000069",
+          "task_description": "Task 70 for robert_taylor",
+          "duration": 97.90733786860973,
+          "num_actions": 22,
+          "start_time": 1700248400,
+          "end_time": 1700248497.907338
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000070",
+          "task_description": "Task 71 for robert_taylor",
+          "duration": 93.35658941680346,
+          "num_actions": 21,
+          "start_time": 1700252000,
+          "end_time": 1700252093.3565893
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000071",
+          "task_description": "Task 72 for robert_taylor",
+          "duration": 110.99534800909608,
+          "num_actions": 13,
+          "start_time": 1700255600,
+          "end_time": 1700255710.995348
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000072",
+          "task_description": "Task 73 for robert_taylor",
+          "duration": 138.5174840628307,
+          "num_actions": 12,
+          "start_time": 1700259200,
+          "end_time": 1700259338.517484
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000073",
+          "task_description": "Task 74 for robert_taylor",
+          "duration": 84.03248684709793,
+          "num_actions": 12,
+          "start_time": 1700262800,
+          "end_time": 1700262884.032487
+        },
+        {
+          "trajectory_id": "traj_robert_taylor_000074",
+          "task_description": "Task 75 for robert_taylor",
+          "duration": 84.47546048413496,
+          "num_actions": 16,
+          "start_time": 1700266400,
+          "end_time": 1700266484.4754605
+        }
+      ]
+    },
+    "lisa_anderson": {
+      "user_id": "lisa_anderson",
+      "num_tasks": 61,
+      "total_duration_seconds": 6128.329210249902,
+      "total_duration_hours": 1.7023136695138616,
+      "tasks": [
+        {
+          "trajectory_id": "traj_lisa_anderson_000000",
+          "task_description": "Task 1 for lisa_anderson",
+          "duration": 88.48953103310292,
+          "num_actions": 18,
+          "start_time": 1700000000,
+          "end_time": 1700000088.489531
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000001",
+          "task_description": "Task 2 for lisa_anderson",
+          "duration": 97.79040282147517,
+          "num_actions": 21,
+          "start_time": 1700003600,
+          "end_time": 1700003697.790403
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000002",
+          "task_description": "Task 3 for lisa_anderson",
+          "duration": 100.93735938323319,
+          "num_actions": 27,
+          "start_time": 1700007200,
+          "end_time": 1700007300.9373593
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000003",
+          "task_description": "Task 4 for lisa_anderson",
+          "duration": 85.71405366212262,
+          "num_actions": 25,
+          "start_time": 1700010800,
+          "end_time": 1700010885.7140536
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000004",
+          "task_description": "Task 5 for lisa_anderson",
+          "duration": 71.47535065925153,
+          "num_actions": 24,
+          "start_time": 1700014400,
+          "end_time": 1700014471.4753506
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000005",
+          "task_description": "Task 6 for lisa_anderson",
+          "duration": 98.29248503654591,
+          "num_actions": 21,
+          "start_time": 1700018000,
+          "end_time": 1700018098.292485
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000006",
+          "task_description": "Task 7 for lisa_anderson",
+          "duration": 87.83873893866809,
+          "num_actions": 20,
+          "start_time": 1700021600,
+          "end_time": 1700021687.838739
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000007",
+          "task_description": "Task 8 for lisa_anderson",
+          "duration": 124.71840061818042,
+          "num_actions": 26,
+          "start_time": 1700025200,
+          "end_time": 1700025324.7184007
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000008",
+          "task_description": "Task 9 for lisa_anderson",
+          "duration": 128.9002403813851,
+          "num_actions": 25,
+          "start_time": 1700028800,
+          "end_time": 1700028928.9002404
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000009",
+          "task_description": "Task 10 for lisa_anderson",
+          "duration": 72.67402307000768,
+          "num_actions": 17,
+          "start_time": 1700032400,
+          "end_time": 1700032472.6740232
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000010",
+          "task_description": "Task 11 for lisa_anderson",
+          "duration": 109.18971527609689,
+          "num_actions": 20,
+          "start_time": 1700036000,
+          "end_time": 1700036109.1897154
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000011",
+          "task_description": "Task 12 for lisa_anderson",
+          "duration": 112.8997966963696,
+          "num_actions": 12,
+          "start_time": 1700039600,
+          "end_time": 1700039712.8997967
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000012",
+          "task_description": "Task 13 for lisa_anderson",
+          "duration": 83.70928006665933,
+          "num_actions": 21,
+          "start_time": 1700043200,
+          "end_time": 1700043283.70928
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000013",
+          "task_description": "Task 14 for lisa_anderson",
+          "duration": 83.09543429383737,
+          "num_actions": 25,
+          "start_time": 1700046800,
+          "end_time": 1700046883.0954342
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000014",
+          "task_description": "Task 15 for lisa_anderson",
+          "duration": 77.09736471108238,
+          "num_actions": 24,
+          "start_time": 1700050400,
+          "end_time": 1700050477.0973647
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000015",
+          "task_description": "Task 16 for lisa_anderson",
+          "duration": 126.67595075692691,
+          "num_actions": 11,
+          "start_time": 1700054000,
+          "end_time": 1700054126.6759508
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000016",
+          "task_description": "Task 17 for lisa_anderson",
+          "duration": 84.2791997974004,
+          "num_actions": 20,
+          "start_time": 1700057600,
+          "end_time": 1700057684.2791998
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000017",
+          "task_description": "Task 18 for lisa_anderson",
+          "duration": 122.19822762995678,
+          "num_actions": 15,
+          "start_time": 1700061200,
+          "end_time": 1700061322.1982276
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000018",
+          "task_description": "Task 19 for lisa_anderson",
+          "duration": 128.67845700247253,
+          "num_actions": 12,
+          "start_time": 1700064800,
+          "end_time": 1700064928.678457
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000019",
+          "task_description": "Task 20 for lisa_anderson",
+          "duration": 95.52057035505604,
+          "num_actions": 10,
+          "start_time": 1700068400,
+          "end_time": 1700068495.5205703
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000020",
+          "task_description": "Task 21 for lisa_anderson",
+          "duration": 92.66062540231752,
+          "num_actions": 26,
+          "start_time": 1700072000,
+          "end_time": 1700072092.6606255
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000021",
+          "task_description": "Task 22 for lisa_anderson",
+          "duration": 103.71267270218692,
+          "num_actions": 13,
+          "start_time": 1700075600,
+          "end_time": 1700075703.7126727
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000022",
+          "task_description": "Task 23 for lisa_anderson",
+          "duration": 104.14643439782694,
+          "num_actions": 27,
+          "start_time": 1700079200,
+          "end_time": 1700079304.1464343
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000023",
+          "task_description": "Task 24 for lisa_anderson",
+          "duration": 105.60864788820683,
+          "num_actions": 12,
+          "start_time": 1700082800,
+          "end_time": 1700082905.6086478
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000024",
+          "task_description": "Task 25 for lisa_anderson",
+          "duration": 115.30622554525492,
+          "num_actions": 12,
+          "start_time": 1700086400,
+          "end_time": 1700086515.3062255
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000025",
+          "task_description": "Task 26 for lisa_anderson",
+          "duration": 92.05549444435364,
+          "num_actions": 22,
+          "start_time": 1700090000,
+          "end_time": 1700090092.0554945
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000026",
+          "task_description": "Task 27 for lisa_anderson",
+          "duration": 128.19673481585784,
+          "num_actions": 12,
+          "start_time": 1700093600,
+          "end_time": 1700093728.196735
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000027",
+          "task_description": "Task 28 for lisa_anderson",
+          "duration": 86.88497797384566,
+          "num_actions": 11,
+          "start_time": 1700097200,
+          "end_time": 1700097286.884978
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000028",
+          "task_description": "Task 29 for lisa_anderson",
+          "duration": 120.66915031767536,
+          "num_actions": 22,
+          "start_time": 1700100800,
+          "end_time": 1700100920.6691504
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000029",
+          "task_description": "Task 30 for lisa_anderson",
+          "duration": 98.56019611901507,
+          "num_actions": 20,
+          "start_time": 1700104400,
+          "end_time": 1700104498.5601962
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000030",
+          "task_description": "Task 31 for lisa_anderson",
+          "duration": 124.93810716475981,
+          "num_actions": 12,
+          "start_time": 1700108000,
+          "end_time": 1700108124.9381073
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000031",
+          "task_description": "Task 32 for lisa_anderson",
+          "duration": 105.08780038600109,
+          "num_actions": 24,
+          "start_time": 1700111600,
+          "end_time": 1700111705.0878005
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000032",
+          "task_description": "Task 33 for lisa_anderson",
+          "duration": 87.97103550523236,
+          "num_actions": 11,
+          "start_time": 1700115200,
+          "end_time": 1700115287.9710355
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000033",
+          "task_description": "Task 34 for lisa_anderson",
+          "duration": 115.90690863456916,
+          "num_actions": 18,
+          "start_time": 1700118800,
+          "end_time": 1700118915.9069088
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000034",
+          "task_description": "Task 35 for lisa_anderson",
+          "duration": 103.23336277614999,
+          "num_actions": 16,
+          "start_time": 1700122400,
+          "end_time": 1700122503.2333627
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000035",
+          "task_description": "Task 36 for lisa_anderson",
+          "duration": 79.83872993398576,
+          "num_actions": 29,
+          "start_time": 1700126000,
+          "end_time": 1700126079.8387299
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000036",
+          "task_description": "Task 37 for lisa_anderson",
+          "duration": 109.54754488013324,
+          "num_actions": 17,
+          "start_time": 1700129600,
+          "end_time": 1700129709.547545
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000037",
+          "task_description": "Task 38 for lisa_anderson",
+          "duration": 87.04359337179521,
+          "num_actions": 23,
+          "start_time": 1700133200,
+          "end_time": 1700133287.0435934
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000038",
+          "task_description": "Task 39 for lisa_anderson",
+          "duration": 94.45340200248552,
+          "num_actions": 14,
+          "start_time": 1700136800,
+          "end_time": 1700136894.453402
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000039",
+          "task_description": "Task 40 for lisa_anderson",
+          "duration": 96.87471309073526,
+          "num_actions": 13,
+          "start_time": 1700140400,
+          "end_time": 1700140496.8747132
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000040",
+          "task_description": "Task 41 for lisa_anderson",
+          "duration": 117.49788902338136,
+          "num_actions": 22,
+          "start_time": 1700144000,
+          "end_time": 1700144117.497889
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000041",
+          "task_description": "Task 42 for lisa_anderson",
+          "duration": 110.25240293945578,
+          "num_actions": 11,
+          "start_time": 1700147600,
+          "end_time": 1700147710.252403
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000042",
+          "task_description": "Task 43 for lisa_anderson",
+          "duration": 112.80964420924002,
+          "num_actions": 27,
+          "start_time": 1700151200,
+          "end_time": 1700151312.8096442
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000043",
+          "task_description": "Task 44 for lisa_anderson",
+          "duration": 115.97570307506757,
+          "num_actions": 23,
+          "start_time": 1700154800,
+          "end_time": 1700154915.975703
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000044",
+          "task_description": "Task 45 for lisa_anderson",
+          "duration": 80.55847853558159,
+          "num_actions": 13,
+          "start_time": 1700158400,
+          "end_time": 1700158480.5584786
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000045",
+          "task_description": "Task 46 for lisa_anderson",
+          "duration": 96.03297640742672,
+          "num_actions": 27,
+          "start_time": 1700162000,
+          "end_time": 1700162096.0329764
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000046",
+          "task_description": "Task 47 for lisa_anderson",
+          "duration": 78.77662208299498,
+          "num_actions": 11,
+          "start_time": 1700165600,
+          "end_time": 1700165678.776622
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000047",
+          "task_description": "Task 48 for lisa_anderson",
+          "duration": 78.56704165576083,
+          "num_actions": 29,
+          "start_time": 1700169200,
+          "end_time": 1700169278.5670416
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000048",
+          "task_description": "Task 49 for lisa_anderson",
+          "duration": 113.71346562851879,
+          "num_actions": 13,
+          "start_time": 1700172800,
+          "end_time": 1700172913.7134657
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000049",
+          "task_description": "Task 50 for lisa_anderson",
+          "duration": 105.64478140628017,
+          "num_actions": 12,
+          "start_time": 1700176400,
+          "end_time": 1700176505.6447814
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000050",
+          "task_description": "Task 51 for lisa_anderson",
+          "duration": 123.32041635681969,
+          "num_actions": 25,
+          "start_time": 1700180000,
+          "end_time": 1700180123.3204165
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000051",
+          "task_description": "Task 52 for lisa_anderson",
+          "duration": 109.37171476963046,
+          "num_actions": 28,
+          "start_time": 1700183600,
+          "end_time": 1700183709.3717148
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000052",
+          "task_description": "Task 53 for lisa_anderson",
+          "duration": 90.1389232017415,
+          "num_actions": 26,
+          "start_time": 1700187200,
+          "end_time": 1700187290.1389232
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000053",
+          "task_description": "Task 54 for lisa_anderson",
+          "duration": 122.63417191957511,
+          "num_actions": 21,
+          "start_time": 1700190800,
+          "end_time": 1700190922.634172
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000054",
+          "task_description": "Task 55 for lisa_anderson",
+          "duration": 73.28361199504975,
+          "num_actions": 10,
+          "start_time": 1700194400,
+          "end_time": 1700194473.283612
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000055",
+          "task_description": "Task 56 for lisa_anderson",
+          "duration": 104.64306224233336,
+          "num_actions": 20,
+          "start_time": 1700198000,
+          "end_time": 1700198104.6430624
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000056",
+          "task_description": "Task 57 for lisa_anderson",
+          "duration": 122.84994999765293,
+          "num_actions": 16,
+          "start_time": 1700201600,
+          "end_time": 1700201722.84995
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000057",
+          "task_description": "Task 58 for lisa_anderson",
+          "duration": 94.47328346332382,
+          "num_actions": 26,
+          "start_time": 1700205200,
+          "end_time": 1700205294.4732835
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000058",
+          "task_description": "Task 59 for lisa_anderson",
+          "duration": 89.43967120125001,
+          "num_actions": 18,
+          "start_time": 1700208800,
+          "end_time": 1700208889.4396713
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000059",
+          "task_description": "Task 60 for lisa_anderson",
+          "duration": 84.01407772945613,
+          "num_actions": 20,
+          "start_time": 1700212400,
+          "end_time": 1700212484.0140777
+        },
+        {
+          "trajectory_id": "traj_lisa_anderson_000060",
+          "task_description": "Task 61 for lisa_anderson",
+          "duration": 71.46038286714229,
+          "num_actions": 28,
+          "start_time": 1700216000,
+          "end_time": 1700216071.460383
+        }
+      ]
+    },
+    "james_wilson": {
+      "user_id": "james_wilson",
+      "num_tasks": 35,
+      "total_duration_seconds": 7147.469991830714,
+      "total_duration_hours": 1.9854083310640873,
+      "tasks": [
+        {
+          "trajectory_id": "traj_james_wilson_000000",
+          "task_description": "Task 1 for james_wilson",
+          "duration": 230.95855420787365,
+          "num_actions": 29,
+          "start_time": 1700000000,
+          "end_time": 1700000230.9585543
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000001",
+          "task_description": "Task 2 for james_wilson",
+          "duration": 172.63341452541243,
+          "num_actions": 28,
+          "start_time": 1700003600,
+          "end_time": 1700003772.6334145
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000002",
+          "task_description": "Task 3 for james_wilson",
+          "duration": 239.5678694803304,
+          "num_actions": 27,
+          "start_time": 1700007200,
+          "end_time": 1700007439.5678694
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000003",
+          "task_description": "Task 4 for james_wilson",
+          "duration": 210.08998861989747,
+          "num_actions": 25,
+          "start_time": 1700010800,
+          "end_time": 1700011010.0899887
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000004",
+          "task_description": "Task 5 for james_wilson",
+          "duration": 143.92492344200656,
+          "num_actions": 17,
+          "start_time": 1700014400,
+          "end_time": 1700014543.9249234
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000005",
+          "task_description": "Task 6 for james_wilson",
+          "duration": 224.87355724257534,
+          "num_actions": 18,
+          "start_time": 1700018000,
+          "end_time": 1700018224.8735573
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000006",
+          "task_description": "Task 7 for james_wilson",
+          "duration": 163.09770860969914,
+          "num_actions": 28,
+          "start_time": 1700021600,
+          "end_time": 1700021763.0977087
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000007",
+          "task_description": "Task 8 for james_wilson",
+          "duration": 214.55074922062428,
+          "num_actions": 27,
+          "start_time": 1700025200,
+          "end_time": 1700025414.5507493
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000008",
+          "task_description": "Task 9 for james_wilson",
+          "duration": 234.10158226757912,
+          "num_actions": 14,
+          "start_time": 1700028800,
+          "end_time": 1700029034.1015823
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000009",
+          "task_description": "Task 10 for james_wilson",
+          "duration": 175.88989489360384,
+          "num_actions": 20,
+          "start_time": 1700032400,
+          "end_time": 1700032575.889895
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000010",
+          "task_description": "Task 11 for james_wilson",
+          "duration": 239.2592078764855,
+          "num_actions": 28,
+          "start_time": 1700036000,
+          "end_time": 1700036239.259208
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000011",
+          "task_description": "Task 12 for james_wilson",
+          "duration": 217.55644827821436,
+          "num_actions": 28,
+          "start_time": 1700039600,
+          "end_time": 1700039817.5564482
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000012",
+          "task_description": "Task 13 for james_wilson",
+          "duration": 154.7029983365023,
+          "num_actions": 28,
+          "start_time": 1700043200,
+          "end_time": 1700043354.7029984
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000013",
+          "task_description": "Task 14 for james_wilson",
+          "duration": 233.7785207269605,
+          "num_actions": 28,
+          "start_time": 1700046800,
+          "end_time": 1700047033.7785208
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000014",
+          "task_description": "Task 15 for james_wilson",
+          "duration": 166.98785900244948,
+          "num_actions": 16,
+          "start_time": 1700050400,
+          "end_time": 1700050566.987859
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000015",
+          "task_description": "Task 16 for james_wilson",
+          "duration": 239.79384394631583,
+          "num_actions": 19,
+          "start_time": 1700054000,
+          "end_time": 1700054239.793844
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000016",
+          "task_description": "Task 17 for james_wilson",
+          "duration": 249.62754905082062,
+          "num_actions": 22,
+          "start_time": 1700057600,
+          "end_time": 1700057849.627549
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000017",
+          "task_description": "Task 18 for james_wilson",
+          "duration": 210.9159167340978,
+          "num_actions": 25,
+          "start_time": 1700061200,
+          "end_time": 1700061410.9159167
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000018",
+          "task_description": "Task 19 for james_wilson",
+          "duration": 239.7684943274554,
+          "num_actions": 19,
+          "start_time": 1700064800,
+          "end_time": 1700065039.7684944
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000019",
+          "task_description": "Task 20 for james_wilson",
+          "duration": 184.71837495665855,
+          "num_actions": 10,
+          "start_time": 1700068400,
+          "end_time": 1700068584.718375
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000020",
+          "task_description": "Task 21 for james_wilson",
+          "duration": 243.59476581732588,
+          "num_actions": 14,
+          "start_time": 1700072000,
+          "end_time": 1700072243.594766
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000021",
+          "task_description": "Task 22 for james_wilson",
+          "duration": 193.91541790072844,
+          "num_actions": 27,
+          "start_time": 1700075600,
+          "end_time": 1700075793.915418
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000022",
+          "task_description": "Task 23 for james_wilson",
+          "duration": 141.53168993516283,
+          "num_actions": 24,
+          "start_time": 1700079200,
+          "end_time": 1700079341.53169
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000023",
+          "task_description": "Task 24 for james_wilson",
+          "duration": 231.30746914514475,
+          "num_actions": 25,
+          "start_time": 1700082800,
+          "end_time": 1700083031.3074691
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000024",
+          "task_description": "Task 25 for james_wilson",
+          "duration": 248.55545557140718,
+          "num_actions": 25,
+          "start_time": 1700086400,
+          "end_time": 1700086648.5554557
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000025",
+          "task_description": "Task 26 for james_wilson",
+          "duration": 218.5736294962708,
+          "num_actions": 17,
+          "start_time": 1700090000,
+          "end_time": 1700090218.5736294
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000026",
+          "task_description": "Task 27 for james_wilson",
+          "duration": 149.21724917412757,
+          "num_actions": 24,
+          "start_time": 1700093600,
+          "end_time": 1700093749.2172492
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000027",
+          "task_description": "Task 28 for james_wilson",
+          "duration": 156.77519472945,
+          "num_actions": 16,
+          "start_time": 1700097200,
+          "end_time": 1700097356.7751946
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000028",
+          "task_description": "Task 29 for james_wilson",
+          "duration": 207.8916674074239,
+          "num_actions": 19,
+          "start_time": 1700100800,
+          "end_time": 1700101007.8916674
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000029",
+          "task_description": "Task 30 for james_wilson",
+          "duration": 200.9057818420334,
+          "num_actions": 21,
+          "start_time": 1700104400,
+          "end_time": 1700104600.9057817
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000030",
+          "task_description": "Task 31 for james_wilson",
+          "duration": 173.02634022271758,
+          "num_actions": 12,
+          "start_time": 1700108000,
+          "end_time": 1700108173.0263402
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000031",
+          "task_description": "Task 32 for james_wilson",
+          "duration": 213.61747566559188,
+          "num_actions": 10,
+          "start_time": 1700111600,
+          "end_time": 1700111813.6174757
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000032",
+          "task_description": "Task 33 for james_wilson",
+          "duration": 216.37518267503717,
+          "num_actions": 15,
+          "start_time": 1700115200,
+          "end_time": 1700115416.3751826
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000033",
+          "task_description": "Task 34 for james_wilson",
+          "duration": 252.4116066506112,
+          "num_actions": 19,
+          "start_time": 1700118800,
+          "end_time": 1700119052.4116066
+        },
+        {
+          "trajectory_id": "traj_james_wilson_000034",
+          "task_description": "Task 35 for james_wilson",
+          "duration": 152.97360985211867,
+          "num_actions": 26,
+          "start_time": 1700122400,
+          "end_time": 1700122552.97361
+        }
+      ]
+    },
+    "amanda_brown": {
+      "user_id": "amanda_brown",
+      "num_tasks": 49,
+      "total_duration_seconds": 7043.452661074304,
+      "total_duration_hours": 1.9565146280761956,
+      "tasks": [
+        {
+          "trajectory_id": "traj_amanda_brown_000000",
+          "task_description": "Task 1 for amanda_brown",
+          "duration": 151.23651536882423,
+          "num_actions": 22,
+          "start_time": 1700000000,
+          "end_time": 1700000151.2365153
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000001",
+          "task_description": "Task 2 for amanda_brown",
+          "duration": 174.09441018839314,
+          "num_actions": 23,
+          "start_time": 1700003600,
+          "end_time": 1700003774.0944102
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000002",
+          "task_description": "Task 3 for amanda_brown",
+          "duration": 174.18738147997823,
+          "num_actions": 23,
+          "start_time": 1700007200,
+          "end_time": 1700007374.1873815
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000003",
+          "task_description": "Task 4 for amanda_brown",
+          "duration": 159.4281959990393,
+          "num_actions": 18,
+          "start_time": 1700010800,
+          "end_time": 1700010959.428196
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000004",
+          "task_description": "Task 5 for amanda_brown",
+          "duration": 106.4286665040357,
+          "num_actions": 11,
+          "start_time": 1700014400,
+          "end_time": 1700014506.4286666
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000005",
+          "task_description": "Task 6 for amanda_brown",
+          "duration": 153.9526290766488,
+          "num_actions": 17,
+          "start_time": 1700018000,
+          "end_time": 1700018153.952629
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000006",
+          "task_description": "Task 7 for amanda_brown",
+          "duration": 142.68058119759786,
+          "num_actions": 27,
+          "start_time": 1700021600,
+          "end_time": 1700021742.680581
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000007",
+          "task_description": "Task 8 for amanda_brown",
+          "duration": 108.6470871213614,
+          "num_actions": 20,
+          "start_time": 1700025200,
+          "end_time": 1700025308.647087
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000008",
+          "task_description": "Task 9 for amanda_brown",
+          "duration": 114.14680208469939,
+          "num_actions": 23,
+          "start_time": 1700028800,
+          "end_time": 1700028914.1468022
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000009",
+          "task_description": "Task 10 for amanda_brown",
+          "duration": 161.59987486688493,
+          "num_actions": 15,
+          "start_time": 1700032400,
+          "end_time": 1700032561.599875
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000010",
+          "task_description": "Task 11 for amanda_brown",
+          "duration": 153.42555904230215,
+          "num_actions": 23,
+          "start_time": 1700036000,
+          "end_time": 1700036153.425559
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000011",
+          "task_description": "Task 12 for amanda_brown",
+          "duration": 143.10880081224562,
+          "num_actions": 28,
+          "start_time": 1700039600,
+          "end_time": 1700039743.108801
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000012",
+          "task_description": "Task 13 for amanda_brown",
+          "duration": 181.64936809958485,
+          "num_actions": 11,
+          "start_time": 1700043200,
+          "end_time": 1700043381.649368
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000013",
+          "task_description": "Task 14 for amanda_brown",
+          "duration": 170.02585279512235,
+          "num_actions": 27,
+          "start_time": 1700046800,
+          "end_time": 1700046970.0258527
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000014",
+          "task_description": "Task 15 for amanda_brown",
+          "duration": 130.39938697921028,
+          "num_actions": 26,
+          "start_time": 1700050400,
+          "end_time": 1700050530.399387
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000015",
+          "task_description": "Task 16 for amanda_brown",
+          "duration": 108.20780337042342,
+          "num_actions": 22,
+          "start_time": 1700054000,
+          "end_time": 1700054108.2078035
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000016",
+          "task_description": "Task 17 for amanda_brown",
+          "duration": 164.88610814051967,
+          "num_actions": 15,
+          "start_time": 1700057600,
+          "end_time": 1700057764.8861082
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000017",
+          "task_description": "Task 18 for amanda_brown",
+          "duration": 134.55948051185433,
+          "num_actions": 21,
+          "start_time": 1700061200,
+          "end_time": 1700061334.5594804
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000018",
+          "task_description": "Task 19 for amanda_brown",
+          "duration": 106.25750091091696,
+          "num_actions": 12,
+          "start_time": 1700064800,
+          "end_time": 1700064906.257501
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000019",
+          "task_description": "Task 20 for amanda_brown",
+          "duration": 130.8900534827397,
+          "num_actions": 20,
+          "start_time": 1700068400,
+          "end_time": 1700068530.8900535
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000020",
+          "task_description": "Task 21 for amanda_brown",
+          "duration": 154.00032933935262,
+          "num_actions": 15,
+          "start_time": 1700072000,
+          "end_time": 1700072154.0003293
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000021",
+          "task_description": "Task 22 for amanda_brown",
+          "duration": 156.83237018813,
+          "num_actions": 15,
+          "start_time": 1700075600,
+          "end_time": 1700075756.8323703
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000022",
+          "task_description": "Task 23 for amanda_brown",
+          "duration": 122.50318012144854,
+          "num_actions": 16,
+          "start_time": 1700079200,
+          "end_time": 1700079322.50318
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000023",
+          "task_description": "Task 24 for amanda_brown",
+          "duration": 107.93120168030565,
+          "num_actions": 23,
+          "start_time": 1700082800,
+          "end_time": 1700082907.9312017
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000024",
+          "task_description": "Task 25 for amanda_brown",
+          "duration": 151.97740666269422,
+          "num_actions": 17,
+          "start_time": 1700086400,
+          "end_time": 1700086551.9774067
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000025",
+          "task_description": "Task 26 for amanda_brown",
+          "duration": 139.45722263332706,
+          "num_actions": 10,
+          "start_time": 1700090000,
+          "end_time": 1700090139.4572227
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000026",
+          "task_description": "Task 27 for amanda_brown",
+          "duration": 151.27340157281756,
+          "num_actions": 25,
+          "start_time": 1700093600,
+          "end_time": 1700093751.2734015
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000027",
+          "task_description": "Task 28 for amanda_brown",
+          "duration": 168.21472522309628,
+          "num_actions": 12,
+          "start_time": 1700097200,
+          "end_time": 1700097368.2147253
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000028",
+          "task_description": "Task 29 for amanda_brown",
+          "duration": 154.08645278352122,
+          "num_actions": 21,
+          "start_time": 1700100800,
+          "end_time": 1700100954.0864527
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000029",
+          "task_description": "Task 30 for amanda_brown",
+          "duration": 180.3360899479364,
+          "num_actions": 17,
+          "start_time": 1700104400,
+          "end_time": 1700104580.3360898
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000030",
+          "task_description": "Task 31 for amanda_brown",
+          "duration": 156.6927770181781,
+          "num_actions": 10,
+          "start_time": 1700108000,
+          "end_time": 1700108156.692777
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000031",
+          "task_description": "Task 32 for amanda_brown",
+          "duration": 99.68819048395316,
+          "num_actions": 26,
+          "start_time": 1700111600,
+          "end_time": 1700111699.6881905
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000032",
+          "task_description": "Task 33 for amanda_brown",
+          "duration": 145.72963089409623,
+          "num_actions": 27,
+          "start_time": 1700115200,
+          "end_time": 1700115345.729631
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000033",
+          "task_description": "Task 34 for amanda_brown",
+          "duration": 146.61195512244515,
+          "num_actions": 29,
+          "start_time": 1700118800,
+          "end_time": 1700118946.6119552
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000034",
+          "task_description": "Task 35 for amanda_brown",
+          "duration": 125.58473366167973,
+          "num_actions": 16,
+          "start_time": 1700122400,
+          "end_time": 1700122525.5847337
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000035",
+          "task_description": "Task 36 for amanda_brown",
+          "duration": 134.61483502306245,
+          "num_actions": 16,
+          "start_time": 1700126000,
+          "end_time": 1700126134.614835
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000036",
+          "task_description": "Task 37 for amanda_brown",
+          "duration": 144.41524806924724,
+          "num_actions": 29,
+          "start_time": 1700129600,
+          "end_time": 1700129744.4152482
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000037",
+          "task_description": "Task 38 for amanda_brown",
+          "duration": 163.4580310008169,
+          "num_actions": 11,
+          "start_time": 1700133200,
+          "end_time": 1700133363.458031
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000038",
+          "task_description": "Task 39 for amanda_brown",
+          "duration": 131.24829438447117,
+          "num_actions": 26,
+          "start_time": 1700136800,
+          "end_time": 1700136931.2482944
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000039",
+          "task_description": "Task 40 for amanda_brown",
+          "duration": 149.94648063674572,
+          "num_actions": 12,
+          "start_time": 1700140400,
+          "end_time": 1700140549.9464808
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000040",
+          "task_description": "Task 41 for amanda_brown",
+          "duration": 176.5065992674345,
+          "num_actions": 10,
+          "start_time": 1700144000,
+          "end_time": 1700144176.5065992
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000041",
+          "task_description": "Task 42 for amanda_brown",
+          "duration": 117.4532250276091,
+          "num_actions": 13,
+          "start_time": 1700147600,
+          "end_time": 1700147717.4532251
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000042",
+          "task_description": "Task 43 for amanda_brown",
+          "duration": 171.34381366242795,
+          "num_actions": 16,
+          "start_time": 1700151200,
+          "end_time": 1700151371.3438137
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000043",
+          "task_description": "Task 44 for amanda_brown",
+          "duration": 158.63352967099667,
+          "num_actions": 20,
+          "start_time": 1700154800,
+          "end_time": 1700154958.6335297
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000044",
+          "task_description": "Task 45 for amanda_brown",
+          "duration": 113.65121485276411,
+          "num_actions": 11,
+          "start_time": 1700158400,
+          "end_time": 1700158513.6512148
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000045",
+          "task_description": "Task 46 for amanda_brown",
+          "duration": 102.11229349711827,
+          "num_actions": 13,
+          "start_time": 1700162000,
+          "end_time": 1700162102.1122935
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000046",
+          "task_description": "Task 47 for amanda_brown",
+          "duration": 152.44672629757494,
+          "num_actions": 15,
+          "start_time": 1700165600,
+          "end_time": 1700165752.4467263
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000047",
+          "task_description": "Task 48 for amanda_brown",
+          "duration": 167.56030289570356,
+          "num_actions": 18,
+          "start_time": 1700169200,
+          "end_time": 1700169367.560303
+        },
+        {
+          "trajectory_id": "traj_amanda_brown_000048",
+          "task_description": "Task 49 for amanda_brown",
+          "duration": 129.3303414229678,
+          "num_actions": 23,
+          "start_time": 1700172800,
+          "end_time": 1700172929.3303413
         }
       ]
     }
   },
-  "total_users": 1,
-  "total_tasks": 1
+  "total_users": 10,
+  "total_tasks": 522
 }

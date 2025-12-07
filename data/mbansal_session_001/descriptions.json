@@ -1,0 +1,986 @@
+[
+  {
+    "group_index": 0,
+    "before_image": "frames/0003.png",
+    "after_image": "frames/0004.png",
+    "num_actions": 1,
+    "description": "At 0.00s, the user clicked the left mouse button at coordinates (484, 540) on the screen. This action likely targeted the message input field in the Slack application, as indicated by the cursor position in the \"Direct Messages\" section. Following the click, the message input field gained focus, preparing the user to type a new message or respond to the existing conversation. The change on screen is subtle, but the cursor's position suggests readiness for text input.",
+    "actions": [
+      {
+        "time": 1765112150.130913,
+        "frame_id": 3,
+        "x": 484.41015625,
+        "y": 540.9375,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0003.png",
+        "after_image": "frames/0004.png"
+      }
+    ]
+  },
+  {
+    "group_index": 1,
+    "before_image": "frames/0004.png",
+    "after_image": "frames/0005.png",
+    "num_actions": 1,
+    "description": "At 0.00s, the user released the left mouse button, which was likely after clicking on the \"Yesterday\" tab in the Slack application to view messages from the previous day. This action resulted in the display changing from the \"Today\" view to the \"Yesterday\" view, as seen in the transition from the \"BEFORE\" to the \"AFTER\" screenshot. The cursor position was not explicitly mentioned but the change in the UI indicates the interaction with the tab.",
+    "actions": [
+      {
+        "time": 1765112150.221455,
+        "frame_id": 4,
+        "x": 484.41015625,
+        "y": 540.9375,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0004.png",
+        "after_image": "frames/0005.png"
+      }
+    ]
+  },
+  {
+    "group_index": 2,
+    "before_image": "frames/0009.png",
+    "after_image": "frames/0010.png",
+    "num_actions": 1,
+    "description": "At [0.00s], the user clicked the \"Message Carson Noble, Yvonne Wang\" button located at coordinates (631, 826). This action likely opened a new message window or focused the chat input area for sending a direct message to Carson Noble and Yvonne Wang. The screen did not show a visible change in the provided screenshots, suggesting the action might have initiated a process or opened a new window not captured in the immediate after screenshot.",
+    "actions": [
+      {
+        "time": 1765112152.219212,
+        "frame_id": 9,
+        "x": 631.36328125,
+        "y": 826.484375,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0009.png",
+        "after_image": "frames/0010.png"
+      }
+    ]
+  },
+  {
+    "group_index": 3,
+    "before_image": "frames/0010.png",
+    "after_image": "frames/0011.png",
+    "num_actions": 1,
+    "description": "At [0.00s], the user released the left mouse button, which resulted in the selection of Mahir Bansal's message from 12:08 AM. This action highlighted the message, indicating that the user likely intended to interact with or respond to this specific message. The cursor position suggests that the user clicked on this message to focus on it, possibly to read it more closely or to prepare a response.",
+    "actions": [
+      {
+        "time": 1765112152.3258061,
+        "frame_id": 10,
+        "x": 631.36328125,
+        "y": 826.21484375,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0010.png",
+        "after_image": "frames/0011.png"
+      }
+    ]
+  },
+  {
+    "group_index": 4,
+    "before_image": "frames/0011.png",
+    "after_image": "frames/0012.png",
+    "num_actions": 2,
+    "description": "At 0.00 seconds, the user pressed the key 't', and at 0.06 seconds, they pressed the key 'e' in the message input field. This sequence of keystrokes resulted in the text \"te\" being added to the message input box. The user was likely beginning to type a response or a new message in the Slack conversation. The change is visible in the message input field at the bottom of the screen.",
+    "actions": [
+      {
+        "time": 1765112152.914857,
+        "frame_id": 11,
+        "key": "t",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0011.png",
+        "after_image": "frames/0012.png"
+      },
+      {
+        "time": 1765112152.969892,
+        "frame_id": 11,
+        "key": "e",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0011.png",
+        "after_image": "frames/0012.png"
+      }
+    ]
+  },
+  {
+    "group_index": 5,
+    "before_image": "frames/0012.png",
+    "after_image": "frames/0013.png",
+    "num_actions": 6,
+    "description": "Between 0.00s and 0.25s, the user typed the word \"test\" into the message input field at the bottom of the Slack application. This is evident from the sequence of key presses: 't' at 0.11s, 's' at 0.14s, followed by key releases. The screenshot after the actions shows the word \"test\" typed in the message input field, indicating the user was likely testing the input functionality or preparing to send a message.",
+    "actions": [
+      {
+        "time": 1765112152.9917922,
+        "frame_id": 12,
+        "key": "t",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.09538,
+        "frame_id": 12,
+        "key": "e",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.098219,
+        "frame_id": 12,
+        "key": "t",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.127242,
+        "frame_id": 12,
+        "key": "s",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.193238,
+        "frame_id": 12,
+        "key": "t",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      },
+      {
+        "time": 1765112153.2426932,
+        "frame_id": 12,
+        "key": "s",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0012.png",
+        "after_image": "frames/0013.png"
+      }
+    ]
+  },
+  {
+    "group_index": 6,
+    "before_image": "frames/0015.png",
+    "after_image": "frames/0016.png",
+    "num_actions": 1,
+    "description": "At 0.00s, the user pressed the 'i' key. This action resulted in the cursor position moving to the chat input field at the bottom of the screen, where the letter 'i' was typed, changing the text from \"what do I do now\" to \"what do I do nowi\". This suggests the user intended to type something in the chat, possibly to correct or add to their previous message.",
+    "actions": [
+      {
+        "time": 1765112154.338165,
+        "frame_id": 15,
+        "key": "i",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0015.png",
+        "after_image": "frames/0016.png"
+      }
+    ]
+  },
+  {
+    "group_index": 7,
+    "before_image": "frames/0016.png",
+    "after_image": "frames/0017.png",
+    "num_actions": 8,
+    "description": "At 0.00s, the user began typing by pressing the 'n' key, followed by 'g' at 0.01s, which can be seen in the message input field in the Slack application. The user then released these keys between 0.03s and 0.07s. At 0.13s, the user pressed the space key, and at 0.18s, they released it. Finally, at 0.25s, the user pressed the 'a' key, resulting in the text \"ng a\" appearing in the message input field, indicating they were likely starting to type a new message or response.",
+    "actions": [
+      {
+        "time": 1765112154.398313,
+        "frame_id": 16,
+        "key": "n",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.406272,
+        "frame_id": 16,
+        "key": "g",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.430721,
+        "frame_id": 16,
+        "key": "i",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.4642181,
+        "frame_id": 16,
+        "key": "g",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.466644,
+        "frame_id": 16,
+        "key": "n",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.52651,
+        "frame_id": 16,
+        "key": "Key.space",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.5747619,
+        "frame_id": 16,
+        "key": "Key.space",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      },
+      {
+        "time": 1765112154.644299,
+        "frame_id": 16,
+        "key": "a",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0016.png",
+        "after_image": "frames/0017.png"
+      }
+    ]
+  },
+  {
+    "group_index": 8,
+    "before_image": "frames/0017.png",
+    "after_image": "frames/0018.png",
+    "num_actions": 1,
+    "description": "At the 0.00s timestamp, the user released a key on the keyboard. This action resulted in the addition of an apostrophe (') in the message input field, changing \"testeing\" to \"testeing'\". This suggests the user was typing a message and accidentally or intentionally added the apostrophe, possibly as part of a contraction or to indicate possession.",
+    "actions": [
+      {
+        "time": 1765112154.7045498,
+        "frame_id": 17,
+        "key": "a",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0017.png",
+        "after_image": "frames/0018.png"
+      }
+    ]
+  },
+  {
+    "group_index": 9,
+    "before_image": "frames/0019.png",
+    "after_image": "frames/0020.png",
+    "num_actions": 2,
+    "description": "At 0.00s, the user pressed the 'g' key while the cursor was positioned in the message input field at the bottom of the Slack application. This action resulted in the letter 'g' being typed into the message input field, as seen in the screenshot taken immediately after at 0.05s when the key was released. The user likely intended to start typing a message or a command beginning with 'g'.",
+    "actions": [
+      {
+        "time": 1765112155.689058,
+        "frame_id": 19,
+        "key": "g",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0019.png",
+        "after_image": "frames/0020.png"
+      },
+      {
+        "time": 1765112155.743144,
+        "frame_id": 19,
+        "key": "g",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0019.png",
+        "after_image": "frames/0020.png"
+      }
+    ]
+  },
+  {
+    "group_index": 10,
+    "before_image": "frames/0020.png",
+    "after_image": "frames/0021.png",
+    "num_actions": 6,
+    "description": "At [0.00s], the user pressed the 'a' key, followed by the 'i' key at [0.10s], and then the 'n' key at [0.16s]. This sequence of key presses resulted in the text in the message input field changing from \"testesd\" to \"testing\" by [0.28s], indicating the user was correcting a typo. The cursor position and the key releases at [0.08s], [0.18s], and [0.28s] show the user's intent to type the word \"again\" correctly after initially mistyping it. This action was likely taken to ensure the message was clear and correctly spelled before sending.",
+    "actions": [
+      {
+        "time": 1765112155.795329,
+        "frame_id": 20,
+        "key": "a",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112155.875633,
+        "frame_id": 20,
+        "key": "a",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112155.899592,
+        "frame_id": 20,
+        "key": "i",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112155.9518578,
+        "frame_id": 20,
+        "key": "n",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112155.977371,
+        "frame_id": 20,
+        "key": "i",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      },
+      {
+        "time": 1765112156.0715399,
+        "frame_id": 20,
+        "key": "n",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0020.png",
+        "after_image": "frames/0021.png"
+      }
+    ]
+  },
+  {
+    "group_index": 11,
+    "before_image": "frames/0021.png",
+    "after_image": "frames/0022.png",
+    "num_actions": 2,
+    "description": "At [0.00s], the user pressed the space key while the cursor was positioned in the chat input field. By [0.07s], the space key was released. This action added a space to the text \"testings\" in the chat input field, changing it to \"testing again\". The user likely pressed space to correct or complete their message.",
+    "actions": [
+      {
+        "time": 1765112156.1492019,
+        "frame_id": 21,
+        "key": "Key.space",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0021.png",
+        "after_image": "frames/0022.png"
+      },
+      {
+        "time": 1765112156.221691,
+        "frame_id": 21,
+        "key": "Key.space",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0021.png",
+        "after_image": "frames/0022.png"
+      }
+    ]
+  },
+  {
+    "group_index": 12,
+    "before_image": "frames/0022.png",
+    "after_image": "frames/0023.png",
+    "num_actions": 2,
+    "description": "At 0.00s, the user pressed the 'r' key while the cursor was in the message input field of the Slack application. By 0.06s, the key was released. As a result, the letter 'r' was added to the message input field, changing the text from \"testesing again\" to \"testesing againr\". This action was likely taken to correct a typo or to continue typing a message.",
+    "actions": [
+      {
+        "time": 1765112156.703385,
+        "frame_id": 22,
+        "key": "r",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0022.png",
+        "after_image": "frames/0023.png"
+      },
+      {
+        "time": 1765112156.760948,
+        "frame_id": 22,
+        "key": "r",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0022.png",
+        "after_image": "frames/0023.png"
+      }
+    ]
+  },
+  {
+    "group_index": 13,
+    "before_image": "frames/0023.png",
+    "after_image": "frames/0024.png",
+    "num_actions": 9,
+    "description": "At 0.00s, the user began typing by pressing the 'i' key in the message input field at the bottom of the Slack application. Over the next 0.35 seconds, the user continued to type 'ght ' by pressing 'g', 'h', 't', and the space bar, resulting in the text \"testing agh\" appearing in the input field. This sequence of actions suggests the user was likely correcting or completing a message they were composing, possibly fixing a typo or adding to their previous input.",
+    "actions": [
+      {
+        "time": 1765112156.81331,
+        "frame_id": 23,
+        "key": "i",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112156.881664,
+        "frame_id": 23,
+        "key": "i",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112156.93329,
+        "frame_id": 23,
+        "key": "g",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112156.993591,
+        "frame_id": 23,
+        "key": "g",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.0051572,
+        "frame_id": 23,
+        "key": "h",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.069699,
+        "frame_id": 23,
+        "key": "h",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.1066701,
+        "frame_id": 23,
+        "key": "t",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.157123,
+        "frame_id": 23,
+        "key": "Key.space",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      },
+      {
+        "time": 1765112157.16681,
+        "frame_id": 23,
+        "key": "t",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0023.png",
+        "after_image": "frames/0024.png"
+      }
+    ]
+  },
+  {
+    "group_index": 14,
+    "before_image": "frames/0024.png",
+    "after_image": "frames/0025.png",
+    "num_actions": 5,
+    "description": "At [0.00s], the user released a key, likely completing the word \"no\" in the message input field. At [0.09s], the user pressed the 'n' key, and at [0.16s], they pressed the 'o' key, adding \"no\" to the end of the message \"testings again right\". By [0.18s] and [0.25s], the user released these keys, finalizing the text \"testings again right no\" in the message input field. This sequence suggests the user was correcting or completing their message.",
+    "actions": [
+      {
+        "time": 1765112157.2071512,
+        "frame_id": 24,
+        "key": "Key.space",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      },
+      {
+        "time": 1765112157.2923782,
+        "frame_id": 24,
+        "key": "n",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      },
+      {
+        "time": 1765112157.3644469,
+        "frame_id": 24,
+        "key": "o",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      },
+      {
+        "time": 1765112157.384556,
+        "frame_id": 24,
+        "key": "n",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      },
+      {
+        "time": 1765112157.452894,
+        "frame_id": 24,
+        "key": "o",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0024.png",
+        "after_image": "frames/0025.png"
+      }
+    ]
+  },
+  {
+    "group_index": 15,
+    "before_image": "frames/0025.png",
+    "after_image": "frames/0026.png",
+    "num_actions": 1,
+    "description": "At 0.00s, the user pressed the 'w' key while the cursor was in the message input field. This action resulted in the letter 'w' being added to the beginning of the message, changing the text from \"testing again right no\" to \"wtesting again right no\". The user likely intended to start typing a new word or correct a typo.",
+    "actions": [
+      {
+        "time": 1765112157.832882,
+        "frame_id": 25,
+        "key": "w",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0025.png",
+        "after_image": "frames/0026.png"
+      }
+    ]
+  },
+  {
+    "group_index": 16,
+    "before_image": "frames/0026.png",
+    "after_image": "frames/0027.png",
+    "num_actions": 3,
+    "description": "At 0.00s, the user released a key, which likely finalized the typing of \"testing again right no\". At 0.07s, the user pressed the 'enter' key, which sent the message \"testing again right now\" in the chat. By 0.13s, the key was released again. This sequence resulted in the message being sent and displayed in the chat window, as seen in the 'AFTER' screenshot.",
+    "actions": [
+      {
+        "time": 1765112157.884672,
+        "frame_id": 26,
+        "key": "w",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0026.png",
+        "after_image": "frames/0027.png"
+      },
+      {
+        "time": 1765112157.954274,
+        "frame_id": 26,
+        "key": "Key.enter",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0026.png",
+        "after_image": "frames/0027.png"
+      },
+      {
+        "time": 1765112158.0180979,
+        "frame_id": 26,
+        "key": "Key.enter",
+        "pressed": false,
+        "type": "key_release",
+        "before_image": "frames/0026.png",
+        "after_image": "frames/0027.png"
+      }
+    ]
+  },
+  {
+    "group_index": 17,
+    "before_image": "frames/0037.png",
+    "after_image": "frames/0038.png",
+    "num_actions": 2,
+    "description": "At 0.00s, the user clicked on the \"track-grok-ads\" channel in the left sidebar at position (268, 541), as shown in the \"BEFORE\" screenshot. By 0.12s, the user released the mouse button, and the screen transitioned to display the content of the \"track-grok-ads\" channel, as seen in the \"AFTER\" screenshot. This action was likely taken to view or participate in the conversation within the \"track-grok-ads\" channel.",
+    "actions": [
+      {
+        "time": 1765112161.634217,
+        "frame_id": 37,
+        "x": 268.4375,
+        "y": 541.91796875,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0037.png",
+        "after_image": "frames/0038.png"
+      },
+      {
+        "time": 1765112161.755132,
+        "frame_id": 37,
+        "x": 268.4375,
+        "y": 541.91796875,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0037.png",
+        "after_image": "frames/0038.png"
+      }
+    ]
+  },
+  {
+    "group_index": 18,
+    "before_image": "frames/0041.png",
+    "after_image": "frames/0042.png",
+    "num_actions": 1,
+    "description": "At 0.00s, the user clicked the \"Message #track-grok-ads\" button located at (291, 707) on the screen. This action opened a new message input field at the bottom of the chat window, allowing the user to type a new message in the #track-grok-ads channel. The change on screen was the appearance of the message input field, indicating the user's intent to send a message in this specific channel.",
+    "actions": [
+      {
+        "time": 1765112163.256078,
+        "frame_id": 41,
+        "x": 291.765625,
+        "y": 707.3203125,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0041.png",
+        "after_image": "frames/0042.png"
+      }
+    ]
+  },
+  {
+    "group_index": 19,
+    "before_image": "frames/0042.png",
+    "after_image": "frames/0043.png",
+    "num_actions": 1,
+    "description": "At [0.00s], the user released the left mouse button, which likely indicates they had just clicked on the \"#track-grokpedia\" channel in the Slack application. This action caused the channel to become highlighted in purple, and the conversation view switched to display messages from the \"#track-grokpedia\" channel. The change in the active channel is evident from the comparison of the \"BEFORE\" and \"AFTER\" screenshots, where the selected channel changed from \"#track-grok-ads\" to \"#track-grokpedia\".",
+    "actions": [
+      {
+        "time": 1765112163.329729,
+        "frame_id": 42,
+        "x": 291.765625,
+        "y": 707.3203125,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0042.png",
+        "after_image": "frames/0043.png"
+      }
+    ]
+  },
+  {
+    "group_index": 20,
+    "before_image": "frames/0050.png",
+    "after_image": "frames/0051.png",
+    "num_actions": 2,
+    "description": "At 0.00s, the user clicked the left mouse button at position (244, 748), which corresponds to the message input box in the Slack application. By 0.10s, the user released the mouse button. This action likely indicates the user was preparing to type a message or interact with the message input area, but no visible change occurred on the screen as this was just the initiation of the interaction.",
+    "actions": [
+      {
+        "time": 1765112166.2133918,
+        "frame_id": 50,
+        "x": 244.2890625,
+        "y": 748.0859375,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0050.png",
+        "after_image": "frames/0051.png"
+      },
+      {
+        "time": 1765112166.3175309,
+        "frame_id": 50,
+        "x": 244.2890625,
+        "y": 748.0859375,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0050.png",
+        "after_image": "frames/0051.png"
+      }
+    ]
+  },
+  {
+    "group_index": 21,
+    "before_image": "frames/0060.png",
+    "after_image": "frames/0061.png",
+    "num_actions": 2,
+    "description": "At 0.00s, the user clicked on the \"Jake Lee\" contact in the direct messages list on the left sidebar of the Slack application, as indicated by the cursor position (246, 722). By 0.10s, the user released the mouse button, which resulted in the conversation with Jake Lee being displayed in the main chat window. This action likely occurred because the user wanted to view or continue the conversation with Jake Lee. The change on the screen shows the transition from Vignesh Raja's conversation to Jake Lee's conversation.",
+    "actions": [
+      {
+        "time": 1765112169.530157,
+        "frame_id": 60,
+        "x": 246.4453125,
+        "y": 722.21875,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0060.png",
+        "after_image": "frames/0061.png"
+      },
+      {
+        "time": 1765112169.63413,
+        "frame_id": 60,
+        "x": 246.4453125,
+        "y": 722.21875,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0060.png",
+        "after_image": "frames/0061.png"
+      }
+    ]
+  },
+  {
+    "group_index": 22,
+    "before_image": "frames/0073.png",
+    "after_image": "frames/0074.png",
+    "num_actions": 2,
+    "description": "At 0.00 seconds, the user clicked on the \"Direct Messages\" section of the Slack application at coordinates (258, 452), specifically on the conversation with Carson Noble and Yvonne Wang. By 0.10 seconds, the user released the left mouse button, which resulted in the conversation with Carson Noble and Yvonne Wang being opened, replacing the previously active conversation with Jake Lee on the screen. This action was likely taken to switch to a different conversation thread to continue or start a new discussion.",
+    "actions": [
+      {
+        "time": 1765112173.9255989,
+        "frame_id": 73,
+        "x": 258.37890625,
+        "y": 452.59765625,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0073.png",
+        "after_image": "frames/0074.png"
+      },
+      {
+        "time": 1765112174.0300732,
+        "frame_id": 73,
+        "x": 258.5,
+        "y": 452.47265625,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0073.png",
+        "after_image": "frames/0074.png"
+      }
+    ]
+  },
+  {
+    "group_index": 23,
+    "before_image": "frames/0084.png",
+    "after_image": "frames/0085.png",
+    "num_actions": 2,
+    "description": "At 0.00 seconds, the user clicked the left mouse button at coordinates (96, 186), as indicated by the \"Pressed Button.left\" action. This action was followed by the release of the left mouse button at 0.09 seconds. The screenshots show that the user was likely interacting with a file named \".env\" in the left sidebar, as the selection highlight changed from \"epsilon\" to \".env\" between the before and after screenshots. This click likely selected the \".env\" file for further interaction or viewing.",
+    "actions": [
+      {
+        "time": 1765112177.7881448,
+        "frame_id": 84,
+        "x": 96.79296875,
+        "y": 186.24609375,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0084.png",
+        "after_image": "frames/0085.png"
+      },
+      {
+        "time": 1765112177.875946,
+        "frame_id": 84,
+        "x": 96.79296875,
+        "y": 186.24609375,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0084.png",
+        "after_image": "frames/0085.png"
+      }
+    ]
+  },
+  {
+    "group_index": 24,
+    "before_image": "frames/0089.png",
+    "after_image": "frames/0090.png",
+    "num_actions": 2,
+    "description": "At 0.00 seconds, the user initiated a left mouse button press at coordinates (112, 152) on the screen, which is within the file explorer section on the left side of the application window. By 0.14 seconds, the user released the left mouse button. This action sequence likely resulted in the selection or activation of the '.env' file, as indicated by the change in the highlighted file in the file explorer from 'epsilon' to '.env' between the before and after screenshots. The user's actions suggest they were navigating through the file list to select or open the '.env' file.",
+    "actions": [
+      {
+        "time": 1765112179.296314,
+        "frame_id": 89,
+        "x": 112.30078125,
+        "y": 152.1015625,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0089.png",
+        "after_image": "frames/0090.png"
+      },
+      {
+        "time": 1765112179.434287,
+        "frame_id": 89,
+        "x": 112.42578125,
+        "y": 151.97265625,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0089.png",
+        "after_image": "frames/0090.png"
+      }
+    ]
+  },
+  {
+    "group_index": 25,
+    "before_image": "frames/0091.png",
+    "after_image": "frames/0092.png",
+    "num_actions": 2,
+    "description": "At 0.00s, the user clicked the left mouse button at coordinates (103, 190) on the file named `.env` in the file explorer sidebar. By 0.08s, the user released the left mouse button. As a result, the `.env` file was selected, and its contents were displayed in the main editor window, replacing the previously open `deepspeed_config.json` file. This action was likely taken to switch focus to the `.env` file for editing or reviewing its contents.",
+    "actions": [
+      {
+        "time": 1765112180.1507819,
+        "frame_id": 91,
+        "x": 103.77734375,
+        "y": 190.4140625,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0091.png",
+        "after_image": "frames/0092.png"
+      },
+      {
+        "time": 1765112180.234794,
+        "frame_id": 91,
+        "x": 103.89453125,
+        "y": 190.53125,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0091.png",
+        "after_image": "frames/0092.png"
+      }
+    ]
+  },
+  {
+    "group_index": 26,
+    "before_image": "frames/0102.png",
+    "after_image": "frames/0103.png",
+    "num_actions": 2,
+    "description": "At 0.00s, the user clicked the left mouse button at coordinates (787, 946), which corresponds to the Terminal icon in the dock at the bottom of the screen. By 0.07s, the user released the left mouse button. This action likely opened the Terminal application, as indicated by the change in the dock icon from \"Feedback Assistant\" to \"Terminal\" in the after screenshot.",
+    "actions": [
+      {
+        "time": 1765112183.754661,
+        "frame_id": 102,
+        "x": 787.76171875,
+        "y": 946.91796875,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0102.png",
+        "after_image": "frames/0103.png"
+      },
+      {
+        "time": 1765112183.829621,
+        "frame_id": 102,
+        "x": 787.6328125,
+        "y": 946.91796875,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0102.png",
+        "after_image": "frames/0103.png"
+      }
+    ]
+  },
+  {
+    "group_index": 27,
+    "before_image": "frames/0105.png",
+    "after_image": "frames/0106.png",
+    "num_actions": 2,
+    "description": "At 0.00 seconds, the user clicked the left mouse button at the coordinates (1139, 848), which corresponds to the terminal window in the bottom right of the screen. By 0.12 seconds, the user released the left mouse button. This action likely focused the terminal window, preparing it for further input or interaction, as indicated by the cursor position moving to the terminal after the click.",
+    "actions": [
+      {
+        "time": 1765112184.6050801,
+        "frame_id": 105,
+        "x": 1139.84765625,
+        "y": 848.47265625,
+        "button": "Button.left",
+        "pressed": true,
+        "type": "click",
+        "before_image": "frames/0105.png",
+        "after_image": "frames/0106.png"
+      },
+      {
+        "time": 1765112184.725648,
+        "frame_id": 105,
+        "x": 1139.96875,
+        "y": 848.47265625,
+        "button": "Button.left",
+        "pressed": false,
+        "type": "release",
+        "before_image": "frames/0105.png",
+        "after_image": "frames/0106.png"
+      }
+    ]
+  },
+  {
+    "group_index": 28,
+    "before_image": "frames/0109.png",
+    "after_image": "frames/0110.png",
+    "num_actions": 1,
+    "description": "At the 0.00s timestamp, the user pressed the 'ctrl' key. This action likely prepared the user for a subsequent shortcut or command, as no immediate visible change occurred on the screen. The cursor remained in the same position, indicating that this was part of a multi-key operation or a preparatory step for a more complex interaction.",
+    "actions": [
+      {
+        "time": 1765112186.0442472,
+        "frame_id": 109,
+        "key": "Key.ctrl",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0109.png",
+        "after_image": "frames/0110.png"
+      }
+    ]
+  },
+  {
+    "group_index": 29,
+    "before_image": "frames/0113.png",
+    "after_image": "frames/0113.png",
+    "num_actions": 1,
+    "description": "At 0.00s, the user pressed the 'c' key while the cursor was positioned in the Slack message input field. This action resulted in the letter 'c' being added to the beginning of the message \"API's good and I've improved the task, what do I do now\" in the Slack conversation with Carson Noble, Yvonne Wang. The change is visible in the message input field in the 'AFTER' screenshot, indicating the user likely intended to start typing a response or a command.",
+    "actions": [
+      {
+        "time": 1765112187.5950148,
+        "frame_id": 113,
+        "key": "c",
+        "pressed": true,
+        "type": "key_press",
+        "before_image": "frames/0113.png",
+        "after_image": "frames/0113.png"
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "alex_chen": {
+    "user_id": "alex_chen",
+    "description": "Senior Python developer with 5+ years of experience in data analysis and machine learning. Specializes in building predictive models, data pipelines, and working with large datasets. Expert in pandas, numpy, scikit-learn, and TensorFlow. Strong background in statistical analysis and algorithm optimization.",
+    "embedding": [],
+    "num_sessions": 12,
+    "last_updated": "synthetic_demo_data"
+  },
+  "sarah_johnson": {
+    "user_id": "sarah_johnson",
+    "description": "Full-stack JavaScript developer specializing in React and Node.js applications. Experienced in building scalable web applications, REST APIs, and real-time systems. Strong focus on code quality, testing, and modern JavaScript frameworks. Works efficiently on frontend and backend development.",
+    "embedding": [],
+    "num_sessions": 18,
+    "last_updated": "synthetic_demo_data"
+  },
+  "michael_rodriguez": {
+    "user_id": "michael_rodriguez",
+    "description": "Data scientist and Python developer with expertise in machine learning and deep learning. Works on complex algorithms, neural networks, and data visualization. Proficient in Python, TensorFlow, PyTorch, and data analysis tools. Collaborates effectively with cross-functional teams.",
+    "embedding": [],
+    "num_sessions": 15,
+    "last_updated": "synthetic_demo_data"
+  },
+  "emily_wang": {
+    "user_id": "emily_wang",
+    "description": "Backend Java developer with strong experience in microservices architecture and distributed systems. Expert in Spring Boot, REST APIs, and database design. Works on high-performance systems and cloud infrastructure. Efficient problem solver with attention to detail.",
+    "embedding": [],
+    "num_sessions": 10,
+    "last_updated": "synthetic_demo_data"
+  },
+  "david_kim": {
+    "user_id": "david_kim",
+    "description": "Full-stack developer proficient in Python and JavaScript. Works on web applications, APIs, and data processing scripts. Strong problem-solving skills and ability to work independently. Experience with Django, Flask, React, and various databases.",
+    "embedding": [],
+    "num_sessions": 14,
+    "last_updated": "synthetic_demo_data"
+  },
+  "jessica_martinez": {
+    "user_id": "jessica_martinez",
+    "description": "Python developer specializing in data engineering and ETL pipelines. Works with large-scale data processing, cloud platforms, and automation scripts. Proficient in pandas, SQL, and various data processing frameworks. Efficient worker with strong analytical skills.",
+    "embedding": [],
+    "num_sessions": 11,
+    "last_updated": "synthetic_demo_data"
+  },
+  "robert_taylor": {
+    "user_id": "robert_taylor",
+    "description": "Senior software engineer with expertise in multiple languages including Java, Python, and Go. Works on complex systems, code reviews, and mentoring junior developers. Strong background in software architecture and best practices. Efficient and reliable team member.",
+    "embedding": [],
+    "num_sessions": 20,
+    "last_updated": "synthetic_demo_data"
+  },
+  "lisa_anderson": {
+    "user_id": "lisa_anderson",
+    "description": "Frontend developer specializing in React and TypeScript. Creates beautiful, responsive user interfaces and works on component libraries. Strong focus on user experience, accessibility, and modern web standards. Collaborates well with designers and backend teams.",
+    "embedding": [],
+    "num_sessions": 16,
+    "last_updated": "synthetic_demo_data"
+  },
+  "james_wilson": {
+    "user_id": "james_wilson",
+    "description": "Python developer and data analyst working on business intelligence and reporting. Proficient in data analysis, visualization, and creating automated reports. Works with Excel, SQL, and Python for data manipulation. Efficient at handling multiple projects simultaneously.",
+    "embedding": [],
+    "num_sessions": 9,
+    "last_updated": "synthetic_demo_data"
+  },
+  "amanda_brown": {
+    "user_id": "amanda_brown",
+    "description": "Full-stack Ruby developer with experience in Rails applications and API development. Works on web applications, backend services, and database optimization. Strong problem-solving abilities and efficient coding practices. Collaborates effectively with product teams.",
+    "embedding": [],
+    "num_sessions": 13,
+    "last_updated": "synthetic_demo_data"
+  }
+}

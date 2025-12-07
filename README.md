@@ -2,6 +2,25 @@
 
 Fine-tune Qwen2.5-VL-72B-Instruct to act as a semantic UI agent that maps screenshots to structured actions.
 
+## Quick Start - Worker Management System
+
+To start the full-stack worker management application:
+
+```bash
+# Option 1: Use the startup script (recommended)
+./start.sh          # macOS/Linux
+# or
+python start.py     # Cross-platform
+
+# Option 2: Manual start
+cd backend && python app.py &    # Terminal 1
+cd frontend && npm run dev        # Terminal 2
+```
+
+Then open http://localhost:3001 in your browser.
+
+See [README_START.md](README_START.md) for detailed startup instructions.
+
 ## Project Structure
 
 ```

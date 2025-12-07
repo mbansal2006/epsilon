@@ -1,0 +1,841 @@
+[
+  {
+    "name": "Priya Patel",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Priya writes and implements code for web applications, focusing on backend logic with Python and frontend development with JavaScript and React.",
+    "sample_tasks": [
+      "Develop a RESTful API using Python and Flask",
+      "Create a responsive user interface with React",
+      "Implement state management in a JavaScript application",
+      "Optimize the performance of a React component"
+    ]
+  },
+  {
+    "name": "Marcus Rodriguez",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Marcus focuses on developing web applications, writing clean and efficient code using modern frameworks and libraries.",
+    "sample_tasks": [
+      "Develop a new feature for a React-based web application",
+      "Implement a RESTful API using Node.js and Express",
+      "Optimize Python scripts for data processing",
+      "Create a responsive user interface with React and JavaScript"
+    ]
+  },
+  {
+    "name": "Marcus Rodriguez",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "TypeScript"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 15,
+    "description": "Marcus reviews code submissions for quality and adherence to best practices, ensuring all tasks meet the project's standards before sign-off.",
+    "sample_tasks": [
+      "Review a Python script for data processing efficiency and accuracy",
+      "Validate a JavaScript function for a web application's user interface",
+      "Audit SQL queries for performance optimization and security compliance",
+      "Examine TypeScript code for type safety and integration with existing systems"
+    ]
+  },
+  {
+    "name": "Priya Patel",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "TypeScript"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 15,
+    "description": "Priya reviews and validates code submissions, ensuring they meet quality and performance standards before final sign-off.",
+    "sample_tasks": [
+      "Review and validate a Python script for data analysis",
+      "Audit a TypeScript application for security vulnerabilities",
+      "Sign off on a SQL query optimization task",
+      "Evaluate the performance of a JavaScript web application"
+    ]
+  },
+  {
+    "name": "Marcus Rodriguez",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Marcus focuses on developing web applications, integrating front-end and back-end technologies to create seamless user experiences.",
+    "sample_tasks": [
+      "Develop a new feature for a web application using React and Node.js",
+      "Implement a RESTful API using Python and Flask",
+      "Optimize JavaScript code for better performance",
+      "Create a responsive UI component library with React"
+    ]
+  },
+  {
+    "name": "Marcus Rodriguez",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Marcus develops and implements web applications, focusing on front-end and back-end development using modern frameworks and languages.",
+    "sample_tasks": [
+      "Develop a new feature for a React-based web application",
+      "Implement a RESTful API using Node.js and Express",
+      "Optimize the performance of a Python script for data processing",
+      "Create a responsive user interface with React and JavaScript"
+    ]
+  },
+  {
+    "name": "Priya Patel",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "React"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 15,
+    "description": "Priya reviews and validates code submissions, ensuring they meet quality and performance standards.",
+    "sample_tasks": [
+      "Review a Python script for data processing efficiency",
+      "Validate a JavaScript function for a web application's user interface",
+      "Assess SQL queries for optimization and security compliance",
+      "Sign off on a React component for a new feature in a web app"
+    ]
+  },
+  {
+    "name": "Marcus Rodriguez",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Java",
+      "Python",
+      "SQL",
+      "TypeScript"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 15,
+    "description": "Marcus reviews and validates code submissions, ensuring they meet the project's quality standards and best practices.",
+    "sample_tasks": [
+      "Review and validate a Java-based backend module for a financial application",
+      "Assess the efficiency of SQL queries used in a data analytics platform",
+      "Examine TypeScript code for a web application to ensure type safety and code quality",
+      "Evaluate Python scripts for a machine learning model to check for accuracy and optimization"
+    ]
+  },
+  {
+    "name": "Priya Patel",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "TypeScript"
+    ],
+    "claimed_count": 5,
+    "completed_count": 4,
+    "signed_off_count": 12,
+    "description": "Priya reviews and validates code submissions, ensuring they meet project standards and requirements.",
+    "sample_tasks": [
+      "Review a Python script for data analysis and ensure it adheres to coding standards",
+      "Validate a JavaScript function for a web application's user interface",
+      "Check SQL queries for optimization and security compliance",
+      "Sign off on a TypeScript module after thorough testing and review"
+    ]
+  },
+  {
+    "name": "Priya Patel",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "TypeScript"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 15,
+    "description": "Priya reviews and validates code submissions, ensuring they meet project standards and requirements.",
+    "sample_tasks": [
+      "Review and sign off on a Python script for data processing",
+      "Validate a JavaScript module for a web application",
+      "Audit SQL queries for optimization and security",
+      "Check TypeScript code for compliance with coding standards"
+    ]
+  },
+  {
+    "name": "Priya Patel",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Priya focuses on developing full-stack applications, integrating front-end and back-end components to deliver seamless user experiences.",
+    "sample_tasks": [
+      "Develop a responsive user interface using React",
+      "Create a RESTful API using Node.js and Express",
+      "Implement data processing logic in Python",
+      "Integrate front-end and back-end components for a web application"
+    ]
+  },
+  {
+    "name": "Amit Desai",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Amit develops web applications, focusing on both frontend and backend development using modern frameworks and languages.",
+    "sample_tasks": [
+      "Develop a new feature for a React-based web application",
+      "Create a RESTful API using Node.js and Express",
+      "Implement data visualization components in a web dashboard using JavaScript and React",
+      "Optimize Python scripts for data processing in a backend service"
+    ]
+  },
+  {
+    "name": "Priya Patel",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Priya focuses on developing front-end and back-end applications, integrating user interfaces with server-side logic.",
+    "sample_tasks": [
+      "Develop a responsive user interface using React for a new e-commerce platform",
+      "Implement a RESTful API using Node.js and Express to handle product data",
+      "Create a Python script to automate data processing and integration with existing systems",
+      "Optimize JavaScript code for better performance and user experience"
+    ]
+  },
+  {
+    "name": "Priya Patel",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Priya focuses on developing web applications, integrating front-end and back-end technologies to create seamless user experiences.",
+    "sample_tasks": [
+      "Develop a new feature for a React-based web application",
+      "Integrate a Node.js backend with a MongoDB database",
+      "Create a RESTful API using Node.js and Express",
+      "Optimize the performance of a Python script for data processing"
+    ]
+  },
+  {
+    "name": "Amit Singh",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Amit develops web applications using modern JavaScript frameworks and Python for backend services.",
+    "sample_tasks": [
+      "Develop a new feature for a React-based web application",
+      "Implement a RESTful API using Node.js and Express",
+      "Create a Python script to process and analyze user data",
+      "Integrate a third-party service into an existing JavaScript application"
+    ]
+  },
+  {
+    "name": "Amit Singh",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Amit develops and implements new features for web applications, focusing on front-end and back-end development.",
+    "sample_tasks": [
+      "Develop a new user authentication module using Node.js and React",
+      "Implement a responsive navigation bar for a web app using React",
+      "Create a RESTful API endpoint with Node.js and Express",
+      "Optimize and refactor existing Python scripts for data processing"
+    ]
+  },
+  {
+    "name": "Amit Singh",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Amit focuses on developing web applications using modern JavaScript frameworks and Python for backend services.",
+    "sample_tasks": [
+      "Develop a new user authentication module using Node.js and React.",
+      "Implement a RESTful API for a social media application using Python and Flask.",
+      "Create a responsive frontend component library with React.",
+      "Optimize existing JavaScript code for better performance."
+    ]
+  },
+  {
+    "name": "Ayesha Khan",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Ayesha focuses on developing web applications using modern frameworks, ensuring high-quality code and optimal performance.",
+    "sample_tasks": [
+      "Develop a new feature for a web application using React and Node.js",
+      "Optimize the performance of a Python backend service",
+      "Implement user authentication using JavaScript and Node.js",
+      "Create a responsive UI component with React"
+    ]
+  },
+  {
+    "name": "Amit Desai",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Amit develops full-stack applications, focusing on creating efficient and scalable code using Python, JavaScript, React, and Node.js.",
+    "sample_tasks": [
+      "Develop a RESTful API using Node.js and Express",
+      "Create a responsive user interface with React",
+      "Implement backend logic with Python and Flask",
+      "Integrate frontend and backend for a seamless user experience"
+    ]
+  },
+  {
+    "name": "Amit Desai",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Amit develops full-stack applications, focusing on creating efficient and scalable code using modern JavaScript frameworks and Python.",
+    "sample_tasks": [
+      "Develop a new feature for a React-based web application",
+      "Create a RESTful API using Node.js and Express",
+      "Implement a data processing script in Python",
+      "Optimize the performance of a JavaScript-heavy frontend"
+    ]
+  },
+  {
+    "name": "Amit Singh",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Java",
+      "Python",
+      "SQL"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 15,
+    "description": "Amit reviews code submissions for quality and adherence to standards, providing detailed feedback to improve code efficiency and correctness.",
+    "sample_tasks": [
+      "Review and provide feedback on a Java-based backend service implementation.",
+      "Audit SQL queries for optimization and performance enhancement.",
+      "Validate Python scripts for data processing tasks against project specifications.",
+      "Sign off on completed code refactoring tasks in Java.",
+      "Assess and approve pull requests for a multi-language project involving Java, Python, and SQL."
+    ]
+  },
+  {
+    "name": "Amit Singh",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Amit focuses on developing and implementing web applications, often working on both front-end and back-end components.",
+    "sample_tasks": [
+      "Develop a React component for a user dashboard",
+      "Implement a RESTful API using Node.js and Express",
+      "Create a Python script to automate data processing",
+      "Optimize JavaScript code for better performance"
+    ]
+  },
+  {
+    "name": "Marcus Rodriguez",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Marcus develops full-stack applications, focusing on creating responsive user interfaces and robust backend services.",
+    "sample_tasks": [
+      "Develop a new feature for a web application using React and Node.js",
+      "Implement a RESTful API using Python and Flask",
+      "Create a responsive user interface component with JavaScript and React",
+      "Debug and optimize an existing Node.js service"
+    ]
+  },
+  {
+    "name": "Ayesha Khan",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Ayesha focuses on developing web applications, primarily using Python for backend services and JavaScript with React and Node.js for frontend development.",
+    "sample_tasks": [
+      "Develop a RESTful API using Python and Flask",
+      "Create a user authentication system with Node.js and Express",
+      "Implement a responsive UI component using React",
+      "Integrate a third-party payment gateway into an existing web application"
+    ]
+  },
+  {
+    "name": "Marcus Rodriguez",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Marcus develops and implements full-stack web applications, focusing on creating responsive user interfaces and robust server-side logic.",
+    "sample_tasks": [
+      "Develop a new user authentication system using Node.js and React",
+      "Implement a RESTful API for a social media application using Python and Flask",
+      "Create a responsive landing page with React and JavaScript",
+      "Optimize and refactor existing Node.js backend code for better performance"
+    ]
+  },
+  {
+    "name": "Amit Desai",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Amit develops full-stack applications, focusing on creating robust backend services with Python and Node.js, and interactive frontend interfaces using React and JavaScript.",
+    "sample_tasks": [
+      "Develop a RESTful API using Node.js and Express",
+      "Create a user authentication system with Python and Django",
+      "Build a responsive web application with React and JavaScript",
+      "Implement real-time data updates using WebSocket and Node.js"
+    ]
+  },
+  {
+    "name": "Ayesha Khan",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Ayesha focuses on developing web applications, integrating front-end and back-end technologies to deliver seamless user experiences.",
+    "sample_tasks": [
+      "Develop a new feature for a web application using React and Node.js",
+      "Implement a RESTful API using Python and Flask",
+      "Optimize JavaScript code for better performance",
+      "Create a responsive UI component library with React"
+    ]
+  },
+  {
+    "name": "Priya Patel",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Java",
+      "Python",
+      "SQL",
+      "TypeScript"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 15,
+    "description": "Priya reviews and validates code submissions, ensuring they meet project standards and requirements.",
+    "sample_tasks": [
+      "Review and approve a Java module for a financial application",
+      "Validate SQL queries for data integrity in a CRM system",
+      "Sign off on a TypeScript component for a web application",
+      "Audit Python scripts for performance optimization"
+    ]
+  },
+  {
+    "name": "Amit Singh",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Amit writes and develops new features and modules, primarily focusing on web applications using Python and JavaScript frameworks.",
+    "sample_tasks": [
+      "Develop a new user authentication module using Node.js and React",
+      "Create a Python script for data analysis and visualization",
+      "Implement a RESTful API using Node.js and Express",
+      "Write unit tests for a React component"
+    ]
+  },
+  {
+    "name": "Amit Desai",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "React"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Amit writes and develops code, focusing on creating robust applications using Python, JavaScript, SQL, and React.",
+    "sample_tasks": [
+      "Develop a new feature for a web application using React and JavaScript",
+      "Write a Python script to automate data processing tasks",
+      "Create a SQL query to optimize database performance",
+      "Implement a RESTful API using Node.js and Express"
+    ]
+  },
+  {
+    "name": "Alejandro Morales",
+    "type": "Writer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Alejandro develops full-stack web applications, focusing on creating efficient and scalable code using Python and JavaScript technologies.",
+    "sample_tasks": [
+      "Develop a new feature for a web application using React and Node.js",
+      "Optimize existing Python backend code for better performance",
+      "Implement a RESTful API using Node.js and Express",
+      "Create a user authentication system with JavaScript and React"
+    ]
+  },
+  {
+    "name": "Amita Singh",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "React"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 15,
+    "description": "Amita reviews and validates code submissions, ensuring they meet the project's quality standards before sign-off.",
+    "sample_tasks": [
+      "Review and validate a Python script for data analysis",
+      "Check a JavaScript function for compliance with coding standards",
+      "Sign off on a SQL query optimization task",
+      "Evaluate a React component for performance and usability"
+    ]
+  },
+  {
+    "name": "Sarah Chen",
+    "type": "Writer",
+    "aht": 3.8,
+    "languages": [
+      "Python",
+      "TypeScript",
+      "Go",
+      "SQL"
+    ],
+    "claimed_count": 9,
+    "completed_count": 8,
+    "signed_off_count": 0,
+    "description": "Full-stack developer specializing in backend services and database optimization. Expert in building scalable APIs and microservices.",
+    "sample_tasks": [
+      "Design and implement a RESTful API using Go",
+      "Optimize database queries for a high-traffic application",
+      "Build a microservice for user authentication",
+      "Create data migration scripts using Python"
+    ]
+  },
+  {
+    "name": "David Kim",
+    "type": "Reviewer",
+    "aht": 4.1,
+    "languages": [
+      "Java",
+      "Python",
+      "TypeScript",
+      "SQL"
+    ],
+    "claimed_count": 10,
+    "completed_count": 9,
+    "signed_off_count": 18,
+    "description": "Senior code reviewer with expertise in security, performance, and best practices. Ensures code quality and maintainability.",
+    "sample_tasks": [
+      "Review Java backend code for security vulnerabilities",
+      "Audit Python data processing pipelines for efficiency",
+      "Validate TypeScript frontend components for accessibility",
+      "Review SQL queries for optimization opportunities"
+    ]
+  },
+  {
+    "name": "Emma Wilson",
+    "type": "Writer",
+    "aht": 3.9,
+    "languages": [
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Python"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Frontend specialist focused on creating responsive and accessible user interfaces. Expert in modern React patterns.",
+    "sample_tasks": [
+      "Build a responsive dashboard component with React",
+      "Implement real-time features using WebSockets and Node.js",
+      "Create reusable UI component library",
+      "Optimize React application performance"
+    ]
+  },
+  {
+    "name": "James Taylor",
+    "type": "Writer",
+    "aht": 4.0,
+    "languages": [
+      "Ruby",
+      "Python",
+      "JavaScript",
+      "SQL"
+    ],
+    "claimed_count": 7,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Backend developer with strong Ruby on Rails experience. Builds robust APIs and data processing systems.",
+    "sample_tasks": [
+      "Develop a new API endpoint in Ruby on Rails",
+      "Create a data processing pipeline using Python",
+      "Implement background job processing",
+      "Design database schema for a new feature"
+    ]
+  },
+  {
+    "name": "Lisa Anderson",
+    "type": "Reviewer",
+    "aht": 4.2,
+    "languages": [
+      "Python",
+      "Java",
+      "SQL",
+      "TypeScript"
+    ],
+    "claimed_count": 9,
+    "completed_count": 8,
+    "signed_off_count": 16,
+    "description": "Quality assurance specialist reviewing code for correctness, performance, and adherence to coding standards.",
+    "sample_tasks": [
+      "Review Python machine learning models for accuracy",
+      "Validate Java enterprise application architecture",
+      "Audit SQL database design for normalization",
+      "Review TypeScript code for type safety"
+    ]
+  },
+  {
+    "name": "Michael Brown",
+    "type": "Writer",
+    "aht": 3.7,
+    "languages": [
+      "Swift",
+      "Python",
+      "JavaScript",
+      "SQL"
+    ],
+    "claimed_count": 6,
+    "completed_count": 6,
+    "signed_off_count": 0,
+    "description": "Mobile and backend developer specializing in iOS applications and cloud services. Expert in Swift and server-side development.",
+    "sample_tasks": [
+      "Develop a new iOS feature using Swift",
+      "Create a backend API for mobile app integration",
+      "Implement push notification system",
+      "Build data synchronization service"
+    ]
+  },
+  {
+    "name": "Rachel Green",
+    "type": "Writer",
+    "aht": 4.0,
+    "languages": [
+      "Python",
+      "R",
+      "SQL",
+      "Excel"
+    ],
+    "claimed_count": 8,
+    "completed_count": 7,
+    "signed_off_count": 0,
+    "description": "Data scientist and analyst specializing in statistical analysis and data visualization. Expert in Python, R, and Excel.",
+    "sample_tasks": [
+      "Create predictive models using Python and scikit-learn",
+      "Perform statistical analysis using R",
+      "Build interactive dashboards with data visualization",
+      "Automate data processing workflows"
+    ]
+  },
+  {
+    "name": "Robert Martinez",
+    "type": "Reviewer",
+    "aht": 4.1,
+    "languages": [
+      "C++",
+      "Python",
+      "Java",
+      "SQL"
+    ],
+    "claimed_count": 7,
+    "completed_count": 7,
+    "signed_off_count": 14,
+    "description": "Systems-level reviewer with expertise in performance-critical code. Reviews C++ and Java applications for optimization.",
+    "sample_tasks": [
+      "Review C++ performance-critical algorithms",
+      "Audit Java enterprise application security",
+      "Validate database query optimization strategies",
+      "Review Python scientific computing code"
+    ]
+  }
+]

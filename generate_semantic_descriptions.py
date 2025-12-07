@@ -14,6 +14,16 @@ from typing import List, Dict, Any, Optional
 from pathlib import Path
 from tqdm import tqdm
 
+# Load .env file if it exists
+env_file = os.path.join(os.path.dirname(__file__), ".env")
+if os.path.exists(env_file):
+    with open(env_file) as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                key, value = line.split("=", 1)
+                os.environ[key.strip()] = value.strip()
+
 try:
     from xai_sdk import Client
     from xai_sdk.chat import user, image

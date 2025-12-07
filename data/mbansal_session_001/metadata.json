@@ -1,9 +1,9 @@
 {
   "user_id": "mbansal",
   "session_dir": "data/mbansal_session_001",
-  "num_frames": 73,
-  "num_actions": 14,
-  "start_time": 1765109863.7890072,
-  "end_time": 1765109885.078614,
-  "duration": 21.28960680961609
+  "num_frames": 114,
+  "num_actions": 74,
+  "start_time": 1765112150.130913,
+  "end_time": 1765112187.5950148,
+  "duration": 37.464101791381836
 }
