@@ -24,6 +24,7 @@ wandb>=0.15.0  # Optional: for logging
 
 # Grok Vision API (for employee tracking)
 openai>=1.0.0  # Grok uses OpenAI-compatible API
+xai-sdk>=0.1.0  # xAI SDK for Grok Vision API
 
 # Screen recording and input capture
 mss>=9.0.0
