@@ -21,3 +21,10 @@ wandb>=0.15.0  # Optional: for logging
 
 # Qwen API (optional, for auto-labeling via API)
 # dashscope>=1.17.0
+
+# Grok Vision API (for employee tracking)
+openai>=1.0.0  # Grok uses OpenAI-compatible API
+
+# Screen recording and input capture
+mss>=9.0.0
+pynput>=1.7.6

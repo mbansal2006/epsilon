@@ -1,0 +1,124 @@
+[
+  {
+    "time": 1765072998.847796,
+    "frame_id": 5,
+    "x": 3413.140625,
+    "y": 550.21484375,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765072998.96487,
+    "frame_id": 5,
+    "x": 3413.140625,
+    "y": 550.33984375,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765072999.40593,
+    "frame_id": 6,
+    "x": 4520.22265625,
+    "y": 694.80078125,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765072999.5149398,
+    "frame_id": 6,
+    "x": 4519.40234375,
+    "y": 695.2890625,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073000.389285,
+    "frame_id": 8,
+    "x": 3462.6328125,
+    "y": 97.359375,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073000.473176,
+    "frame_id": 8,
+    "x": 3462.1953125,
+    "y": 97.50390625,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073001.272639,
+    "frame_id": 10,
+    "x": 2575.05859375,
+    "y": 98.62890625,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073001.347776,
+    "frame_id": 10,
+    "x": 2575.18359375,
+    "y": 98.62890625,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073003.689012,
+    "frame_id": 14,
+    "x": 1780.5703125,
+    "y": 524.73046875,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073003.822571,
+    "frame_id": 15,
+    "x": 1780.5703125,
+    "y": 524.61328125,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073006.513916,
+    "frame_id": 20,
+    "x": 2765.86328125,
+    "y": 464.84375,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073006.613931,
+    "frame_id": 20,
+    "x": 2765.86328125,
+    "y": 464.84375,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073007.6587079,
+    "frame_id": 23,
+    "key": "Key.ctrl",
+    "pressed": true,
+    "type": "key_press"
+  },
+  {
+    "time": 1765073007.730407,
+    "frame_id": 23,
+    "key": "c",
+    "pressed": true,
+    "type": "key_press"
+  }
+]

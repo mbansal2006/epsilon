@@ -1,0 +1,395 @@
+"""
+Main Pipeline: Process Sessions to Generate Task Descriptions
+
+1. Align frames with actions
+2. Semanticize actions using Grok Vision API
+3. Group actions into trajectories
+4. Generate task descriptions for each trajectory
+5. Save per-user task lists
+"""
+
+import os
+import json
+import argparse
+from pathlib import Path
+from tqdm import tqdm
+from collections import defaultdict
+
+from auto_labeling.align_frames_actions import process_all_sessions, align_frames_with_actions
+from grok_labeler import GrokLabeler
+from trajectory_grouper import group_into_trajectories, load_aligned_pairs, save_trajectories
+
+
+def semanticize_actions(
+    aligned_pairs_file: str,
+    output_file: str,
+    labeler: GrokLabeler,
+    checkpoint_interval: int = 50,
+    resume: bool = True
+):
+    """
+    Semanticize all aligned actions using Grok Vision API.
+    
+    Args:
+        aligned_pairs_file: Input JSONL with aligned pairs
+        output_file: Output JSONL with semanticized actions
+        labeler: GrokLabeler instance
+        checkpoint_interval: Save progress every N pairs
+        resume: Skip already processed pairs
+    """
+    # Load aligned pairs
+    print(f"Loading aligned pairs from {aligned_pairs_file}...")
+    pairs = load_aligned_pairs(aligned_pairs_file)
+    print(f"Loaded {len(pairs)} pairs")
+    
+    # Load existing semanticized pairs if resuming
+    existing_frames = set()
+    if resume and os.path.exists(output_file):
+        print("Loading existing semanticized pairs...")
+        with open(output_file, "r") as f:
+            for line in f:
+                if line.strip():
+                    data = json.loads(line)
+                    existing_frames.add(data["frame_path"])
+        print(f"Found {len(existing_frames)} already processed")
+    
+    # Filter out already processed
+    pairs_to_process = [p for p in pairs if p["frame_path"] not in existing_frames]
+    print(f"Processing {len(pairs_to_process)} new pairs")
+    
+    # Process pairs
+    successful = 0
+    failed = 0
+    
+    print("\nSemanticizing actions...")
+    for i, pair in enumerate(tqdm(pairs_to_process, desc="Labeling")):
+        frame_path = pair["frame_path"]
+        raw_action = pair.get("raw_action", {})
+        
+        if not os.path.exists(frame_path):
+            print(f"  Warning: Frame not found: {frame_path}")
+            failed += 1
+            continue
+        
+        try:
+            # Semanticize action
+            semantic_action = labeler.label_action(frame_path, raw_action)
+            
+            # Create semanticized pair
+            semanticized_pair = {
+                **pair,
+                "semantic_action": semantic_action
+            }
+            
+            # Append to output file
+            with open(output_file, "a") as f:
+                f.write(json.dumps(semanticized_pair) + "\n")
+            
+            successful += 1
+            
+            # Checkpoint
+            if (i + 1) % checkpoint_interval == 0:
+                print(f"\nCheckpoint: {i + 1}/{len(pairs_to_process)} processed")
+                print(f"  Successful: {successful}, Failed: {failed}")
+        
+        except Exception as e:
+            print(f"  Error processing {frame_path}: {e}")
+            failed += 1
+    
+    print(f"\nCompleted semanticization!")
+    print(f"  Successful: {successful}")
+    print(f"  Failed: {failed}")
+    print(f"  Output saved to: {output_file}")
+
+
+def generate_task_descriptions(
+    trajectories_file: str,
+    output_file: str,
+    labeler: GrokLabeler,
+    checkpoint_interval: int = 10,
+    resume: bool = True
+):
+    """
+    Generate task descriptions for trajectories using Grok.
+    
+    Args:
+        trajectories_file: Input JSONL with trajectories
+        output_file: Output JSONL with trajectories + task descriptions
+        labeler: GrokLabeler instance
+        checkpoint_interval: Save progress every N trajectories
+        resume: Skip already processed trajectories
+    """
+    # Load trajectories
+    print(f"Loading trajectories from {trajectories_file}...")
+    trajectories = []
+    with open(trajectories_file, "r") as f:
+        for line in f:
+            if line.strip():
+                trajectories.append(json.loads(line))
+    print(f"Loaded {len(trajectories)} trajectories")
+    
+    # Load existing task descriptions if resuming
+    existing_trajectories = {}
+    if resume and os.path.exists(output_file):
+        print("Loading existing task descriptions...")
+        with open(output_file, "r") as f:
+            for line in f:
+                if line.strip():
+                    data = json.loads(line)
+                    traj_id = data.get("trajectory_id")
+                    if traj_id:
+                        existing_trajectories[traj_id] = data
+        print(f"Found {len(existing_trajectories)} already processed")
+    
+    # Process trajectories
+    successful = 0
+    failed = 0
+    
+    print("\nGenerating task descriptions...")
+    for i, trajectory in enumerate(tqdm(trajectories, desc="Summarizing")):
+        # Create trajectory ID
+        traj_id = f"traj_{i:06d}"
+        trajectory["trajectory_id"] = traj_id
+        
+        # Skip if already processed
+        if traj_id in existing_trajectories:
+            continue
+        
+        try:
+            # Generate task description
+            task_description = labeler.summarize_trajectory(trajectory)
+            trajectory["task_description"] = task_description
+            
+            # Append to output file
+            with open(output_file, "a") as f:
+                f.write(json.dumps(trajectory) + "\n")
+            
+            successful += 1
+            
+            # Checkpoint
+            if (i + 1) % checkpoint_interval == 0:
+                print(f"\nCheckpoint: {i + 1}/{len(trajectories)} processed")
+                print(f"  Successful: {successful}, Failed: {failed}")
+        
+        except Exception as e:
+            print(f"  Error processing trajectory {traj_id}: {e}")
+            failed += 1
+    
+    print(f"\nCompleted task description generation!")
+    print(f"  Successful: {successful}")
+    print(f"  Failed: {failed}")
+    print(f"  Output saved to: {output_file}")
+
+
+def aggregate_user_tasks(
+    trajectories_with_tasks_file: str,
+    output_file: str,
+    data_dir: str = "data"
+):
+    """
+    Aggregate task descriptions by user.
+    
+    Args:
+        trajectories_with_tasks_file: Input JSONL with trajectories + task descriptions
+        output_file: Output JSON file with per-user task lists
+        data_dir: Directory containing session data (for user extraction)
+    """
+    print(f"Loading trajectories with task descriptions...")
+    trajectories = []
+    with open(trajectories_with_tasks_file, "r") as f:
+        for line in f:
+            if line.strip():
+                trajectories.append(json.loads(line))
+    print(f"Loaded {len(trajectories)} trajectories")
+    
+    # Extract user from session path
+    user_tasks = defaultdict(list)
+    
+    for traj in trajectories:
+        # Try to extract user from frame path
+        frame_path = traj.get("frames", [""])[0] if traj.get("frames") else ""
+        user_id = "unknown_user"
+        
+        if frame_path:
+            # Extract user from path like "data/user123_session_001/frames/0000.png"
+            parts = Path(frame_path).parts
+            for part in parts:
+                if "_session_" in part:
+                    user_id = part.split("_session_")[0]
+                    break
+        
+        # Also check metadata if available
+        session = traj.get("session", "")
+        if session and "_session_" in session:
+            user_id = session.split("_session_")[0]
+        
+        task_desc = traj.get("task_description", "No description")
+        if task_desc and task_desc != "No description":
+            user_tasks[user_id].append({
+                "trajectory_id": traj.get("trajectory_id"),
+                "task_description": task_desc,
+                "duration": traj.get("duration", 0),
+                "num_actions": traj.get("num_actions", 0),
+                "start_time": traj.get("start_time", 0),
+                "end_time": traj.get("end_time", 0)
+            })
+    
+    # Create summary
+    summary = {
+        "users": {},
+        "total_users": len(user_tasks),
+        "total_tasks": sum(len(tasks) for tasks in user_tasks.values())
+    }
+    
+    for user_id, tasks in user_tasks.items():
+        total_duration = sum(t["duration"] for t in tasks)
+        summary["users"][user_id] = {
+            "user_id": user_id,
+            "num_tasks": len(tasks),
+            "total_duration_seconds": total_duration,
+            "total_duration_hours": total_duration / 3600,
+            "tasks": tasks
+        }
+    
+    # Save
+    with open(output_file, "w") as f:
+        json.dump(summary, f, indent=2)
+    
+    print(f"\nAggregated tasks for {len(user_tasks)} users")
+    print(f"Total tasks: {summary['total_tasks']}")
+    for user_id, user_data in summary["users"].items():
+        print(f"  {user_id}: {user_data['num_tasks']} tasks, {user_data['total_duration_hours']:.2f} hours")
+    print(f"\nSaved to {output_file}")
+
+
+def process_session_pipeline(
+    data_dir: str = "data",
+    output_dir: str = "output",
+    grok_api_key: str = None,
+    max_gap_seconds: float = 30.0,
+    min_trajectory_length: int = 2,
+    skip_alignment: bool = False,
+    skip_semanticization: bool = False,
+    skip_grouping: bool = False,
+    skip_task_descriptions: bool = False
+):
+    """
+    Run the complete pipeline:
+    1. Align frames with actions
+    2. Semanticize actions
+    3. Group into trajectories
+    4. Generate task descriptions
+    5. Aggregate by user
+    """
+    os.makedirs(output_dir, exist_ok=True)
+    
+    # Step 1: Align frames with actions
+    aligned_dir = os.path.join(output_dir, "aligned")
+    aligned_file = os.path.join(output_dir, "aligned_pairs.jsonl")
+    if not skip_alignment:
+        print("="*60)
+        print("STEP 1: Aligning frames with actions")
+        print("="*60)
+        process_all_sessions(data_dir, aligned_dir, fps=4.0)
+        # Use the combined all_sessions.jsonl file
+        all_sessions_file = os.path.join(aligned_dir, "all_sessions.jsonl")
+        if os.path.exists(all_sessions_file):
+            # Copy to main aligned_file location
+            import shutil
+            shutil.copy(all_sessions_file, aligned_file)
+        else:
+            print("Warning: all_sessions.jsonl not found, trying individual files...")
+            # Fallback: combine individual session files
+            import glob
+            aligned_files = glob.glob(os.path.join(aligned_dir, "*.jsonl"))
+            if aligned_files:
+                with open(aligned_file, "w") as out:
+                    for fname in aligned_files:
+                        if "all_sessions" not in fname:
+                            with open(fname, "r") as f:
+                                out.write(f.read())
+    else:
+        print("Skipping alignment (using existing aligned pairs)")
+    
+    # Step 2: Semanticize actions
+    semanticized_file = os.path.join(output_dir, "semanticized_actions.jsonl")
+    if not skip_semanticization:
+        print("\n" + "="*60)
+        print("STEP 2: Semanticizing actions with Grok Vision API")
+        print("="*60)
+        labeler = GrokLabeler(api_key=grok_api_key)
+        semanticize_actions(aligned_file, semanticized_file, labeler)
+    else:
+        print("Skipping semanticization")
+    
+    # Step 3: Group into trajectories
+    trajectories_file = os.path.join(output_dir, "trajectories.jsonl")
+    if not skip_grouping:
+        print("\n" + "="*60)
+        print("STEP 3: Grouping actions into trajectories")
+        print("="*60)
+        semanticized_pairs = load_aligned_pairs(semanticized_file)
+        trajectories = group_into_trajectories(
+            semanticized_pairs,
+            max_gap_seconds=max_gap_seconds,
+            min_trajectory_length=min_trajectory_length
+        )
+        save_trajectories(trajectories, trajectories_file)
+        print(f"Created {len(trajectories)} trajectories")
+    else:
+        print("Skipping trajectory grouping")
+    
+    # Step 4: Generate task descriptions
+    trajectories_with_tasks_file = os.path.join(output_dir, "trajectories_with_tasks.jsonl")
+    if not skip_task_descriptions:
+        print("\n" + "="*60)
+        print("STEP 4: Generating task descriptions")
+        print("="*60)
+        labeler = GrokLabeler(api_key=grok_api_key)
+        generate_task_descriptions(trajectories_file, trajectories_with_tasks_file, labeler)
+    else:
+        print("Skipping task description generation")
+    
+    # Step 5: Aggregate by user
+    user_tasks_file = os.path.join(output_dir, "user_tasks.json")
+    print("\n" + "="*60)
+    print("STEP 5: Aggregating tasks by user")
+    print("="*60)
+    aggregate_user_tasks(trajectories_with_tasks_file, user_tasks_file, data_dir)
+    
+    print("\n" + "="*60)
+    print("PIPELINE COMPLETE!")
+    print("="*60)
+    print(f"Output directory: {output_dir}")
+    print(f"  - Aligned pairs: {aligned_file}")
+    print(f"  - Semanticized actions: {semanticized_file}")
+    print(f"  - Trajectories: {trajectories_file}")
+    print(f"  - Trajectories with tasks: {trajectories_with_tasks_file}")
+    print(f"  - User tasks summary: {user_tasks_file}")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Process sessions to generate task descriptions")
+    parser.add_argument("--data_dir", default="data", help="Directory containing session data")
+    parser.add_argument("--output_dir", default="output", help="Output directory")
+    parser.add_argument("--grok_api_key", default=None, help="Grok API key (or set GROK_API_KEY env var)")
+    parser.add_argument("--max_gap_seconds", type=float, default=30.0, help="Max gap before splitting trajectory")
+    parser.add_argument("--min_trajectory_length", type=int, default=2, help="Min actions per trajectory")
+    parser.add_argument("--skip_alignment", action="store_true", help="Skip frame-action alignment")
+    parser.add_argument("--skip_semanticization", action="store_true", help="Skip action semanticization")
+    parser.add_argument("--skip_grouping", action="store_true", help="Skip trajectory grouping")
+    parser.add_argument("--skip_task_descriptions", action="store_true", help="Skip task description generation")
+    
+    args = parser.parse_args()
+    
+    process_session_pipeline(
+        data_dir=args.data_dir,
+        output_dir=args.output_dir,
+        grok_api_key=args.grok_api_key,
+        max_gap_seconds=args.max_gap_seconds,
+        min_trajectory_length=args.min_trajectory_length,
+        skip_alignment=args.skip_alignment,
+        skip_semanticization=args.skip_semanticization,
+        skip_grouping=args.skip_grouping,
+        skip_task_descriptions=args.skip_task_descriptions
+    )

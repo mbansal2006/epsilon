@@ -1,0 +1,250 @@
+[
+  {
+    "time": 1765073678.993671,
+    "frame_id": 1,
+    "x": 3875.10546875,
+    "y": 789.7890625,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073679.063655,
+    "frame_id": 1,
+    "x": 3875.10546875,
+    "y": 789.7890625,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073679.15544,
+    "frame_id": 2,
+    "x": 3875.10546875,
+    "y": 789.7890625,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073679.222682,
+    "frame_id": 2,
+    "x": 3875.10546875,
+    "y": 789.68359375,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073679.322392,
+    "frame_id": 2,
+    "x": 3853.0,
+    "y": 673.64453125,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073679.461108,
+    "frame_id": 2,
+    "x": 3853.0,
+    "y": 673.37109375,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073679.56363,
+    "frame_id": 2,
+    "x": 3851.57421875,
+    "y": 673.37109375,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073679.6389718,
+    "frame_id": 3,
+    "x": 3833.4296875,
+    "y": 666.62890625,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073679.8725839,
+    "frame_id": 3,
+    "x": 3670.296875,
+    "y": 497.046875,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073679.974089,
+    "frame_id": 3,
+    "x": 3684.90625,
+    "y": 497.046875,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073680.5555289,
+    "frame_id": 4,
+    "x": 3622.703125,
+    "y": 238.96875,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073680.681675,
+    "frame_id": 5,
+    "x": 3623.1640625,
+    "y": 238.50390625,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073681.891691,
+    "frame_id": 7,
+    "x": 2011.3984375,
+    "y": 51.7109375,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073681.98036,
+    "frame_id": 7,
+    "x": 2011.51953125,
+    "y": 51.7109375,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073687.047332,
+    "frame_id": 18,
+    "x": 3458.6953125,
+    "y": 921.55859375,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073687.147454,
+    "frame_id": 18,
+    "x": 3458.5703125,
+    "y": 921.6796875,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073689.686015,
+    "frame_id": 23,
+    "x": 735.015625,
+    "y": 949.53125,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073689.7736042,
+    "frame_id": 23,
+    "x": 735.015625,
+    "y": 949.53125,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073691.6390378,
+    "frame_id": 27,
+    "x": 2538.61328125,
+    "y": 539.8984375,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073691.780891,
+    "frame_id": 27,
+    "x": 2538.61328125,
+    "y": 539.8984375,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073692.7231581,
+    "frame_id": 29,
+    "x": 3096.98828125,
+    "y": 85.234375,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073692.796919,
+    "frame_id": 29,
+    "x": 3096.98828125,
+    "y": 85.35546875,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073694.355278,
+    "frame_id": 32,
+    "x": 2815.12109375,
+    "y": 72.91796875,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073694.464004,
+    "frame_id": 33,
+    "x": 2815.24609375,
+    "y": 72.91796875,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073695.488837,
+    "frame_id": 35,
+    "x": 2720.59375,
+    "y": 579.09765625,
+    "button": "Button.left",
+    "pressed": true,
+    "type": "click"
+  },
+  {
+    "time": 1765073695.614176,
+    "frame_id": 35,
+    "x": 2720.59375,
+    "y": 579.09765625,
+    "button": "Button.left",
+    "pressed": false,
+    "type": "release"
+  },
+  {
+    "time": 1765073696.357763,
+    "frame_id": 36,
+    "key": "Key.ctrl",
+    "pressed": true,
+    "type": "key_press"
+  },
+  {
+    "time": 1765073696.4628322,
+    "frame_id": 37,
+    "key": "c",
+    "pressed": true,
+    "type": "key_press"
+  }
+]
