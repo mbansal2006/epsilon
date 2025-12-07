@@ -1,0 +1,23 @@
+# Core dependencies
+numpy>=1.24.0
+pillow>=10.0.0
+tqdm>=4.66.0
+pandas>=2.0.0
+
+# JSON validation
+jsonschema>=4.17.0
+
+# Qwen Local Model (required for fine-tuning)
+transformers>=4.37.0
+torch>=2.0.0
+qwen-vl-utils>=0.1.0
+accelerate>=0.25.0
+
+# For fine-tuning
+peft>=0.7.0
+bitsandbytes>=0.41.0  # For 4-bit quantization
+deepspeed>=0.12.0  # For multi-GPU training
+wandb>=0.15.0  # Optional: for logging
+
+# Qwen API (optional, for auto-labeling via API)
+# dashscope>=1.17.0
