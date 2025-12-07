@@ -43,6 +43,7 @@ def group_into_trajectories(
     trajectories = []
     current_trajectory = {
         "frames": [],
+        "frame_descriptions": [],
         "raw_actions": [],
         "semantic_actions": [],
         "timestamps": [],
@@ -52,6 +53,7 @@ def group_into_trajectories(
     for i, pair in enumerate(aligned_pairs):
         raw_action = pair.get("raw_action", {})
         semantic_action = pair.get("semantic_action", {})
+        frame_description = pair.get("frame_description", "")
         frame_path = pair.get("frame_path")
         frame_idx = pair.get("frame_idx", i)
         
@@ -65,30 +67,32 @@ def group_into_trajectories(
             # Split if gap is too large
             if gap > max_gap_seconds:
                 # Save current trajectory if it's long enough
-                if len(current_trajectory["raw_actions"]) >= min_trajectory_length:
+                if len(current_trajectory["frames"]) >= min_trajectory_length:
                     trajectories.append(_finalize_trajectory(current_trajectory))
                 
                 # Start new trajectory
                 current_trajectory = {
                     "frames": [],
+                    "frame_descriptions": [],
                     "raw_actions": [],
                     "semantic_actions": [],
                     "timestamps": [],
                     "frame_indices": []
                 }
             
-            # Also split if semantic intent changes dramatically
-            elif len(current_trajectory["semantic_actions"]) > 0:
+            # Also split if semantic intent changes dramatically (if available)
+            elif len(current_trajectory["semantic_actions"]) > 0 and semantic_action:
                 last_intent = current_trajectory["semantic_actions"][-1].get("intent", "")
                 current_intent = semantic_action.get("intent", "")
                 
                 # Split if moving from one major task type to another
                 if _should_split_intent(last_intent, current_intent):
-                    if len(current_trajectory["raw_actions"]) >= min_trajectory_length:
+                    if len(current_trajectory["frames"]) >= min_trajectory_length:
                         trajectories.append(_finalize_trajectory(current_trajectory))
                     
                     current_trajectory = {
                         "frames": [],
+                        "frame_descriptions": [],
                         "raw_actions": [],
                         "semantic_actions": [],
                         "timestamps": [],
@@ -97,13 +101,16 @@ def group_into_trajectories(
         
         # Add to current trajectory
         current_trajectory["frames"].append(frame_path)
+        if frame_description:
+            current_trajectory["frame_descriptions"].append(frame_description)
         current_trajectory["raw_actions"].append(raw_action)
-        current_trajectory["semantic_actions"].append(semantic_action)
+        if semantic_action:
+            current_trajectory["semantic_actions"].append(semantic_action)
         current_trajectory["timestamps"].append(timestamp)
         current_trajectory["frame_indices"].append(frame_idx)
     
     # Add final trajectory
-    if len(current_trajectory["raw_actions"]) >= min_trajectory_length:
+    if len(current_trajectory["frames"]) >= min_trajectory_length:
         trajectories.append(_finalize_trajectory(current_trajectory))
     
     return trajectories
@@ -149,7 +156,9 @@ def _finalize_trajectory(trajectory: Dict[str, Any]) -> Dict[str, Any]:
         "start_time": min(timestamps) if timestamps else 0,
         "end_time": max(timestamps) if timestamps else 0,
         "duration": max(timestamps) - min(timestamps) if len(timestamps) > 1 else 0,
-        "num_actions": len(trajectory["raw_actions"])
+        "num_actions": len(trajectory["raw_actions"]),
+        "num_frames": len(trajectory["frames"]),
+        "num_descriptions": len(trajectory.get("frame_descriptions", []))
     }
     
     return finalized
@@ -158,6 +167,8 @@ def _finalize_trajectory(trajectory: Dict[str, Any]) -> Dict[str, Any]:
 def load_aligned_pairs(input_file: str) -> List[Dict[str, Any]]:
     """Load aligned pairs from JSONL file."""
     pairs = []
+    if not os.path.exists(input_file):
+        return pairs
     with open(input_file, "r") as f:
         for line in f:
             if line.strip():

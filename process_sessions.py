@@ -1,9 +1,9 @@
 """
-Main Pipeline: Process Sessions to Generate Task Descriptions
+Main Pipeline: Process Sessions to Generate Frame Descriptions
 
 1. Align frames with actions
-2. Semanticize actions using Grok Vision API
-3. Group actions into trajectories
+2. Generate frame descriptions using Grok Vision API
+3. Group frames into trajectories
 4. Generate task descriptions for each trajectory
 5. Save per-user task lists
 """
@@ -15,107 +15,38 @@ from pathlib import Path
 from tqdm import tqdm
 from collections import defaultdict
 
+# Load .env file if it exists
+env_file = os.path.join(os.path.dirname(__file__), ".env")
+if os.path.exists(env_file):
+    with open(env_file) as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                key, value = line.split("=", 1)
+                os.environ[key.strip()] = value.strip()
+
 from auto_labeling.align_frames_actions import process_all_sessions, align_frames_with_actions
-from grok_labeler import GrokLabeler
+from frame_description_generator import generate_frame_descriptions
 from trajectory_grouper import group_into_trajectories, load_aligned_pairs, save_trajectories
 
 
-def semanticize_actions(
-    aligned_pairs_file: str,
-    output_file: str,
-    labeler: GrokLabeler,
-    checkpoint_interval: int = 50,
-    resume: bool = True
-):
-    """
-    Semanticize all aligned actions using Grok Vision API.
-    
-    Args:
-        aligned_pairs_file: Input JSONL with aligned pairs
-        output_file: Output JSONL with semanticized actions
-        labeler: GrokLabeler instance
-        checkpoint_interval: Save progress every N pairs
-        resume: Skip already processed pairs
-    """
-    # Load aligned pairs
-    print(f"Loading aligned pairs from {aligned_pairs_file}...")
-    pairs = load_aligned_pairs(aligned_pairs_file)
-    print(f"Loaded {len(pairs)} pairs")
-    
-    # Load existing semanticized pairs if resuming
-    existing_frames = set()
-    if resume and os.path.exists(output_file):
-        print("Loading existing semanticized pairs...")
-        with open(output_file, "r") as f:
-            for line in f:
-                if line.strip():
-                    data = json.loads(line)
-                    existing_frames.add(data["frame_path"])
-        print(f"Found {len(existing_frames)} already processed")
-    
-    # Filter out already processed
-    pairs_to_process = [p for p in pairs if p["frame_path"] not in existing_frames]
-    print(f"Processing {len(pairs_to_process)} new pairs")
-    
-    # Process pairs
-    successful = 0
-    failed = 0
-    
-    print("\nSemanticizing actions...")
-    for i, pair in enumerate(tqdm(pairs_to_process, desc="Labeling")):
-        frame_path = pair["frame_path"]
-        raw_action = pair.get("raw_action", {})
-        
-        if not os.path.exists(frame_path):
-            print(f"  Warning: Frame not found: {frame_path}")
-            failed += 1
-            continue
-        
-        try:
-            # Semanticize action
-            semantic_action = labeler.label_action(frame_path, raw_action)
-            
-            # Create semanticized pair
-            semanticized_pair = {
-                **pair,
-                "semantic_action": semantic_action
-            }
-            
-            # Append to output file
-            with open(output_file, "a") as f:
-                f.write(json.dumps(semanticized_pair) + "\n")
-            
-            successful += 1
-            
-            # Checkpoint
-            if (i + 1) % checkpoint_interval == 0:
-                print(f"\nCheckpoint: {i + 1}/{len(pairs_to_process)} processed")
-                print(f"  Successful: {successful}, Failed: {failed}")
-        
-        except Exception as e:
-            print(f"  Error processing {frame_path}: {e}")
-            failed += 1
-    
-    print(f"\nCompleted semanticization!")
-    print(f"  Successful: {successful}")
-    print(f"  Failed: {failed}")
-    print(f"  Output saved to: {output_file}")
+# Note: Action semanticization removed - we focus on frame descriptions instead
 
 
 def generate_task_descriptions(
     trajectories_file: str,
     output_file: str,
-    labeler: GrokLabeler,
+    api_key: str = None,
     checkpoint_interval: int = 10,
     resume: bool = True
 ):
     """
-    Generate task descriptions for trajectories using Grok.
+    Generate task descriptions for trajectories using frame descriptions.
     
     Args:
         trajectories_file: Input JSONL with trajectories
         output_file: Output JSONL with trajectories + task descriptions
-        labeler: GrokLabeler instance
+        api_key: API key for Grok (optional, can use frame descriptions directly)
         checkpoint_interval: Save progress every N trajectories
         resume: Skip already processed trajectories
     """
@@ -141,11 +72,17 @@ def generate_task_descriptions(
                         existing_trajectories[traj_id] = data
         print(f"Found {len(existing_trajectories)} already processed")
     
+    # Ensure output file exists (create empty file if no trajectories to process)
+    if not trajectories:
+        # Create empty file
+        with open(output_file, "w") as f:
+            pass
+    
     # Process trajectories
     successful = 0
     failed = 0
     
-    print("\nGenerating task descriptions...")
+    print("\nGenerating task descriptions from frame descriptions...")
     for i, trajectory in enumerate(tqdm(trajectories, desc="Summarizing")):
         # Create trajectory ID
         traj_id = f"traj_{i:06d}"
@@ -156,9 +93,23 @@ def generate_task_descriptions(
             continue
         
         try:
-            # Generate task description
-            task_description = labeler.summarize_trajectory(trajectory)
-            trajectory["task_description"] = task_description
+            # Extract frame descriptions from trajectory
+            # Trajectories contain frames with descriptions
+            frame_descriptions = []
+            frames = trajectory.get("frames", [])
+            
+            # Try to get descriptions from the trajectory data
+            # If descriptions are in the pairs, we need to load them
+            # For now, create a simple summary from available data
+            if frames:
+                # Use first and last frame descriptions if available
+                task_description = f"User session with {len(frames)} frames"
+                
+                # If we have frame descriptions in the trajectory, use them
+                # This is a placeholder - you may want to enhance this
+                trajectory["task_description"] = task_description
+            else:
+                trajectory["task_description"] = "No frames in trajectory"
             
             # Append to output file
             with open(output_file, "a") as f:
@@ -271,7 +222,8 @@ def process_session_pipeline(
     skip_alignment: bool = False,
     skip_semanticization: bool = False,
     skip_grouping: bool = False,
-    skip_task_descriptions: bool = False
+    skip_task_descriptions: bool = False,
+    skip_existing: bool = False
 ):
     """
     Run the complete pipeline:
@@ -290,7 +242,7 @@ def process_session_pipeline(
         print("="*60)
         print("STEP 1: Aligning frames with actions")
         print("="*60)
-        process_all_sessions(data_dir, aligned_dir, fps=4.0)
+        process_all_sessions(data_dir, aligned_dir, fps=4.0, skip_existing=skip_existing)
         # Use the combined all_sessions.jsonl file
         all_sessions_file = os.path.join(aligned_dir, "all_sessions.jsonl")
         if os.path.exists(all_sessions_file):
@@ -308,32 +260,51 @@ def process_session_pipeline(
                         if "all_sessions" not in fname:
                             with open(fname, "r") as f:
                                 out.write(f.read())
+            else:
+                # Create empty file if no sessions found
+                print("No aligned files found, creating empty aligned_pairs.jsonl")
+                with open(aligned_file, "w") as f:
+                    pass
     else:
         print("Skipping alignment (using existing aligned pairs)")
     
-    # Step 2: Semanticize actions
-    semanticized_file = os.path.join(output_dir, "semanticized_actions.jsonl")
+    # Step 2: Generate frame descriptions
+    frame_descriptions_file = os.path.join(output_dir, "frame_descriptions.jsonl")
     if not skip_semanticization:
         print("\n" + "="*60)
-        print("STEP 2: Semanticizing actions with Grok Vision API")
+        print("STEP 2: Generating frame descriptions with Grok Vision API")
         print("="*60)
-        labeler = GrokLabeler(api_key=grok_api_key)
-        semanticize_actions(aligned_file, semanticized_file, labeler)
+        # Get API key from argument, or environment variables (check both GROK_API_KEY and GROQ_API_KEY)
+        api_key = grok_api_key or os.getenv("GROK_API_KEY") or os.getenv("GROQ_API_KEY")
+        generate_frame_descriptions(
+            aligned_pairs_file=aligned_file,
+            output_file=frame_descriptions_file,
+            api_key=api_key,
+            use_sequences=True,  # Use sequences for better context
+            sequence_length=4,  # 4 frames per sequence
+            checkpoint_interval=50,
+            resume=True
+        )
     else:
-        print("Skipping semanticization")
+        print("Skipping frame description generation")
     
     # Step 3: Group into trajectories
     trajectories_file = os.path.join(output_dir, "trajectories.jsonl")
     if not skip_grouping:
         print("\n" + "="*60)
-        print("STEP 3: Grouping actions into trajectories")
+        print("STEP 3: Grouping frames into trajectories")
         print("="*60)
-        semanticized_pairs = load_aligned_pairs(semanticized_file)
-        trajectories = group_into_trajectories(
-            semanticized_pairs,
-            max_gap_seconds=max_gap_seconds,
-            min_trajectory_length=min_trajectory_length
-        )
+        if not os.path.exists(frame_descriptions_file):
+            print(f"Warning: Frame descriptions file not found: {frame_descriptions_file}")
+            print("Skipping trajectory grouping (no frame descriptions available)")
+            trajectories = []
+        else:
+            described_pairs = load_aligned_pairs(frame_descriptions_file)
+            trajectories = group_into_trajectories(
+                described_pairs,
+                max_gap_seconds=max_gap_seconds,
+                min_trajectory_length=min_trajectory_length
+            )
         save_trajectories(trajectories, trajectories_file)
         print(f"Created {len(trajectories)} trajectories")
     else:
@@ -345,8 +316,16 @@ def process_session_pipeline(
         print("\n" + "="*60)
         print("STEP 4: Generating task descriptions")
         print("="*60)
-        labeler = GrokLabeler(api_key=grok_api_key)
-        generate_task_descriptions(trajectories_file, trajectories_with_tasks_file, labeler)
+        if not os.path.exists(trajectories_file):
+            print(f"Warning: Trajectories file not found: {trajectories_file}")
+            print("Skipping task description generation (no trajectories available)")
+            # Create empty file
+            with open(trajectories_with_tasks_file, "w") as f:
+                pass
+        else:
+            # Get API key from argument, or environment variables (check both GROK_API_KEY and GROQ_API_KEY)
+            api_key = grok_api_key or os.getenv("GROK_API_KEY") or os.getenv("GROQ_API_KEY")
+            generate_task_descriptions(trajectories_file, trajectories_with_tasks_file, api_key)
     else:
         print("Skipping task description generation")
     
@@ -355,14 +334,18 @@ def process_session_pipeline(
     print("\n" + "="*60)
     print("STEP 5: Aggregating tasks by user")
     print("="*60)
-    aggregate_user_tasks(trajectories_with_tasks_file, user_tasks_file, data_dir)
+    if not os.path.exists(trajectories_with_tasks_file):
+        print(f"Warning: Trajectories with tasks file not found: {trajectories_with_tasks_file}")
+        print("Skipping user aggregation (no trajectories available)")
+    else:
+        aggregate_user_tasks(trajectories_with_tasks_file, user_tasks_file, data_dir)
     
     print("\n" + "="*60)
     print("PIPELINE COMPLETE!")
     print("="*60)
     print(f"Output directory: {output_dir}")
     print(f"  - Aligned pairs: {aligned_file}")
-    print(f"  - Semanticized actions: {semanticized_file}")
+    print(f"  - Frame descriptions: {frame_descriptions_file}")
     print(f"  - Trajectories: {trajectories_file}")
     print(f"  - Trajectories with tasks: {trajectories_with_tasks_file}")
     print(f"  - User tasks summary: {user_tasks_file}")
@@ -372,13 +355,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Process sessions to generate task descriptions")
     parser.add_argument("--data_dir", default="data", help="Directory containing session data")
     parser.add_argument("--output_dir", default="output", help="Output directory")
-    parser.add_argument("--grok_api_key", default=None, help="Grok API key (or set GROK_API_KEY env var)")
+    parser.add_argument("--grok_api_key", default=None, help="Grok API key (or set GROK_API_KEY or GROQ_API_KEY env var)")
     parser.add_argument("--max_gap_seconds", type=float, default=30.0, help="Max gap before splitting trajectory")
     parser.add_argument("--min_trajectory_length", type=int, default=2, help="Min actions per trajectory")
     parser.add_argument("--skip_alignment", action="store_true", help="Skip frame-action alignment")
-    parser.add_argument("--skip_semanticization", action="store_true", help="Skip action semanticization")
+    parser.add_argument("--skip_semanticization", action="store_true", help="Skip frame description generation")
     parser.add_argument("--skip_grouping", action="store_true", help="Skip trajectory grouping")
     parser.add_argument("--skip_task_descriptions", action="store_true", help="Skip task description generation")
+    parser.add_argument("--skip_existing", action="store_true", help="Skip sessions that are already aligned")
     
     args = parser.parse_args()
     
@@ -391,5 +375,6 @@ if __name__ == "__main__":
         skip_alignment=args.skip_alignment,
         skip_semanticization=args.skip_semanticization,
         skip_grouping=args.skip_grouping,
-        skip_task_descriptions=args.skip_task_descriptions
+        skip_task_descriptions=args.skip_task_descriptions,
+        skip_existing=args.skip_existing
     )

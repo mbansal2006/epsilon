@@ -279,7 +279,7 @@ def main():
     parser.add_argument(
         "--model",
         default="grok-2-vision-1212",
-        choices=["grok-2-vision-1212", "grok-4"],
+        choices=["grok-2-vision-1212"],
         help="Grok model to use"
     )
     parser.add_argument(

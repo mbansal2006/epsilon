@@ -13,16 +13,27 @@ from typing import Dict, Any, Optional
 from PIL import Image
 from io import BytesIO
 
+# Load .env file if it exists
+env_file = os.path.join(os.path.dirname(__file__), ".env")
+if os.path.exists(env_file):
+    with open(env_file) as f:
+        for line in f:
+            line = line.strip()
+            if line and not line.startswith("#") and "=" in line:
+                key, value = line.split("=", 1)
+                os.environ[key.strip()] = value.strip()
+
 
 class GrokLabeler:
     """Labeler using Grok Vision API."""
     
     def __init__(self, api_key: Optional[str] = None, api_base: Optional[str] = None):
-        self.api_key = api_key or os.getenv("GROK_API_KEY")
+        # Check both GROK_API_KEY and GROQ_API_KEY for compatibility
+        self.api_key = api_key or os.getenv("GROK_API_KEY") or os.getenv("GROQ_API_KEY")
         self.api_base = api_base or os.getenv("GROK_API_BASE", "https://api.x.ai/v1")
         
         if not self.api_key:
-            raise ValueError("Grok API key required. Set GROK_API_KEY environment variable or pass api_key.")
+            raise ValueError("Grok API key required. Set GROK_API_KEY or GROQ_API_KEY environment variable or pass api_key.")
         
         try:
             from openai import OpenAI
@@ -151,7 +162,7 @@ Please identify what UI element was interacted with and return as JSON:
         
         # Call API
         response = self.client.chat.completions.create(
-            model="grok-beta",  # Grok Vision model
+            model="grok-2-vision-1212",  # Grok Vision model
             messages=[
                 {
                     "role": "user",
@@ -238,7 +249,7 @@ Please identify what UI element was interacted with and return as JSON:
         for attempt in range(max_retries):
             try:
                 response = self.client.chat.completions.create(
-                    model="grok-beta",
+                    model="grok-2-vision-1212",
                     messages=[
                         {
                             "role": "user",

@@ -192,8 +192,8 @@ def process_all_sessions(data_dir: str = "data", output_dir: str = "datasets/ali
     """Process all sessions and save aligned pairs."""
     os.makedirs(output_dir, exist_ok=True)
     
-    # Find all session directories
-    session_dirs = sorted(glob.glob(os.path.join(data_dir, "session_*")))
+    # Find all session directories (match pattern: *_session_*)
+    session_dirs = sorted(glob.glob(os.path.join(data_dir, "*_session_*")))
     
     print(f"Found {len(session_dirs)} sessions")
     

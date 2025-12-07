@@ -1,0 +1,22 @@
+{
+  "users": {
+    "mbansal": {
+      "user_id": "mbansal",
+      "num_tasks": 1,
+      "total_duration_seconds": 6.24599289894104,
+      "total_duration_hours": 0.0017349980274836223,
+      "tasks": [
+        {
+          "trajectory_id": "traj_000000",
+          "task_description": "User session with 73 frames",
+          "duration": 6.24599289894104,
+          "num_actions": 73,
+          "start_time": 1765109863.7890072,
+          "end_time": 1765109870.035
+        }
+      ]
+    }
+  },
+  "total_users": 1,
+  "total_tasks": 1
+}
